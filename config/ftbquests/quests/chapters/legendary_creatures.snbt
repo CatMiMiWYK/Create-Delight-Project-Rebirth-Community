@@ -769,6 +769,11 @@
 			id: "1EA272CB25BF206C"
 			quest_enhance_disable_scroll_paging: false
 			size: 1.25d
+			tasks: [{
+				id: "70B49ECD45A64864"
+				item: { count: 1, id: "iceandfire:dragonscales_blue" }
+				type: "item"
+			}]
 			x: 6.5d
 			y: 3.5d
 		}

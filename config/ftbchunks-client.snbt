@@ -138,11 +138,11 @@
 		# Default: true
 		entity_heads: true
 		entity_icon: {
+			"northstar:mars_worm": true
+			"northstar:mars_toad": true
 			"iceandfire:fire_dragon": true
 			"iceandfire:hippocampus": true
 			"northstar:mars_cobra": true
-			"northstar:mars_worm": true
-			"northstar:mars_toad": true
 			"northstar:mars_moth": true
 		}
 		

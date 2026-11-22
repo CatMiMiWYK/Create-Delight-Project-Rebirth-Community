@@ -15650,4 +15650,58 @@
 	task.7F9F4AEB3A405D6A.title: "仓储系统！"
 	task.7FE5174955107042.title: "alex生物"
 	task.7FF9A412908134BF.title: "飞鱼"
+	chapter.0E05463AA99DEBEA.title: "宇航学（敬请期待）"
+	chapter.101AD3797FD8468B.title: "创意传动"
+	chapter.13EC1FC7D05736DB.title: "伪装方块+  "
+	chapter.1F569B60F0942F25.title: "航空发动机"
+	chapter.21C341E6A9305C0F.title: "任其行走"
+	chapter.233C32A2D7234257.title: "宇航学饼皮（仅供参考）"
+	chapter.2CADC2A224E4F934.title: "航空学"
+	chapter.4207541FDD188A27.title: "装饰方块"
+	chapter.5C3FF9D1ECAC4860.title: "航空学  "
+	chapter.68AA10D59C4E7CEB.title: "机械动力：内饰"
+	chapter.6F9C01141E65ABBF.title: "赛博飞升"
+	chapter.749E008A7669D9FF.title: "通用机械和沉浸工程（待联动）"
+	chapter.7691656484C56F90.title: "无人机物流"
+	chapter.77B2D3017F9DB340.title: "机械动力：火炮  "
+	chapter.7FF2874A6AAD533C.title: "附魔工业"
+	chapter_group.2E6B2B8E3C21755E.title: "&9海上工程师"
+	chapter_group.459D0EF8429F2D55.title: "&5铁路工程师"
+	chapter_group.56B941EBCF3F6991.title: "废案"
+	quest.179AACB9D843FE9E.title: "沉浸工程"
+	quest.1EA272CB25BF206C.title: "龙鳞"
+	quest.303EA194AE59D751.quest_desc: [
+		"&b&l【社区作者：浪小白和他的朋友们】&r"
+		""
+		"&d▸ 诚挚致谢大佬们的游玩和指导&r"
+		"&7感谢 JSI 制作组，为本整合包提供了魔改基础与核心框架&r"
+		""
+		"&7感谢 GPT大人&r"
+		""
+		"&e▸ 整合说明&r"
+		"&7本包为社区非官方定制整合版本&r"
+		"&7加入了不少个人偏好内容，包含大量航空学附属模组&r"
+		"&7重新编写了部分任务书内容&r"
+		"&7受个人能力所限，部分功能尚未完善，仍存在不少BUG&r"
+		"&7还请大家多多包涵，轻点批评~&r"
+		""
+		"&a▸ 问题反馈&r"
+		"&7遇到BUG或有玩法建议，欢迎加群交流反馈&r"
+		"&f&lQQ群：1136681253&r"
+		""
+		"&7以热爱相聚，向所有开源创作者致敬&r"
+	]
+	quest.303EA194AE59D751.title: "社区版作者：浪小白"
+	quest.38FEB46E9F16E159.title: "冰淇淋球"
+	quest.488E30672C622F49.quest_desc: ["飞向太空"]
+	quest.488E30672C622F49.title: "芜湖! 起飞"
+	quest.55A6B28675771550.quest_desc: ["按下N键打开菜单"]
+	task.611FB3FADE4E4BD7.title: "沉浸工程"
+	chapter.0E05463AA99DEBEA.chapter_subtitle: ["敬请期待"]
+	chapter.1E7A476EE0C13AD1.chapter_subtitle: ["当前小版本后更新森罗物语内容"]
+	chapter.233C32A2D7234257.chapter_subtitle: ["0.1.x小版本更新后修改"]
+	chapter.4ED32291AEAD9E7F.chapter_subtitle: ["图标缺少少联动后续更新"]
+	chapter.546D1BAE985F9945.chapter_subtitle: ["当前小版本后更新森罗物语内容"]
+	chapter.6F878A6424801E5E.chapter_subtitle: ["当前小版本后更新森罗物语内容"]
+	chapter.771AF9716A950812.chapter_subtitle: ["后续大版本会做魔改和平衡"]
 }

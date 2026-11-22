@@ -8,10 +8,10 @@
 /libraries/
 /versions/
 
-# 启动器/实例状态
-options.txt
-options.txt.bak
-optionsshaderpacks.txt
+# 启动器/实例状态（只匹配根目录；config/**/options.txt 是整合包配置，需要入库）
+/options.txt
+/options.txt.bak
+/optionsshaderpacks.txt
 usercache.json
 usernamecache.json
 command_history.txt
@@ -62,7 +62,7 @@ launcher_accounts_microsoft_store.json
 /config/cdr-community-ui/pending/
 
 # 备份/日志/临时文件
-*.bak
+*.bak*
 *.log
 *.tmp
 win_event*.txt
@@ -84,3 +84,6 @@ shaderpacks/**
 # 本地辅助文件
 _notes/
 *.code-workspace
+/config/zstdnet/stats/
+/config/iris.properties
+/config/jei_biome/biome_blocks.json

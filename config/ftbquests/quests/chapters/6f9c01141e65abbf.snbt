@@ -1,13 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	title: "§6§l赛博义体工坊 §r§8| Chromeware 义体改造系统"
-	description: [
-		"§7完整改造线：§e手术椅 → 基础义体 → 免疫抑制剂 → 全部位义体升级",
-		"§7包含：操作系统、战斗义体、感知强化、神经反射、循环系统、防御护甲、运动强化、快速破解",
-		"§c⚠️ 高阶义体必须使用对应等级的免疫抑制剂，否则会产生排异反应！"
-	]
-	filename: "0a1c7d545b404622"
+	filename: "6f9c01141e65abbf"
 	group: "7A00000000000001"
 	icon: {
 		id: "chromeware:blood_pump"
@@ -20,13 +14,6 @@
 	quest_links: [ ]
 	quests: [
 		{
-			title: "§6§l赛博改造入门"
-			subtitle: "§7开启义体强化的改造之旅"
-			description: [
-				"§f▶ 章节起始：解锁全部赛博义体科技",
-				"§e▶ 核心玩法：在手术椅上安装各类义体，获得超强战斗与生存能力",
-				"§a▶ 第一步：制作外科手术椅，开始你的改造之路"
-			]
 			icon: {
 				id: "chromeware:blood_pump"
 			}
@@ -47,15 +34,8 @@
 			}]
 			x: 0.0d
 			y: 0.0d
-		},
+		}
 		{
-			title: "§7外科手术椅"
-			subtitle: "§7安装与拆卸义体的核心设备"
-			description: [
-				"§f▶ 任务目标：制作外科手术椅",
-				"§7▶ 功能：所有义体的安装、拆卸与升级都必须在手术椅上进行",
-				"§a▶ 完成奖励：标准级免疫抑制剂"
-			]
 			dependencies: ["4FB8F3D14431E8D7"]
 			id: "5A1E8D70559BC384"
 			quest_enhance_disable_scroll_paging: false
@@ -74,15 +54,8 @@
 			}]
 			x: 2.5d
 			y: 0.0d
-		},
+		}
 		{
-			title: "§7基础义体套件"
-			subtitle: "§7躯干、双臂与双腿基础义体"
-			description: [
-				"§f▶ 任务目标：提交赛博躯干 + 双臂 + 双腿",
-				"§7▶ 功能：构成赛博义体的基础框架，安装后解锁全部位升级槽位",
-				"§a▶ 下一步：制作免疫抑制剂，防止义体排异"
-			]
 			dependencies: ["5A1E8D70559BC384"]
 			icon: {
 				id: "createdeco:decal_electrical"
@@ -102,13 +75,13 @@
 					id: "7723AD893C539CDA"
 					item: { count: 1, id: "chromeware:cyber_torso" }
 					type: "item"
-				},
+				}
 				{
 					count: 2L
 					id: "10CE1451047AE2A6"
 					item: { count: 1, id: "chromeware:cyber_arm" }
 					type: "item"
-				},
+				}
 				{
 					count: 2L
 					id: "4C274FEB246AD676"
@@ -118,15 +91,8 @@
 			]
 			x: 4.5d
 			y: 0.0d
-		},
+		}
 		{
-			title: "§7标准级免疫抑制剂"
-			subtitle: "§7抑制义体排异反应的基础药剂"
-			description: [
-				"§f▶ 任务目标：提交金苹果 + 粗制药水桶",
-				"§7▶ 功能：抑制基础义体的排异反应，是安装义体的必备药剂",
-				"§a▶ 完成奖励：1份标准级免疫抑制剂"
-			]
 			dependencies: ["2E638FDA3126966F"]
 			hide_until_deps_complete: false
 			icon: {
@@ -147,24 +113,17 @@
 					id: "55ABAFC4DC28BB05"
 					item: { count: 1, id: "minecraft:golden_apple" }
 					type: "item"
-				},
+				}
 				{
 					id: "6E3832444F243354"
-					item: { components: { "minecraft:potion_contents": { potion: "minecraft:awkward" } }, count: 1, id: "immersiveengineering:potion_bucket" }
+					item: { components: { "ftbquests:missing_item": "immersiveengineering:potion_bucket" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 			]
 			x: 6.0d
 			y: 0.0d
-		},
+		}
 		{
-			title: "§7空注射器"
-			subtitle: "§7调配与注射义体药剂的基础容器"
-			description: [
-				"§f▶ 任务目标：提交空注射器",
-				"§7▶ 功能：用于装载各类药剂与强化剂，是注射类义体的基础道具",
-				"§a▶ 可填充不同药剂实现不同效果"
-			]
 			dependencies: ["2E638FDA3126966F"]
 			icon: {
 				id: "chromeware:empty_syringe"
@@ -178,16 +137,8 @@
 			}]
 			x: 6.0d
 			y: -1.5d
-		},
+		}
 		{
-			title: "§6军用级免疫抑制剂"
-			subtitle: "§6高阶义体必备的强效抗排异药剂"
-			description: [
-				"§f▶ 任务目标：提交附魔金苹果 + 粗制药水桶",
-				"§7▶ 功能：强效抑制高阶传奇义体的排异反应",
-				"§c▶ 注意：顶级义体必须使用军用级抑制剂，标准级无法压制排异",
-				"§a▶ 完成奖励：1份军用级免疫抑制剂"
-			]
 			dependencies: ["2E638FDA3126966F"]
 			icon: {
 				id: "chromeware:military_grade_immunosuppressant"
@@ -207,25 +158,17 @@
 					id: "1C2F065E0B0F9211"
 					item: { count: 1, id: "minecraft:enchanted_golden_apple" }
 					type: "item"
-				},
+				}
 				{
 					id: "307EFC8D526B22FD"
-					item: { components: { "minecraft:potion_contents": { potion: "minecraft:awkward" } }, count: 1, id: "immersiveengineering:potion_bucket" }
+					item: { components: { "ftbquests:missing_item": "immersiveengineering:potion_bucket" }, count: 1, id: "ftbquests:missing_item" }
 					type: "item"
 				}
 			]
 			x: 6.0d
 			y: 1.5d
-		},
-
-		# ========== 第一行：操作系统核心升级 ==========
+		}
 		{
-			title: "§d◆ 操作系统核心"
-			subtitle: "§d赛博义体的核心运算升级"
-			description: [
-				"§f▶ 分类节点：操作系统与核心处理类义体升级",
-				"§7▶ 作用：提升义体运算能力，解锁更多快速破解与强化功能"
-			]
 			icon: {
 				id: "create:cogwheel"
 			}
@@ -233,14 +176,8 @@
 			quest_enhance_disable_scroll_paging: false
 			x: 8.0d
 			y: -5.0d
-		},
+		}
 		{
-			title: "§d美西螈核心"
-			subtitle: "§d具备超强再生能力的生物核心"
-			description: [
-				"§f▶ 任务目标：提交美西螈核心",
-				"§7▶ 效果：大幅提升生命恢复速度，受伤后快速自愈"
-			]
 			id: "6AD879796DC2A762"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -250,14 +187,8 @@
 			}]
 			x: 9.5d
 			y: -5.0d
-		},
+		}
 		{
-			title: "§d量子调谐器"
-			subtitle: "§d稳定义体信号的量子组件"
-			description: [
-				"§f▶ 任务目标：提交量子调谐器",
-				"§7▶ 效果：优化义体信号传输，提升所有义体协同效率"
-			]
 			id: "0B3B33C6B20F0636"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -267,14 +198,8 @@
 			}]
 			x: 10.5d
 			y: -5.0d
-		},
+		}
 		{
-			title: "§d生物导体"
-			subtitle: "§d提升神经信号传导速度"
-			description: [
-				"§f▶ 任务目标：提交生物导体",
-				"§7▶ 效果：加快神经信号传导，提升反应速度与攻击速度"
-			]
 			id: "1178357034F4F6E4"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -284,14 +209,8 @@
 			}]
 			x: 11.5d
 			y: -5.0d
-		},
+		}
 		{
-			title: "§d牛顿模块"
-			subtitle: "§d操控重力与动能的物理模块"
-			description: [
-				"§f▶ 任务目标：提交牛顿模块",
-				"§7▶ 效果：操控局部重力，降低坠落伤害、提升击退抗性"
-			]
 			id: "0F709E51325F7332"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -301,14 +220,8 @@
 			}]
 			x: 12.5d
 			y: -5.0d
-		},
+		}
 		{
-			title: "§dEX 存储磁盘"
-			subtitle: "§d扩展义体系统存储容量"
-			description: [
-				"§f▶ 任务目标：提交EX磁盘",
-				"§7▶ 效果：扩展义体系统内存，支持更多快速破解程序同时运行"
-			]
 			id: "1E7632530E64B08F"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -318,14 +231,8 @@
 			}]
 			x: 13.5d
 			y: -5.0d
-		},
+		}
 		{
-			title: "§d自我 ICE 防火墙"
-			subtitle: "§d防御敌方黑客入侵的防火墙"
-			description: [
-				"§f▶ 任务目标：提交自我ICE",
-				"§7▶ 效果：内置入侵防御系统，大幅抵抗敌方快速破解效果"
-			]
 			id: "3E4AD549A8C4D878"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -335,14 +242,8 @@
 			}]
 			x: 14.5d
 			y: -5.0d
-		},
+		}
 		{
-			title: "§d内存升级"
-			subtitle: "§d提升义体系统运行内存"
-			description: [
-				"§f▶ 任务目标：提交内存升级",
-				"§7▶ 效果：增加RAM容量，可同时运行更多义体程序"
-			]
 			id: "26979BCC51550B80"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -352,14 +253,8 @@
 			}]
 			x: 15.5d
 			y: -5.0d
-		},
+		}
 		{
-			title: "§d内存重分配器"
-			subtitle: "§d动态优化内存资源分配"
-			description: [
-				"§f▶ 任务目标：提交内存重分配器",
-				"§7▶ 效果：智能分配内存资源，提升程序运行效率"
-			]
 			id: "63484A8E594D1735"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -369,14 +264,8 @@
 			}]
 			x: 16.5d
 			y: -5.0d
-		},
+		}
 		{
-			title: "§d记忆增强器"
-			subtitle: "§d强化信息处理与记忆能力"
-			description: [
-				"§f▶ 任务目标：提交记忆增强器",
-				"§7▶ 效果：提升信息处理速度，加快经验获取效率"
-			]
 			id: "72B1A2EBE2D343A9"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -386,14 +275,8 @@
 			}]
 			x: 17.5d
 			y: -5.0d
-		},
+		}
 		{
-			title: "§d机电核心"
-			subtitle: "§d机电一体化的核心处理单元"
-			description: [
-				"§f▶ 任务目标：提交机电核心",
-				"§7▶ 效果：提升所有机械义体的协同工作效率"
-			]
 			id: "3AD55B7AAC485957"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -403,14 +286,8 @@
 			}]
 			x: 18.5d
 			y: -5.0d
-		},
+		}
 		{
-			title: "§dCOX-2 躯体优化器"
-			subtitle: "§d全面优化躯体生理机能"
-			description: [
-				"§f▶ 任务目标：提交COX-2赛博躯体优化器",
-				"§7▶ 效果：全面优化身体机能，提升整体属性上限"
-			]
 			id: "402B1B0C23AB50CB"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -420,16 +297,8 @@
 			}]
 			x: 19.5d
 			y: -5.0d
-		},
-
-		# ========== 第二行：主动战斗义体 ==========
+		}
 		{
-			title: "§c◆ 主动战斗义体"
-			subtitle: "§c战斗类主动激活义体"
-			description: [
-				"§f▶ 分类节点：主动触发的战斗类义体",
-				"§7▶ 包含时间减缓、狂暴模式等强力战斗技能"
-			]
 			icon: {
 				id: "create:cogwheel"
 			}
@@ -437,14 +306,8 @@
 			quest_enhance_disable_scroll_paging: false
 			x: 8.0d
 			y: -4.0d
-		},
+		}
 		{
-			title: "§c赛博甲板"
-			subtitle: "§c黑客入侵的核心操作平台"
-			description: [
-				"§f▶ 任务目标：提交赛博甲板",
-				"§7▶ 效果：内置黑客操作系统，解锁全部快速破解能力"
-			]
 			id: "4989F6F2DDF9BABC"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -454,15 +317,8 @@
 			}]
 			x: 9.5d
 			y: -4.0d
-		},
+		}
 		{
-			title: "§c桑德维斯坦"
-			subtitle: "§c减缓时间流速的传奇义体"
-			description: [
-				"§f▶ 任务目标：提交桑德维斯坦",
-				"§7▶ 效果：激活后大幅减缓时间流速，自身速度不变",
-				"§a▶ 经典赛博义体，战斗中可完成极限操作"
-			]
 			id: "207CEB457FAEDD44"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -472,14 +328,8 @@
 			}]
 			x: 10.5d
 			y: -4.0d
-		},
+		}
 		{
-			title: "§c铬压缩机"
-			subtitle: "§c强化全身铬素密度"
-			description: [
-				"§f▶ 任务目标：提交铬压缩机",
-				"§7▶ 效果：压缩全身铬素结构，大幅提升护甲值"
-			]
 			id: "5172E5470A81C493"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -489,14 +339,8 @@
 			}]
 			x: 11.5d
 			y: -4.0d
-		},
+		}
 		{
-			title: "§c泽塔科技狂暴模块"
-			subtitle: "§c进入狂暴状态大幅提升战力"
-			description: [
-				"§f▶ 任务目标：提交泽塔狂暴模块",
-				"§7▶ 效果：激活后进入狂暴状态，攻击力与移速大幅提升"
-			]
 			id: "13A703CBCF7BB9CC"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -506,16 +350,8 @@
 			}]
 			x: 12.5d
 			y: -4.0d
-		},
-
-		# ========== 第三行：近战武器义体 ==========
+		}
 		{
-			title: "§c◆ 近战武器义体"
-			subtitle: "§c内置近战武器的臂部义体"
-			description: [
-				"§f▶ 分类节点：臂部内置的近战武器义体",
-				"§7▶ 包含螳螂刀、大猩猩手臂、单分子线等经典近战改造"
-			]
 			icon: {
 				id: "create:cogwheel"
 			}
@@ -523,14 +359,8 @@
 			quest_enhance_disable_scroll_paging: false
 			x: 8.0d
 			y: -3.0d
-		},
+		}
 		{
-			title: "§c大猩猩手臂"
-			subtitle: "§c力量型近战臂部义体"
-			description: [
-				"§f▶ 任务目标：提交大猩猩手臂",
-				"§7▶ 效果：大幅提升近战伤害，可徒手击飞敌人"
-			]
 			id: "64C29CDDF65C0793"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -540,14 +370,8 @@
 			}]
 			x: 9.5d
 			y: -3.0d
-		},
+		}
 		{
-			title: "§c单分子线"
-			subtitle: "§c超细线刃的中程近战武器"
-			description: [
-				"§f▶ 任务目标：提交单分子线",
-				"§7▶ 效果：发射超细分子线切割敌人，中距离近战武器"
-			]
 			id: "0F741FAAC526929E"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -557,14 +381,8 @@
 			}]
 			x: 10.5d
 			y: -3.0d
-		},
+		}
 		{
-			title: "§c弹射发射系统"
-			subtitle: "§c弹射投掷类武器系统"
-			description: [
-				"§f▶ 任务目标：提交弹射发射系统",
-				"§7▶ 效果：内置弹射装置，可高速投掷物体造成伤害"
-			]
 			id: "674723D29F9048EA"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -574,14 +392,8 @@
 			}]
 			x: 11.5d
 			y: -3.0d
-		},
+		}
 		{
-			title: "§c螳螂刀"
-			subtitle: "§c臂部内置的高伤害刃具"
-			description: [
-				"§f▶ 任务目标：提交螳螂刀",
-				"§7▶ 效果：臂部弹出锋利刀刃，造成高额近战切割伤害"
-			]
 			id: "4314ADB4D5D4FD6B"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -591,14 +403,8 @@
 			}]
 			x: 12.5d
 			y: -3.0d
-		},
+		}
 		{
-			title: "§c伸缩握把"
-			subtitle: "§c可延伸的握持增强组件"
-			description: [
-				"§f▶ 任务目标：提交伸缩握把",
-				"§7▶ 效果：延伸武器握持距离，提升近战攻击范围"
-			]
 			id: "4FE2A209DF543877"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -608,16 +414,8 @@
 			}]
 			x: 13.5d
 			y: -3.0d
-		},
-
-		# ========== 第四行：感知侦察义体 ==========
+		}
 		{
-			title: "§5◆ 感知侦察义体"
-			subtitle: "§5强化视觉与侦察能力"
-			description: [
-				"§f▶ 分类节点：视觉、侦察、透视类感知义体",
-				"§7▶ 可扫描敌人、透视墙体、标记威胁"
-			]
 			hide_until_deps_complete: false
 			icon: {
 				id: "create:cogwheel"
@@ -626,14 +424,8 @@
 			quest_enhance_disable_scroll_paging: false
 			x: 8.0d
 			y: -2.0d
-		},
+		}
 		{
-			title: "§5潜行者模块"
-			subtitle: "§5强化潜行与隐匿能力"
-			description: [
-				"§f▶ 任务目标：提交潜行者模块",
-				"§7▶ 效果：降低脚步声，提升潜行隐蔽效果"
-			]
 			id: "48AC99DF1ACE7C2B"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -643,14 +435,8 @@
 			}]
 			x: 9.5d
 			y: -2.0d
-		},
+		}
 		{
-			title: "§5哨兵模块"
-			subtitle: "§5自动警戒周边威胁"
-			description: [
-				"§f▶ 任务目标：提交哨兵模块",
-				"§7▶ 效果：自动扫描并标记周边敌人与陷阱"
-			]
 			id: "5FF80639956953B3"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -660,14 +446,8 @@
 			}]
 			x: 10.5d
 			y: -2.0d
-		},
+		}
 		{
-			title: "§5神谕系统"
-			subtitle: "§5预测敌人行动轨迹"
-			description: [
-				"§f▶ 任务目标：提交神谕系统",
-				"§7▶ 效果：预测敌人行动，提前显示攻击路径"
-			]
 			id: "5F1A55D8BC71BD3C"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -677,14 +457,8 @@
 			}]
 			x: 11.5d
 			y: -2.0d
-		},
+		}
 		{
-			title: "§5透视者模块"
-			subtitle: "§5穿透墙体感知目标"
-			description: [
-				"§f▶ 任务目标：提交透视者模块",
-				"§7▶ 效果：可穿透墙体看到后方的生物与实体"
-			]
 			id: "7D94DCFB565A3C01"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -694,14 +468,8 @@
 			}]
 			x: 12.5d
 			y: -2.0d
-		},
+		}
 		{
-			title: "§5鸡蛇兽之眼"
-			subtitle: "§5石化凝视的光学武器"
-			description: [
-				"§f▶ 任务目标：提交鸡蛇兽之眼",
-				"§7▶ 效果：凝视目标可造成迟缓与虚弱效果"
-			]
 			id: "1CB821B6CB0F114A"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -711,14 +479,8 @@
 			}]
 			x: 13.5d
 			y: -2.0d
-		},
+		}
 		{
-			title: "§5末日预言者"
-			subtitle: "§5预警致命危险的感知系统"
-			description: [
-				"§f▶ 任务目标：提交末日预言者",
-				"§7▶ 效果：提前预警致命危险，提升闪避几率"
-			]
 			id: "326471554705DE28"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -728,14 +490,8 @@
 			}]
 			x: 14.5d
 			y: -2.0d
-		},
+		}
 		{
-			title: "§5希洛shi光学"
-			subtitle: "§5高级光学瞄准与增强系统"
-			description: [
-				"§f▶ 任务目标：提交基洛shi光学模块",
-				"§7▶ 效果：强化视觉瞄准，提升远程攻击精准度"
-			]
 			id: "55D87D23E9273F6D"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -745,16 +501,8 @@
 			}]
 			x: 15.5d
 			y: -2.0d
-		},
-
-		# ========== 第五行：骨骼内藏义体 ==========
+		}
 		{
-			title: "§7◆ 骨骼内藏义体"
-			subtitle: "§7骨骼与内置结构强化"
-			description: [
-				"§f▶ 分类节点：骨骼、肌腱、内藏器官类义体",
-				"§7▶ 从内部强化身体，提升基础属性与生存能力"
-			]
 			hide_until_deps_complete: false
 			icon: {
 				id: "create:cogwheel"
@@ -763,14 +511,8 @@
 			quest_enhance_disable_scroll_paging: false
 			x: 8.0d
 			y: -1.0d
-		},
+		}
 		{
-			title: "§7致密骨髓"
-			subtitle: "§7强化骨骼密度与韧性"
-			description: [
-				"§f▶ 任务目标：提交致密骨髓",
-				"§7▶ 效果：提升骨骼密度，大幅增加摔落抗性与护甲"
-			]
 			id: "07E3091C856E553F"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -780,14 +522,8 @@
 			}]
 			x: 9.5d
 			y: -1.0d
-		},
+		}
 		{
-			title: "§7稀世之羽"
-			subtitle: "§7轻盈化身体结构"
-			description: [
-				"§f▶ 任务目标：提交稀世之羽",
-				"§7▶ 效果：减轻身体重量，提升跳跃高度与移动速度"
-			]
 			id: "54FE86A5195732C7"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -797,14 +533,8 @@
 			}]
 			x: 10.5d
 			y: -1.0d
-		},
+		}
 		{
-			title: "§7仿生关节"
-			subtitle: "§7全关节仿生强化"
-			description: [
-				"§f▶ 任务目标：提交仿生关节",
-				"§7▶ 效果：仿生关节结构，提升动作灵活性与速度"
-			]
 			id: "23C14E702DE6F740"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -814,14 +544,8 @@
 			}]
 			x: 11.5d
 			y: -1.0d
-		},
+		}
 		{
-			title: "§7圣甲虫模块"
-			subtitle: "§7甲壳类外骨骼防御层"
-			description: [
-				"§f▶ 任务目标：提交圣甲虫模块",
-				"§7▶ 效果：生成甲壳外骨骼层，提升爆炸与穿刺抗性"
-			]
 			id: "426D432DDFC2A805"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -831,14 +555,8 @@
 			}]
 			x: 12.5d
 			y: -1.0d
-		},
+		}
 		{
-			title: "§7内存回收模块"
-			subtitle: "§7击杀后回收运算资源"
-			description: [
-				"§f▶ 任务目标：提交内存回收模块",
-				"§7▶ 效果：击杀敌人后回收RAM，快速恢复破解能力"
-			]
 			id: "1C0044A7C27F7FCB"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -848,14 +566,8 @@
 			}]
 			x: 13.5d
 			y: -1.0d
-		},
+		}
 		{
-			title: "§7全塑骨骼"
-			subtitle: "§7全身体轻量化塑料骨骼"
-			description: [
-				"§f▶ 任务目标：提交全塑骨骼",
-				"§7▶ 效果：轻量化骨骼结构，大幅降低负重提升速度"
-			]
 			id: "380B0D72A9FDC1A6"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -865,14 +577,8 @@
 			}]
 			x: 14.5d
 			y: -1.0d
-		},
+		}
 		{
-			title: "§7内存补偿器"
-			subtitle: "§7自动补充运行内存"
-			description: [
-				"§f▶ 任务目标：提交内存补偿器",
-				"§7▶ 效果：自动缓慢恢复RAM容量"
-			]
 			id: "0D19E36A6D73DEE7"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -882,14 +588,8 @@
 			}]
 			x: 15.5d
 			y: -1.0d
-		},
+		}
 		{
-			title: "§7费恩-X 模块"
-			subtitle: "§7高阶神经强化模块"
-			description: [
-				"§f▶ 任务目标：提交费恩-X模块",
-				"§7▶ 效果：高阶神经强化，全面提升反应与感知"
-			]
 			id: "7F5656D5D7F2BE51"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -899,14 +599,8 @@
 			}]
 			x: 16.5d
 			y: -1.0d
-		},
+		}
 		{
-			title: "§7钛合金骨骼"
-			subtitle: "§7高强度钛合金替换骨骼"
-			description: [
-				"§f▶ 任务目标：提交钛合金骨骼",
-				"§7▶ 效果：全骨骼钛合金化，极高防御与负重能力"
-			]
 			id: "66AB69F10085F39C"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -916,14 +610,8 @@
 			}]
 			x: 17.5d
 			y: -1.0d
-		},
+		}
 		{
-			title: "§7通用增强剂"
-			subtitle: "§7全属性通用强化药剂"
-			description: [
-				"§f▶ 任务目标：提交通用增强剂",
-				"§7▶ 效果：全面小幅提升所有身体属性"
-			]
 			id: "6C5CCEB716E5D5E7"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -933,14 +621,8 @@
 			}]
 			x: 18.5d
 			y: -1.0d
-		},
+		}
 		{
-			title: "§7瘢痕融合器"
-			subtitle: "§7加速伤口愈合与瘢痕修复"
-			description: [
-				"§f▶ 任务目标：提交瘢痕融合器",
-				"§7▶ 效果：加速伤口愈合，持续恢复生命值"
-			]
 			id: "7EA6A2B009FDDC9F"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -950,14 +632,8 @@
 			}]
 			x: 19.5d
 			y: -1.0d
-		},
+		}
 		{
-			title: "§7动力框架"
-			subtitle: "§7外骨骼动力支撑框架"
-			description: [
-				"§f▶ 任务目标：提交动力框架",
-				"§7▶ 效果：外骨骼动力支撑，大幅提升负重与近战伤害"
-			]
 			id: "2CEC3C898DF64751"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -967,14 +643,8 @@
 			}]
 			x: 20.5d
 			y: -1.0d
-		},
+		}
 		{
-			title: "§7备战备荒模块"
-			subtitle: "§7战斗前自动增益的备战系统"
-			description: [
-				"§f▶ 任务目标：提交备战备荒模块",
-				"§7▶ 效果：进入战斗前自动触发增益效果"
-			]
 			id: "41F145DE4735C147"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -984,14 +654,8 @@
 			}]
 			x: 21.5d
 			y: -1.0d
-		},
+		}
 		{
-			title: "§7弹簧关节"
-			subtitle: "§7弹性缓冲关节结构"
-			description: [
-				"§f▶ 任务目标：提交弹簧关节",
-				"§7▶ 效果：弹簧缓冲关节，吸收冲击并提升跳跃力"
-			]
 			id: "729611EE22B78AB6"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1001,16 +665,8 @@
 			}]
 			x: 22.5d
 			y: -1.0d
-		},
-
-		# ========== 握持增强 ==========
+		}
 		{
-			title: "§7手柄缠带"
-			subtitle: "§7提升武器握持稳定性"
-			description: [
-				"§f▶ 任务目标：提交手柄缠带",
-				"§7▶ 效果：提升武器握持力，降低后坐力与手抖"
-			]
 			icon: {
 				id: "create:cogwheel"
 			}
@@ -1018,14 +674,8 @@
 			quest_enhance_disable_scroll_paging: false
 			x: 8.0d
 			y: 0.0d
-		},
+		}
 		{
-			title: "§7手柄缠带"
-			subtitle: "§7提升武器握持稳定性"
-			description: [
-				"§f▶ 任务目标：提交手柄缠带",
-				"§7▶ 效果：提升武器握持力，降低后坐力与手抖"
-			]
 			id: "404D12C9428BCAE1"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1035,16 +685,8 @@
 			}]
 			x: 9.5d
 			y: 0.0d
-		},
-
-		# ========== 第六行：神经反射义体 ==========
+		}
 		{
-			title: "§9◆ 神经反射义体"
-			subtitle: "§9强化神经系统与反应速度"
-			description: [
-				"§f▶ 分类节点：神经、视觉、反射类强化义体",
-				"§7▶ 大幅提升反应速度、视觉能力与肾上腺素系统"
-			]
 			icon: {
 				id: "create:cogwheel"
 			}
@@ -1058,14 +700,8 @@
 			}]
 			x: 8.0d
 			y: 1.0d
-		},
+		}
 		{
-			title: "§9肾上腺素转换器"
-			subtitle: "§9自动转化肾上腺素的腺体"
-			description: [
-				"§f▶ 任务目标：提交肾上腺素转换器",
-				"§7▶ 效果：战斗中自动分泌肾上腺素，提升攻速与移速"
-			]
 			id: "0731AC9388962EAE"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1075,14 +711,8 @@
 			}]
 			x: 9.5d
 			y: 1.0d
-		},
+		}
 		{
-			title: "§9肾上腺素触发器"
-			subtitle: "§9主动触发肾上腺素爆发"
-			description: [
-				"§f▶ 任务目标：提交肾上腺素触发器",
-				"§7▶ 效果：主动激活肾上腺素爆发，短时间大幅强化"
-			]
 			id: "10452C62390ED781"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1092,14 +722,8 @@
 			}]
 			x: 10.5d
 			y: 1.0d
-		},
+		}
 		{
-			title: "§9穿刺者针管"
-			subtitle: "§9近战穿刺注射武器"
-			description: [
-				"§f▶ 任务目标：提交穿刺者",
-				"§7▶ 效果：腕部弹出注射针，近战注入毒素"
-			]
 			id: "1D9488A68AE70172"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1109,14 +733,8 @@
 			}]
 			x: 11.5d
 			y: 1.0d
-		},
+		}
 		{
-			title: "§9神经纤维"
-			subtitle: "§9高速神经信号纤维"
-			description: [
-				"§f▶ 任务目标：提交新纤维",
-				"§7▶ 效果：替换神经纤维，大幅提升信号传导速度"
-			]
 			id: "2076256DB3EAB16B"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1126,14 +744,8 @@
 			}]
 			x: 12.5d
 			y: 1.0d
-		},
+		}
 		{
-			title: "§9视觉皮层辅助器"
-			subtitle: "§9强化视觉信息处理"
-			description: [
-				"§f▶ 任务目标：提交视觉皮层支持模块",
-				"§7▶ 效果：强化视觉皮层处理能力，提升动态视力"
-			]
 			id: "31C451F406DFF4FE"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1143,14 +755,8 @@
 			}]
 			x: 13.5d
 			y: 1.0d
-		},
+		}
 		{
-			title: "§9深场视觉界面"
-			subtitle: "§9超远视距视觉增强"
-			description: [
-				"§f▶ 任务目标：提交深场视觉界面",
-				"§7▶ 效果：增强远距离视觉，可看清极远处的目标"
-			]
 			id: "5C024095334A6997"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1160,14 +766,8 @@
 			}]
 			x: 14.5d
 			y: 1.0d
-		},
+		}
 		{
-			title: "§9反射调谐器"
-			subtitle: "§9优化神经反射弧"
-			description: [
-				"§f▶ 任务目标：提交反射调谐器",
-				"§7▶ 效果：优化反射神经，大幅提升反应与闪避"
-			]
 			id: "17FEF3596CDE5E53"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1177,14 +777,8 @@
 			}]
 			x: 15.5d
 			y: 1.0d
-		},
+		}
 		{
-			title: "§9兴奋诱导器"
-			subtitle: "§9诱导神经兴奋状态"
-			description: [
-				"§f▶ 任务目标：提交兴奋诱导器",
-				"§7▶ 效果：诱导神经兴奋，提升攻击速度与暴击率"
-			]
 			id: "42C773C2DF190036"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1194,14 +788,8 @@
 			}]
 			x: 16.5d
 			y: 1.0d
-		},
+		}
 		{
-			title: "§9酪氨酸注射器"
-			subtitle: "§9注射酪氨酸提升神经活性"
-			description: [
-				"§f▶ 任务目标：提交酪氨酸注射器",
-				"§7▶ 效果：注射酪氨酸，短时间大幅提升神经反应"
-			]
 			id: "57407E56E12AB41A"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1211,14 +799,8 @@
 			}]
 			x: 17.5d
 			y: 1.0d
-		},
+		}
 		{
-			title: "§9原子传感器"
-			subtitle: "§9精微级环境感知传感器"
-			description: [
-				"§f▶ 任务目标：提交原子传感器",
-				"§7▶ 效果：精微感知环境变化，提前预判危险"
-			]
 			id: "424FB6B4710579F0"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1228,16 +810,8 @@
 			}]
 			x: 18.5d
 			y: 1.0d
-		},
-
-		# ========== 第七行：循环系统义体 ==========
+		}
 		{
-			title: "§c◆ 循环系统义体"
-			subtitle: "§c血液循环与生命强化系统"
-			description: [
-				"§f▶ 分类节点：心脏、血液、生命维持类义体",
-				"§7▶ 强化生命恢复、续航能力与战斗生存性"
-			]
 			icon: {
 				id: "create:cogwheel"
 			}
@@ -1245,14 +819,8 @@
 			quest_enhance_disable_scroll_paging: false
 			x: 8.0d
 			y: 2.0d
-		},
+		}
 		{
-			title: "§c血液泵"
-			subtitle: "§c加速血液循环的动力泵"
-			description: [
-				"§f▶ 任务目标：提交血液泵",
-				"§7▶ 效果：加速血液循环，提升移速与体力恢复"
-			]
 			id: "5FDC4C05B4D91373"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1262,14 +830,8 @@
 			}]
 			x: 9.5d
 			y: 2.0d
-		},
+		}
 		{
-			title: "§c肾上腺素助推器"
-			subtitle: "§c高剂量肾上腺素注射装置"
-			description: [
-				"§f▶ 任务目标：提交肾上腺素助推器",
-				"§7▶ 效果：大剂量注射肾上腺素，爆发性提升战力"
-			]
 			id: "23A3551694760830"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1279,14 +841,8 @@
 			}]
 			x: 10.5d
 			y: 2.0d
-		},
+		}
 		{
-			title: "§c生物监测器"
-			subtitle: "§c实时监测生命体征"
-			description: [
-				"§f▶ 任务目标：提交生物监测器",
-				"§7▶ 效果：实时监测生命体征，低血量时自动触发急救"
-			]
 			id: "152D01A2A1BA19A4"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1296,14 +852,8 @@
 			}]
 			x: 11.5d
 			y: 2.0d
-		},
+		}
 		{
-			title: "§c黑曼巴毒素"
-			subtitle: "§c内置剧毒攻击腺体"
-			description: [
-				"§f▶ 任务目标：提交黑曼巴模块",
-				"§7▶ 效果：内置毒腺，近战攻击附带剧毒效果"
-			]
 			id: "26DAB0259491700B"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1313,14 +863,8 @@
 			}]
 			x: 12.5d
 			y: 2.0d
-		},
+		}
 		{
-			title: "§c击杀回血"
-			subtitle: "§c击杀敌人恢复生命"
-			description: [
-				"§f▶ 任务目标：提交击杀回血模块",
-				"§7▶ 效果：击杀敌人后恢复生命值，战斗续航极强"
-			]
 			id: "790194BAAE069C15"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1330,14 +874,8 @@
 			}]
 			x: 13.5d
 			y: 2.0d
-		},
+		}
 		{
-			title: "§c等距稳定器"
-			subtitle: "§c保持身体姿态稳定"
-			description: [
-				"§f▶ 任务目标：提交等距稳定器",
-				"§7▶ 效果：稳定身体姿态，大幅提升攻击命中精度"
-			]
 			id: "3D0487536AF85219"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1347,14 +885,8 @@
 			}]
 			x: 14.5d
 			y: 2.0d
-		},
+		}
 		{
-			title: "§c微型转子"
-			subtitle: "§c高速微转子辅助运动"
-			description: [
-				"§f▶ 任务目标：提交微型转子",
-				"§7▶ 效果：内置微型转子，提升动作敏捷度"
-			]
 			id: "1B25DB385753BA72"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1364,14 +896,8 @@
 			}]
 			x: 15.5d
 			y: 2.0d
-		},
+		}
 		{
-			title: "§c第二心脏"
-			subtitle: "§c备用心脏辅助循环系统"
-			description: [
-				"§f▶ 任务目标：提交第二心脏",
-				"§7▶ 效果：内置备用心脏，濒死时自动启动急救"
-			]
 			id: "46ECC1943FC57485"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1381,14 +907,8 @@
 			}]
 			x: 16.5d
 			y: 2.0d
-		},
+		}
 		{
-			title: "§c威胁规避系统"
-			subtitle: "§c自动规避危险威胁"
-			description: [
-				"§f▶ 任务目标：提交威胁规避模块",
-				"§7▶ 效果：检测到致命威胁时自动闪避"
-			]
 			id: "1EA17F4E1E2EAC08"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1398,14 +918,8 @@
 			}]
 			x: 17.5d
 			y: 2.0d
-		},
+		}
 		{
-			title: "§c离合衬垫"
-			subtitle: "§c缓冲冲击的关节衬垫"
-			description: [
-				"§f▶ 任务目标：提交离合衬垫",
-				"§7▶ 效果：缓冲冲击伤害，降低受到的击退与冲击"
-			]
 			id: "3DD7BE556F543BEA"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1415,14 +929,8 @@
 			}]
 			x: 18.5d
 			y: 2.0d
-		},
+		}
 		{
-			title: "§c反馈回路"
-			subtitle: "§c战斗反馈增益回路"
-			description: [
-				"§f▶ 任务目标：提交反馈回路",
-				"§7▶ 效果：战斗中持续叠加增益，越战越强"
-			]
 			id: "7C4ACB4C7554E748"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1432,14 +940,8 @@
 			}]
 			x: 19.5d
 			y: 2.0d
-		},
+		}
 		{
-			title: "§c电磁回收器"
-			subtitle: "§c回收电磁能量的装置"
-			description: [
-				"§f▶ 任务目标：提交电磁回收器",
-				"§7▶ 效果：回收环境中的电磁能量，补充义体电力"
-			]
 			id: "0CC55B00CDAE10AB"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1449,16 +951,8 @@
 			}]
 			x: 20.5d
 			y: 2.0d
-		},
-
-		# ========== 第八行：防御护甲义体 ==========
+		}
 		{
-			title: "§a◆ 防御护甲义体"
-			subtitle: "§a外骨骼与皮肤层防御强化"
-			description: [
-				"§f▶ 分类节点：护甲、护盾、迷彩类防御义体",
-				"§7▶ 从外到内多层强化防御能力"
-			]
 			icon: {
 				id: "create:cogwheel"
 			}
@@ -1466,14 +960,8 @@
 			quest_enhance_disable_scroll_paging: false
 			x: 8.0d
 			y: 3.0d
-		},
+		}
 		{
-			title: "§a甲壳护甲"
-			subtitle: "§a生物甲壳外防御层"
-			description: [
-				"§f▶ 任务目标：提交甲壳护甲",
-				"§7▶ 效果：生成生物甲壳外层，提升穿刺与劈砍抗性"
-			]
 			id: "59E187A58BAF1EF7"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1483,14 +971,8 @@
 			}]
 			x: 9.5d
 			y: 3.0d
-		},
+		}
 		{
-			title: "§a反制外壳"
-			subtitle: "§a反弹伤害的反制装甲"
-			description: [
-				"§f▶ 任务目标：提交反制外壳",
-				"§7▶ 效果：受到近战攻击时反弹部分伤害给敌人"
-			]
 			id: "785FB813C176852F"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1500,14 +982,8 @@
 			}]
 			x: 10.5d
 			y: 3.0d
-		},
+		}
 		{
-			title: "§a疼痛编辑器"
-			subtitle: "§a阻断痛觉信号的神经模块"
-			description: [
-				"§f▶ 任务目标：提交疼痛编辑器",
-				"§7▶ 效果：阻断痛觉信号，受伤时不会产生硬直"
-			]
 			id: "2046FB40A95E6E7A"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1517,14 +993,8 @@
 			}]
 			x: 11.5d
 			y: 3.0d
-		},
+		}
 		{
-			title: "§a疼痛抑制器"
-			subtitle: "§a全面抑制疼痛感知"
-			description: [
-				"§f▶ 任务目标：提交疼痛抑制器",
-				"§7▶ 效果：全面抑制疼痛，大幅提升伤害耐受度"
-			]
 			id: "56631A3825BE1624"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1534,14 +1004,8 @@
 			}]
 			x: 12.5d
 			y: 3.0d
-		},
+		}
 		{
-			title: "§a外设逆转器"
-			subtitle: "§a逆转负面状态的装置"
-			description: [
-				"§f▶ 任务目标：提交外设逆转器",
-				"§7▶ 效果：自动清除并逆转身上的负面效果"
-			]
 			id: "3EC71AF02744AC2A"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1551,14 +1015,8 @@
 			}]
 			x: 13.5d
 			y: 3.0d
-		},
+		}
 		{
-			title: "§a近距护盾"
-			subtitle: "§a近身范围能量护盾"
-			description: [
-				"§f▶ 任务目标：提交近距护盾",
-				"§7▶ 效果：生成近身能量护盾，抵消近距离伤害"
-			]
 			id: "605C35C83DBDF25D"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1568,14 +1026,8 @@
 			}]
 			x: 14.5d
 			y: 3.0d
-		},
+		}
 		{
-			title: "§a光学迷彩"
-			subtitle: "§a主动光学隐身系统"
-			description: [
-				"§f▶ 任务目标：提交光学迷彩",
-				"§7▶ 效果：激活后进入光学隐身状态，极难被发现"
-			]
 			id: "7647CEEA602964E2"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1585,14 +1037,8 @@
 			}]
 			x: 15.5d
 			y: 3.0d
-		},
+		}
 		{
-			title: "§a几丁质层"
-			subtitle: "§a昆虫几丁质外骨骼层"
-			description: [
-				"§f▶ 任务目标：提交几丁质层",
-				"§7▶ 效果：生成几丁质外骨骼，轻量且高防御"
-			]
 			id: "3C70AD02C0DA160C"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1602,14 +1048,8 @@
 			}]
 			x: 16.5d
 			y: 3.0d
-		},
+		}
 		{
-			title: "§a我思晶格"
-			subtitle: "§a思维防御晶格屏障"
-			description: [
-				"§f▶ 任务目标：提交我思晶格",
-				"§7▶ 效果：精神防御屏障，抵抗心智类攻击与入侵"
-			]
 			id: "06CCDC9A03F6825B"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1619,14 +1059,8 @@
 			}]
 			x: 17.5d
 			y: 3.0d
-		},
+		}
 		{
-			title: "§a皮下护甲"
-			subtitle: "§a皮肤下的隐形护甲层"
-			description: [
-				"§f▶ 任务目标：提交皮下护甲",
-				"§7▶ 效果：皮肤下植入隐形护甲层，永久提升护甲值"
-			]
 			id: "7968793218110153"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1636,14 +1070,8 @@
 			}]
 			x: 18.5d
 			y: 3.0d
-		},
+		}
 		{
-			title: "§a震慑威仪"
-			subtitle: "§a威慑敌人的气势气场"
-			description: [
-				"§f▶ 任务目标：提交震慑威仪",
-				"§7▶ 效果：释放威慑气场，使弱小敌人产生恐惧"
-			]
 			id: "24F55AA7A64F840A"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1653,14 +1081,8 @@
 			}]
 			x: 19.5d
 			y: 3.0d
-		},
+		}
 		{
-			title: "§a距离护卫"
-			subtitle: "§a远程伤害衰减防护"
-			description: [
-				"§f▶ 任务目标：提交距离护卫",
-				"§7▶ 效果：衰减远程伤害，距离越远伤害越低"
-			]
 			id: "496B7360D1A2B11D"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1670,16 +1092,8 @@
 			}]
 			x: 20.5d
 			y: 3.0d
-		},
-
-		# ========== 第九行：运动肌腱义体 ==========
+		}
 		{
-			title: "§e◆ 运动肌腱义体"
-			subtitle: "§e腿部与运动能力强化"
-			description: [
-				"§f▶ 分类节点：肌腱、韧带、腿部运动类义体",
-				"§7▶ 全面提升移动、跳跃、攀爬等运动能力"
-			]
 			icon: {
 				id: "create:cogwheel"
 			}
@@ -1687,14 +1101,8 @@
 			quest_enhance_disable_scroll_paging: false
 			x: 8.0d
 			y: 4.0d
-		},
+		}
 		{
-			title: "§e詹金斯肌腱"
-			subtitle: "§e强化肌腱爆发力"
-			description: [
-				"§f▶ 任务目标：提交詹金斯肌腱",
-				"§7▶ 效果：强化肌腱爆发力，大幅提升跳跃高度"
-			]
 			id: "386A554F059D26BA"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1704,14 +1112,8 @@
 			}]
 			x: 9.5d
 			y: 4.0d
-		},
+		}
 		{
-			title: "§e李洛伊韧带系统"
-			subtitle: "§e全韧带强化系统"
-			description: [
-				"§f▶ 任务目标：提交李洛伊韧带系统",
-				"§7▶ 效果：全身韧带强化，大幅提升关节灵活性"
-			]
 			id: "77BD4DA014E3A20B"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1721,14 +1123,8 @@
 			}]
 			x: 10.5d
 			y: 4.0d
-		},
+		}
 		{
-			title: "§e山猫之爪"
-			subtitle: "§e猫科动物式攀爬爪"
-			description: [
-				"§f▶ 任务目标：提交山猫之爪",
-				"§7▶ 效果：植入攀爬爪，可攀爬垂直墙面"
-			]
 			id: "5D6BBAB681B66DA5"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1738,14 +1134,8 @@
 			}]
 			x: 11.5d
 			y: 4.0d
-		},
+		}
 		{
-			title: "§e强化脚踝"
-			subtitle: "§e加固脚踝承重结构"
-			description: [
-				"§f▶ 任务目标：提交强化脚踝",
-				"§7▶ 效果：加固脚踝结构，提升落地稳定性与负重"
-			]
 			id: "6E5C277582CAD7EE"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1755,14 +1145,8 @@
 			}]
 			x: 12.5d
 			y: 4.0d
-		},
+		}
 		{
-			title: "§e加固肌腱"
-			subtitle: "§e全身肌腱加固强化"
-			description: [
-				"§f▶ 任务目标：提交加固肌腱",
-				"§7▶ 效果：全身肌腱加固，提升力量与抗打击能力"
-			]
 			id: "7BA7DCD0018FBC21"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1772,16 +1156,8 @@
 			}]
 			x: 13.5d
 			y: 4.0d
-		},
-
-		# ========== 第十行：快速破解程序 ==========
+		}
 		{
-			title: "§d◆ 快速破解程序"
-			subtitle: "§d赛博黑客快速破解序列"
-			description: [
-				"§f▶ 分类节点：全套快速破解程序",
-				"§7▶ 包含控制、伤害、干扰、终极等各类破解效果"
-			]
 			icon: {
 				id: "create:cogwheel"
 			}
@@ -1789,14 +1165,8 @@
 			quest_enhance_disable_scroll_paging: false
 			x: 8.0d
 			y: 5.0d
-		},
+		}
 		{
-			title: "§d过热破解"
-			subtitle: "§d使目标义体过热过载"
-			description: [
-				"§f▶ 任务目标：提交过热快速破解",
-				"§7▶ 效果：使目标义体过热，造成持续火焰伤害"
-			]
 			id: "7BE5EAF53B05300C"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1806,14 +1176,8 @@
 			}]
 			x: 9.5d
 			y: 5.0d
-		},
+		}
 		{
-			title: "§d短路破解"
-			subtitle: "§d造成目标电路短路"
-			description: [
-				"§f▶ 任务目标：提交短路快速破解",
-				"§7▶ 效果：造成目标电路短路，产生电击伤害与僵直"
-			]
 			id: "6457AC18DA60AAE6"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1823,14 +1187,8 @@
 			}]
 			x: 10.5d
 			y: 5.0d
-		},
+		}
 		{
-			title: "§d传染破解"
-			subtitle: "§d可扩散的传染型破解"
-			description: [
-				"§f▶ 任务目标：提交传染快速破解",
-				"§7▶ 效果：破解效果会在多个目标间传染扩散"
-			]
 			id: "628B45E7EF0AC3C8"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1840,14 +1198,8 @@
 			}]
 			x: 11.5d
 			y: 5.0d
-		},
+		}
 		{
-			title: "§d突触烧毁"
-			subtitle: "§d直接烧毁目标神经突触"
-			description: [
-				"§f▶ 任务目标：提交突触烧毁快速破解",
-				"§7▶ 效果：直接烧毁目标神经，造成高额神经伤害"
-			]
 			id: "3747832927F7FBDA"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1857,14 +1209,8 @@
 			}]
 			x: 12.5d
 			y: 5.0d
-		},
+		}
 		{
-			title: "§d重启光学"
-			subtitle: "§d强制重启目标视觉系统"
-			description: [
-				"§f▶ 任务目标：提交重启光学快速破解",
-				"§7▶ 效果：强制重启目标光学义体，造成短暂致盲"
-			]
 			id: "1771ACDE6DDA1BB4"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1874,14 +1220,8 @@
 			}]
 			x: 13.5d
 			y: 5.0d
-		},
+		}
 		{
-			title: "§d武器故障"
-			subtitle: "§d使目标武器系统故障"
-			description: [
-				"§f▶ 任务目标：提交武器故障快速破解",
-				"§7▶ 效果：干扰目标武器系统，使其暂时无法攻击"
-			]
 			id: "29C8B27EA8F890A8"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1891,14 +1231,8 @@
 			}]
 			x: 14.5d
 			y: 5.0d
-		},
+		}
 		{
-			title: "§d致残运动"
-			subtitle: "§d瘫痪目标运动系统"
-			description: [
-				"§f▶ 任务目标：提交致残运动快速破解",
-				"§7▶ 效果：瘫痪目标运动系统，使其大幅减速"
-			]
 			id: "5CFA649063054D62"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1908,14 +1242,8 @@
 			}]
 			x: 15.5d
 			y: 5.0d
-		},
+		}
 		{
-			title: "§d义体故障"
-			subtitle: "§d全面瘫痪目标义体系统"
-			description: [
-				"§f▶ 任务目标：提交义体故障快速破解",
-				"§7▶ 效果：使目标全部义体故障，短时间失去强化"
-			]
 			id: "7FCECE4BBFD75D7E"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1925,14 +1253,8 @@
 			}]
 			x: 16.5d
 			y: 5.0d
-		},
+		}
 		{
-			title: "§d诱饵破解"
-			subtitle: "§d生成虚假信号诱饵"
-			description: [
-				"§f▶ 任务目标：提交诱饵快速破解",
-				"§7▶ 效果：生成虚假信号诱饵，吸引敌人注意力"
-			]
 			id: "6B001C4428A7ADE7"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1942,14 +1264,8 @@
 			}]
 			x: 17.5d
 			y: 5.0d
-		},
+		}
 		{
-			title: "§d请求支援"
-			subtitle: "§d伪造指令召唤虚假支援"
-			description: [
-				"§f▶ 任务目标：提交请求支援快速破解",
-				"§7▶ 效果：伪造支援指令，诱导敌人前往指定位置"
-			]
 			id: "780196F835F8095A"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1959,14 +1275,8 @@
 			}]
 			x: 18.5d
 			y: 5.0d
-		},
+		}
 		{
-			title: "§d记忆清除"
-			subtitle: "§d抹除目标近期记忆"
-			description: [
-				"§f▶ 任务目标：提交记忆清除快速破解",
-				"§7▶ 效果：抹除目标近期记忆，使其失去警戒"
-			]
 			id: "535F705D7E79B6AD"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1976,14 +1286,8 @@
 			}]
 			x: 19.5d
 			y: 5.0d
-		},
+		}
 		{
-			title: "§d系统崩溃"
-			subtitle: "§d强制目标系统全面崩溃"
-			description: [
-				"§f▶ 任务目标：提交系统崩溃快速破解",
-				"§7▶ 效果：使目标义体系统全面崩溃，长时间失去行动能力"
-			]
 			id: "2AF48889E54C8B3F"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -1993,14 +1297,8 @@
 			}]
 			x: 20.5d
 			y: 5.0d
-		},
+		}
 		{
-			title: "§d赛博精神病"
-			subtitle: "§d诱发目标赛博精神病发作"
-			description: [
-				"§f▶ 任务目标：提交赛博精神病快速破解",
-				"§7▶ 效果：诱发目标赛博精神病，使其不分敌我攻击"
-			]
 			id: "767587FB520F73BF"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -2010,14 +1308,8 @@
 			}]
 			x: 21.5d
 			y: 5.0d
-		},
+		}
 		{
-			title: "§d引爆手雷"
-			subtitle: "§d遥控引爆目标携带的爆炸物"
-			description: [
-				"§f▶ 任务目标：提交引爆手雷快速破解",
-				"§7▶ 效果：遥控引爆目标身上的爆炸物，造成高额伤害"
-			]
 			id: "0F0086394BF58B40"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -2027,14 +1319,8 @@
 			}]
 			x: 22.5d
 			y: 5.0d
-		},
+		}
 		{
-			title: "§d自毁程序"
-			subtitle: "§d强制目标义体自毁"
-			description: [
-				"§f▶ 任务目标：提交自毁快速破解",
-				"§c▶ 终极破解：强制目标义体自毁，造成致命伤害"
-			]
 			id: "3ED4CCE68C713150"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{
@@ -2044,14 +1330,8 @@
 			}]
 			x: 23.5d
 			y: 5.0d
-		},
+		}
 		{
-			title: "§d黑墙网关"
-			subtitle: "§d突破黑墙的终极网关程序"
-			description: [
-				"§f▶ 任务目标：提交黑墙网关快速破解",
-				"§d▶ 传说级破解：突破黑墙限制，释放终极网络力量"
-			]
 			id: "5E883B80AB9A7594"
 			quest_enhance_disable_scroll_paging: false
 			tasks: [{

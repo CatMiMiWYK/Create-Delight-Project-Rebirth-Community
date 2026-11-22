@@ -2961,7 +2961,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "3E13B992D9AE9966"
-				item: { count: 1, id: "delta_delight:zongzi" }
+				item: { components: { "ftbquests:missing_item": "delta_delight:zongzi" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 6.0d
@@ -3364,7 +3364,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "04CC6E8E224F5378"
-				item: { count: 1, id: "delta_delight:sweet_dumplings" }
+				item: { components: { "ftbquests:missing_item": "delta_delight:sweet_dumplings" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 14.0d
@@ -3963,7 +3963,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "2E3ECE4174B1C79A"
-				item: { count: 1, id: "delta_delight:sweet_dumplings" }
+				item: { components: { "ftbquests:missing_item": "delta_delight:sweet_dumplings" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 10.0d
@@ -4009,7 +4009,7 @@
 			size: 1.5d
 			tasks: [{
 				id: "77E4EA2E0F2C7C16"
-				item: { count: 1, id: "delta_delight:dumplings" }
+				item: { components: { "ftbquests:missing_item": "delta_delight:dumplings" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: -8.25d
@@ -4081,7 +4081,7 @@
 			size: 2.0d
 			tasks: [{
 				id: "0C7C20F5EA78900A"
-				item: { count: 1, id: "delta_delight:sweet_dumplings" }
+				item: { components: { "ftbquests:missing_item": "delta_delight:sweet_dumplings" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 5.0d
