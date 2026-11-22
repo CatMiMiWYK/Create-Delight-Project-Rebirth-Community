@@ -1,0 +1,13 @@
+name = "Bountiful Fares 3.0.13"
+filename = "[丰饶食记] bountifulfares-neoforge-1.21.1-3.0.13.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "56cb8a97cb067cd7ef9c47c3f00b652a9281b0a9"
+url = "https://cdn.modrinth.com/data/YgrSDjlb/versions/w8uM2PS4/bountifulfares-neoforge-1.21.1-3.0.13.jar"
+
+[update]
+[update.modrinth]
+mod-id = "YgrSDjlb"
+version = "w8uM2PS4"

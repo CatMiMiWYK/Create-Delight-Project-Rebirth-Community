@@ -1,0 +1,13 @@
+name = "Create Simulated Additions 0.2.3"
+filename = "create_simulated_additions-0.2.3-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6f622a8fb81fdcfc0c6e9f692c089eb534f868d4"
+url = "https://cdn.modrinth.com/data/rlv7S1aF/versions/tP7OCy3K/create_simulated_additions-0.2.3-neoforge-1.21.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "rlv7S1aF"
+version = "tP7OCy3K"

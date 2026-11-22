@@ -1,0 +1,13 @@
+name = "Create: Redstone Link GUI 1.21.1-1.9.2"
+filename = "[机械动力：红石信号终端GUI] createredstonelinkgui-1.21.1-1.9.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "408f1af35409f8931171dc9c5ab724b762bf65c1"
+url = "https://cdn.modrinth.com/data/GhtD1QcW/versions/s8Yw7I6l/createredstonelinkgui-1.21.1-1.9.2.jar"
+
+[update]
+[update.modrinth]
+mod-id = "GhtD1QcW"
+version = "s8Yw7I6l"

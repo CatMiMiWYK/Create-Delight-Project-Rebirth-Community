@@ -1,0 +1,13 @@
+name = "Create: Enchantment Industry 2.5.4 for Create 1.21.1-6.0.10"
+filename = "create-enchantment-industry-2.5.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "929a1ff0329f0033329f8c22bef785b2a8c4e776"
+url = "https://cdn.modrinth.com/data/JWGBpFUP/versions/WJ2VPWAG/create-enchantment-industry-2.5.4.jar"
+
+[update]
+[update.modrinth]
+mod-id = "JWGBpFUP"
+version = "WJ2VPWAG"

@@ -1,0 +1,13 @@
+name = "19.5.1"
+filename = "[AE2无线终端] ae2wtlib-19.5.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b1bee01393b15f1eb0f46d58862ef99234e1d337"
+url = "https://cdn.modrinth.com/data/pNabrMMw/versions/CxSEpEnO/ae2wtlib-19.5.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "pNabrMMw"
+version = "CxSEpEnO"

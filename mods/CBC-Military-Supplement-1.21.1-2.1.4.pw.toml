@@ -1,0 +1,13 @@
+name = "CBC Military Supplement 2.1.4-1.21.1"
+filename = "CBC-Military-Supplement-1.21.1-2.1.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4c8bfbf53170b187ff31d01c4ef00cdfb06e364d"
+url = "https://cdn.modrinth.com/data/WnQUCdnh/versions/lOHOokMh/CBC-Military-Supplement-1.21.1-2.1.4.jar"
+
+[update]
+[update.modrinth]
+mod-id = "WnQUCdnh"
+version = "lOHOokMh"

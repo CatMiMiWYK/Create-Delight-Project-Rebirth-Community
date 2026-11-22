@@ -1,0 +1,13 @@
+name = "EclipticSeasons-1.21.1-neoforge-0.15.0-rc-3-1.jar"
+filename = "EclipticSeasons-1.21.1-neoforge-0.15.0-rc-3-1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9eef25e33968ef56530bafa043b96da7fd4efcd3"
+url = "https://cdn.modrinth.com/data/ofdM7yJE/versions/p7byuyzM/EclipticSeasons-1.21.1-neoforge-0.15.0-rc-3-1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "ofdM7yJE"
+version = "p7byuyzM"

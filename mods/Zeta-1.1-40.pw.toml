@@ -1,0 +1,13 @@
+name = "1.1-40"
+filename = "Zeta-1.1-40.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "72f6efe421cfc0547c774ae8241d727b7d996754"
+url = "https://cdn.modrinth.com/data/MVARlG2f/versions/9GjNW2Gf/Zeta-1.1-40.jar"
+
+[update]
+[update.modrinth]
+mod-id = "MVARlG2f"
+version = "9GjNW2Gf"

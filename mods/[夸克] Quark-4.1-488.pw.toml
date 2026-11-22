@@ -1,0 +1,13 @@
+name = "4.1-488"
+filename = "[夸克] Quark-4.1-488.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "db882304edf822719b6f582b30a25c04b7f94889"
+url = "https://cdn.modrinth.com/data/qnQsVE2z/versions/pMjjsBGF/Quark-4.1-488.jar"
+
+[update]
+[update.modrinth]
+mod-id = "qnQsVE2z"
+version = "pMjjsBGF"

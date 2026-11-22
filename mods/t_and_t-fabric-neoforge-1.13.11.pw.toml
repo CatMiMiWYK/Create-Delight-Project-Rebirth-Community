@@ -1,0 +1,13 @@
+name = "(1.21.1) Towns and Towers 1.13.11 (NeoForge/Fabric/Quilt)"
+filename = "t_and_t-fabric-neoforge-1.13.11.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8f00e36a11568c0b66bbdf5c0e9ee492e511b303"
+url = "https://cdn.modrinth.com/data/DjLobEOy/versions/DZxwgj6V/t_and_t-fabric-neoforge-1.13.11.jar"
+
+[update]
+[update.modrinth]
+mod-id = "DjLobEOy"
+version = "DZxwgj6V"

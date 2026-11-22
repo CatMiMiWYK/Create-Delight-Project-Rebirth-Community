@@ -1,0 +1,13 @@
+name = "Create: FireFighting Additions 0.2.9-beta"
+filename = "createfirefightingadd-0.2.9-beta.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c9bd1d4b36f381b394cb2da1cc14e2dbc08b8a19"
+url = "https://cdn.modrinth.com/data/tlmPPRct/versions/tow8U2e7/createfirefightingadd-0.2.9-beta.jar"
+
+[update]
+[update.modrinth]
+mod-id = "tlmPPRct"
+version = "tow8U2e7"

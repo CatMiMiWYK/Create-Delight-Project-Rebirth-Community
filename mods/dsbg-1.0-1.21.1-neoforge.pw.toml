@@ -1,0 +1,13 @@
+name = "Detected setBlock Be Gone 1.0-1.21.1"
+filename = "dsbg-1.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "868744bbd85a21f0c645a0ae1853268aa8484853"
+url = "https://cdn.modrinth.com/data/zv7fYVyQ/versions/FMnTQvft/dsbg-1.0-1.21.1-neoforge.jar"
+
+[update]
+[update.modrinth]
+mod-id = "zv7fYVyQ"
+version = "FMnTQvft"

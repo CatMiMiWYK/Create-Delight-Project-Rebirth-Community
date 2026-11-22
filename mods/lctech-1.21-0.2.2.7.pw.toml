@@ -1,0 +1,13 @@
+name = "Lightman's Currency Tech 1.21-0.2.2.7"
+filename = "lctech-1.21-0.2.2.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b722d564ded88fcaa6646950a1e3ca1fff892558"
+url = "https://cdn.modrinth.com/data/US8EsYXT/versions/touwuiOG/lctech-1.21-0.2.2.7.jar"
+
+[update]
+[update.modrinth]
+mod-id = "US8EsYXT"
+version = "touwuiOG"

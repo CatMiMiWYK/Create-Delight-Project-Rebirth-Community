@@ -1,0 +1,13 @@
+name = "[NeoForge] mc1.21.1-0.9.5"
+filename = "[钠 · 扩展] sodium-extra-neoforge-0.9.5+mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6ca433df0ad08ce8413582e75dcae7619414a068"
+url = "https://cdn.modrinth.com/data/PtjYWJkn/versions/T819dLGI/sodium-extra-neoforge-0.9.5%2Bmc1.21.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "PtjYWJkn"
+version = "T819dLGI"

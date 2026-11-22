@@ -1,0 +1,13 @@
+name = "Feywild 5.6.4"
+filename = "feywild-1.21.1-5.6.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e59b68dd85b92ebbdbde478ea4e52fdb8b84c9d0"
+url = "https://cdn.modrinth.com/data/BCfFCoTU/versions/9KU0gfux/feywild-1.21.1-5.6.4.jar"
+
+[update]
+[update.modrinth]
+mod-id = "BCfFCoTU"
+version = "9KU0gfux"

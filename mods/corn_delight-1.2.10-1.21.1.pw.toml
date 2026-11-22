@@ -1,0 +1,13 @@
+name = "Corn Delight 1.2.10-1.21.1"
+filename = "corn_delight-1.2.10-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "644fa3a8a9ea1be375c1aefff5cf919e36a7835f"
+url = "https://cdn.modrinth.com/data/uxLAKWU8/versions/JtT5ioNz/corn_delight-1.2.10-1.21.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "uxLAKWU8"
+version = "JtT5ioNz"

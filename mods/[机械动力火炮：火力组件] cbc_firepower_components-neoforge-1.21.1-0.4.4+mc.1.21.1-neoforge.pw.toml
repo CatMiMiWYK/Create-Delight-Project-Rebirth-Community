@@ -1,0 +1,13 @@
+name = "CBC: Firepower Components 0.4.4 閳?NeoForge 1.21.1"
+filename = "[机械动力火炮：火力组件] cbc_firepower_components-neoforge-1.21.1-0.4.4+mc.1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "91a542d4d603d6db1a3cb2fc6f3a9eb63c944698"
+url = "https://cdn.modrinth.com/data/fRWr6eJq/versions/ib0YOkuc/cbc_firepower_components-neoforge-1.21.1-0.4.4%2Bmc.1.21.1-neoforge.jar"
+
+[update]
+[update.modrinth]
+mod-id = "fRWr6eJq"
+version = "ib0YOkuc"

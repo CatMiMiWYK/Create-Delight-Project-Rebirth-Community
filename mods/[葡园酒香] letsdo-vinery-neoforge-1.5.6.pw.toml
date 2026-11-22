@@ -1,0 +1,13 @@
+name = "vinery-1.5.6 [1.21.1-neoforge]"
+filename = "[葡园酒香] letsdo-vinery-neoforge-1.5.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2e2866ba9abdfff57509b291b76567054e1d5065"
+url = "https://cdn.modrinth.com/data/1DWmBJVA/versions/NmoLFrhq/letsdo-vinery-neoforge-1.5.6.jar"
+
+[update]
+[update.modrinth]
+mod-id = "1DWmBJVA"
+version = "NmoLFrhq"

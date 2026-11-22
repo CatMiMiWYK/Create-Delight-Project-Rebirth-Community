@@ -1,0 +1,13 @@
+name = "ElysiumAPI-1.21.1-2.0.1"
+filename = "ElysiumAPI-1.21.1-2.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "01754addbc1d0607d81fcd37e0605138bec4ceaf"
+url = "https://cdn.modrinth.com/data/6YTvv3aI/versions/d2JaQ362/ElysiumAPI-1.21.1-2.0.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "6YTvv3aI"
+version = "d2JaQ362"

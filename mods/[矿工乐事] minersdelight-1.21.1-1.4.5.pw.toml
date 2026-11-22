@@ -1,0 +1,13 @@
+name = "Miner's Delight 1.4.5"
+filename = "[矿工乐事] minersdelight-1.21.1-1.4.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9361a43c3b2cfeda977d34a28e25a6e089465dcc"
+url = "https://cdn.modrinth.com/data/qMxbM4BQ/versions/YUHbwbgQ/minersdelight-1.21.1-1.4.5.jar"
+
+[update]
+[update.modrinth]
+mod-id = "qMxbM4BQ"
+version = "YUHbwbgQ"

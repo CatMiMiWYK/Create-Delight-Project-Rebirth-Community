@@ -1,0 +1,13 @@
+name = "[Neoforge 1.21.1] 1.0.0"
+filename = "AlwaysEat-neoforge-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5948137fed00d7bf3fe688e1aecc310b4fa5aaf7"
+url = "https://cdn.modrinth.com/data/yasvseig/versions/8qtPbGnq/AlwaysEat-neoforge-1.0.0.jar"
+
+[update]
+[update.modrinth]
+mod-id = "yasvseig"
+version = "8qtPbGnq"

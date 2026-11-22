@@ -1,0 +1,13 @@
+name = "Create Confectionery 1.1.3.b"
+filename = "[机械动力：甜食] create-confectionery1.21.1_v1.1.3b.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "47e235efa862c5cbea53fdf8346d4c499674defa"
+url = "https://cdn.modrinth.com/data/WPE5gRs9/versions/ndnETBEN/create-confectionery1.21.1_v1.1.3b.jar"
+
+[update]
+[update.modrinth]
+mod-id = "WPE5gRs9"
+version = "ndnETBEN"

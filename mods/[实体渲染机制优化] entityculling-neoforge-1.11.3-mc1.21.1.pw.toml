@@ -1,0 +1,13 @@
+name = "1.11.3-1.21.1 - NeoForge"
+filename = "[实体渲染机制优化] entityculling-neoforge-1.11.3-mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f122f84f329793675b2625d51b77f990d7de3579"
+url = "https://cdn.modrinth.com/data/NNAgCjsB/versions/eieYbWYb/entityculling-neoforge-1.11.3-mc1.21.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "NNAgCjsB"
+version = "eieYbWYb"

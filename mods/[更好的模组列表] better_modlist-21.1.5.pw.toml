@@ -1,0 +1,13 @@
+name = "21.1.5"
+filename = "[更好的模组列表] better_modlist-21.1.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f562b7e1a05deb3b8bb8e1bd7958fc1dbd99b626"
+url = "https://cdn.modrinth.com/data/sbpqhzIG/versions/QRL2q28j/better_modlist-21.1.5.jar"
+
+[update]
+[update.modrinth]
+mod-id = "sbpqhzIG"
+version = "QRL2q28j"

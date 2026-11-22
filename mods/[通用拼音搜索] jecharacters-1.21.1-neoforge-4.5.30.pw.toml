@@ -1,0 +1,13 @@
+name = "JustEnoughCharacters 4.5.30"
+filename = "[通用拼音搜索] jecharacters-1.21.1-neoforge-4.5.30.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1fcdebfe66b3477c1826948b7458a01bcf3d8930"
+url = "https://cdn.modrinth.com/data/I7k4B65h/versions/iNnJuUnx/jecharacters-1.21.1-neoforge-4.5.30.jar"
+
+[update]
+[update.modrinth]
+mod-id = "I7k4B65h"
+version = "iNnJuUnx"

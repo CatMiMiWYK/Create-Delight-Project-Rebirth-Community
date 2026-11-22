@@ -1,0 +1,13 @@
+name = "0.6.1+1.21.1"
+filename = "Northstar-0.6.1+1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1f588a45611ad29a0434fff235e187d925374252"
+url = "https://cdn.modrinth.com/data/UZiq3QVW/versions/g1gCeovO/Northstar-0.6.1%2B1.21.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "UZiq3QVW"
+version = "g1gCeovO"

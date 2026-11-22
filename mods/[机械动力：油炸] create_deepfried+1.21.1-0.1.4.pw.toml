@@ -1,0 +1,13 @@
+name = "Create: Deepfried 0.1.4 1.21.1-neoforge"
+filename = "[机械动力：油炸] create_deepfried+1.21.1-0.1.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "323ce4549d31fcd8aec1f409b0132305776c968e"
+url = "https://cdn.modrinth.com/data/76TqKW7O/versions/7hnhHENi/create_deepfried%2B1.21.1-0.1.4.jar"
+
+[update]
+[update.modrinth]
+mod-id = "76TqKW7O"
+version = "7hnhHENi"

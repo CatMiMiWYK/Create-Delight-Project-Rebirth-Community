@@ -1,0 +1,13 @@
+name = "customportalapi-reforged 1.2.2"
+filename = "cpapireforged-neo-1.21.1-1.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "9535f872717c530b9638fe49a8fcac9b58b3cc54"
+url = "https://cdn.modrinth.com/data/VepYPOdy/versions/lowfyLfO/cpapireforged-neo-1.21.1-1.2.2.jar"
+
+[update]
+[update.modrinth]
+mod-id = "VepYPOdy"
+version = "lowfyLfO"

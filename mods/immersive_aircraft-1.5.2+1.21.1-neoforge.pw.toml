@@ -1,0 +1,13 @@
+name = "[NeoForge 1.21.1] Immersive Aircraft - 1.5.2"
+filename = "immersive_aircraft-1.5.2+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "6f7dded9292e8bd32feb24082aad2987c72af908"
+url = "https://cdn.modrinth.com/data/x3HZvrj6/versions/ZZTlNkV9/immersive_aircraft-1.5.2%2B1.21.1-neoforge.jar"
+
+[update]
+[update.modrinth]
+mod-id = "x3HZvrj6"
+version = "ZZTlNkV9"

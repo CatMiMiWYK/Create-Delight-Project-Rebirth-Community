@@ -1,0 +1,13 @@
+name = "Festive Delight 2.0.0"
+filename = "[节日乐事] festive_delight-2.0.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e440a1fe3df842fc198d9ef68f31275d0115d433"
+url = "https://cdn.modrinth.com/data/AsUUCoXX/versions/FP8ZwEus/festive_delight-2.0.0-neoforge-1.21.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "AsUUCoXX"
+version = "FP8ZwEus"

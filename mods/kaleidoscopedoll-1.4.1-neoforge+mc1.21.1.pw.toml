@@ -1,0 +1,13 @@
+name = "Kaleidoscope Doll 1.4.1-neoforge+mc1.21.1"
+filename = "kaleidoscopedoll-1.4.1-neoforge+mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "23cb712e078ac6025035d26332d5c5b044c985f5"
+url = "https://cdn.modrinth.com/data/vQLjjxNs/versions/FV2DGV0P/kaleidoscopedoll-1.4.1-neoforge%2Bmc1.21.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "vQLjjxNs"
+version = "FV2DGV0P"

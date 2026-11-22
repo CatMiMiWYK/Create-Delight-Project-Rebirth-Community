@@ -1,0 +1,7 @@
+{
+  "replace": true,
+  "values": [
+    "#northstar:mercury_biomes",
+    "terralith:orchid_swamp"
+  ]
+}

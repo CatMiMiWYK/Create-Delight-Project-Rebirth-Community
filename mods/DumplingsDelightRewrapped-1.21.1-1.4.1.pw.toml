@@ -1,0 +1,13 @@
+name = "Dumplings Delight Rewrapped 1.4.1 - 1.21.1"
+filename = "DumplingsDelightRewrapped-1.21.1-1.4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "69ab0adfb311126117270eb77e0740d0119193dc"
+url = "https://cdn.modrinth.com/data/DqKMBArS/versions/WScarfgZ/DumplingsDelightRewrapped-1.21.1-1.4.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "DqKMBArS"
+version = "WScarfgZ"

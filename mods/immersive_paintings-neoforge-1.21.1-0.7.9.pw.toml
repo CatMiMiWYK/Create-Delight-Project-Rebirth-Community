@@ -1,0 +1,13 @@
+name = "[NeoForge 1.21.1] Immersive Paintings - 0.7.9"
+filename = "immersive_paintings-neoforge-1.21.1-0.7.9.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0386ff2db20edfcafc890760adb96073cd38c1a2"
+url = "https://cdn.modrinth.com/data/6txNkua3/versions/ItQ1UJGH/immersive_paintings-neoforge-1.21.1-0.7.9.jar"
+
+[update]
+[update.modrinth]
+mod-id = "6txNkua3"
+version = "ItQ1UJGH"

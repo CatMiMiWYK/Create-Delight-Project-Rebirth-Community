@@ -1,0 +1,13 @@
+name = "Create Aeronautics Physics Gantry 1.1.2"
+filename = "createaerophysicsgantry-1.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5e43ca98a079870be1589ecf19633d388fa08147"
+url = "https://cdn.modrinth.com/data/tptzZZl3/versions/3XQqPCsE/createaerophysicsgantry-1.1.2.jar"
+
+[update]
+[update.modrinth]
+mod-id = "tptzZZl3"
+version = "3XQqPCsE"

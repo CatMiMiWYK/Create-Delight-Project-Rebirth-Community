@@ -1,0 +1,13 @@
+name = "Create Propulsion: Simulated 1.1.5"
+filename = "[机械动力：推进工程] createpropulsion-1.1.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "928e9428ee92d07426c296b04a7fffb1e737e290"
+url = "https://cdn.modrinth.com/data/ApkoHNO9/versions/H13U56dc/createpropulsion-1.1.5.jar"
+
+[update]
+[update.modrinth]
+mod-id = "ApkoHNO9"
+version = "H13U56dc"

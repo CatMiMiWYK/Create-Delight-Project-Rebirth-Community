@@ -1,0 +1,13 @@
+name = "2.0.0 for Neoforge 1.21.1"
+filename = "[RS 无限范围增幅卡] rsinfinitybooster-neoforge-2.0.0+mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "823c3a0d7082a0a812b653bc62b6f82d47f54212"
+url = "https://cdn.modrinth.com/data/Sjzdj2cy/versions/NBulw2vg/rsinfinitybooster-neoforge-2.0.0%2Bmc1.21.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "Sjzdj2cy"
+version = "NBulw2vg"

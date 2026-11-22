@@ -1,0 +1,13 @@
+name = "Create: Mechanical spawner 1.3.2-6.0.10 for mc1.21.1"
+filename = "[机械动力：动力刷怪笼] create_mechanical_spawner-1.21.1-1.3.2-6.0.10.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d9a5a2ee44238e4a90f70057ba9ec8414594fe24"
+url = "https://cdn.modrinth.com/data/T1hmeGi9/versions/k7Fepzl4/create_mechanical_spawner-1.21.1-1.3.2-6.0.10.jar"
+
+[update]
+[update.modrinth]
+mod-id = "T1hmeGi9"
+version = "k7Fepzl4"

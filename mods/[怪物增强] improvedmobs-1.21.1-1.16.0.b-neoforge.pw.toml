@@ -1,0 +1,13 @@
+name = "improvedmobs-1.21.1-1.16.0.b-neoforge.jar"
+filename = "[怪物增强] improvedmobs-1.21.1-1.16.0.b-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "91386d7925bdb72309468749ad3b2f761e5e233f"
+url = "https://cdn.modrinth.com/data/23MovWyi/versions/bgyn3PYl/improvedmobs-1.21.1-1.16.0.b-neoforge.jar"
+
+[update]
+[update.modrinth]
+mod-id = "23MovWyi"
+version = "bgyn3PYl"

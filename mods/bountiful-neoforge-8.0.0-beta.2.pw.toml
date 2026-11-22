@@ -1,0 +1,13 @@
+name = "Bountiful 8.0.0-beta.2"
+filename = "bountiful-neoforge-8.0.0-beta.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "8c1786d2850bd15c3a2dd0f50fccfda09125faa5"
+url = "https://cdn.modrinth.com/data/BpwWFOVM/versions/swTb6NU9/bountiful-neoforge-8.0.0-beta.2.jar"
+
+[update]
+[update.modrinth]
+mod-id = "BpwWFOVM"
+version = "swTb6NU9"

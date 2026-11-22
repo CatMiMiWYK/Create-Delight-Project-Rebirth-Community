@@ -1,0 +1,13 @@
+name = "Advanced Loot Info 1.21.1-2.5.0"
+filename = "[高级战利品信息显示] AdvancedLootInfo-neoforge-1.21.1-2.5.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d640286f05ff6417af467ba25e92f7f879cd888d"
+url = "https://cdn.modrinth.com/data/PEPVViac/versions/adxS0PUF/AdvancedLootInfo-neoforge-1.21.1-2.5.0.jar"
+
+[update]
+[update.modrinth]
+mod-id = "PEPVViac"
+version = "adxS0PUF"

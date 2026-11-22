@@ -1,0 +1,1424 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	ilename: "cosmonautics"
+	group: "7A00000000000001"
+	icon: {
+		id: "rocketnautics:sputnik"
+	}
+	id: "233C32A2D7234257"
+	images: [ ]
+	order_index: 15
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			title: "§e§l宇航学 · 从这里起飞"
+			subtitle: "§8Create Cosmonautics 章节起点"
+			description: [
+				"§f▶ 这一章把钛材、发动机、分离、控制与外设编程连成一整张图"
+				"§7▶ 左下的材料线起步造发动机，右侧是控制与感知，下方是穿戴与月面"
+				"§a▶ 依赖线本身就是流程图：材料 → 结构 → 动力 → 分离 → 控制"
+				"§c▶ 顺着箭头走不会卡，跳着做只会缺料"
+			]
+			id: "8B2B01FDF1614BC8"
+			quest_enhance_disable_scroll_paging: false
+			tasks: [{
+				id: "19402EA1A7D7443F"
+				type: "checkmark"
+			}]
+			shape: "hexagon"
+			size: 2d
+			x: 0.0d
+			y: -20.0d
+		}
+		{
+			title: "§f§l钛矿石"
+			subtitle: "§8高海拔与地底才有的白金属"
+			description: [
+				"§f▶ 用途：全章唯一的原料线，越往后越吃钛"
+				"§7▶ 用法：高海拔或深层开采；深板岩款要钻石镐以上"
+				"§c▶ 浅层几乎刷不到，往深处挖才有量"
+			]
+			id: "8699974A0447437E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "0633A4A3BAFC4719"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "75FF28A9484E473E"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [
+				{
+					id: "CA52EAFA019E4652"
+					item: { count: 1, id: "rocketnautics:titanium_ore" }
+					type: "item"
+				}
+				{
+					id: "3CE26E7C8EA94909"
+					item: { count: 1, id: "rocketnautics:deepslate_titanium_ore" }
+					type: "item"
+				}
+			]
+			dependencies: ["8B2B01FDF1614BC8"]
+			x: 0.0d
+			y: -15.6d
+		}
+		{
+			title: "§7§l粗钛与粉碎粗钛"
+			subtitle: "§8先碎再炼，出率更高"
+			description: [
+				"§f▶ 用途：粗钛是未精炼形态，粉碎后进熔炉或高炉"
+				"§7▶ 用法：过一遍 Create 粉碎轮再烧，比直接烧多出一成"
+			]
+			id: "17970062808B41D5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "EC01B7A5C1EC4272"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "53773294002A4658"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [
+				{
+					id: "1A169045CD7F4E1F"
+					item: { count: 1, id: "rocketnautics:raw_titanium" }
+					type: "item"
+				}
+				{
+					id: "A38D986B8EF248FD"
+					item: { count: 1, id: "rocketnautics:crushed_raw_titanium" }
+					type: "item"
+				}
+			]
+			dependencies: ["8699974A0447437E"]
+			x: 0.0d
+			y: -12.0d
+		}
+		{
+			title: "§f§l钛锭"
+			subtitle: "§8一切火箭配方的基础单位"
+			description: [
+				"§f▶ 用途：绝大多数航天配方的通用原料"
+				"§7▶ 用法：九粒合一锭，也能拆回粒；先炼一大炉再动手"
+			]
+			id: "74DCC70C0F4E4FC9"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "30A9379B50B74F53"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "2669E5C6347545DD"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [
+				{
+					id: "239877D24AF145CB"
+					item: { count: 1, id: "rocketnautics:titanium_ingot" }
+					type: "item"
+				}
+				{
+					id: "A357593E67594B64"
+					item: { count: 1, id: "rocketnautics:titanium_nugget" }
+					type: "item"
+				}
+			]
+			dependencies: ["17970062808B41D5"]
+			x: 0.0d
+			y: -8.4d
+		}
+		{
+			title: "§f§l钛板"
+			subtitle: "§8箭体与燃料箱的皮"
+			description: [
+				"§f▶ 用途：压制板材，做箭体外壳与燃料箱"
+				"§7▶ 用法：走 Create 压板机，一次多压几张备用"
+			]
+			id: "04FD203C70CA4173"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "5D7BC5A46A894EC6"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "E2F4C64349B34C49"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "FC2BC1AB65EF4618"
+				item: { count: 1, id: "rocketnautics:titanium_sheet" }
+				type: "item"
+			}]
+			dependencies: ["74DCC70C0F4E4FC9"]
+			x: 0.0d
+			y: -4.8d
+		}
+		{
+			title: "§f§l钛合金"
+			subtitle: "§8强度与耐热都翻倍"
+			description: [
+				"§f▶ 用途：涡轮泵、喷管、承力支架全要合金版"
+				"§7▶ 用法：钛配多种金属熔合，合金板再压一层就是薄板"
+			]
+			id: "5413032D260D4F3E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "4385868645334FE1"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "A29D7F6B411F4ABC"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "D5A8D46779DA4379"
+					item: { count: 1, id: "rocketnautics:titanium_alloy" }
+					type: "item"
+				}
+				{
+					id: "116D175ADE7045F3"
+					item: { count: 1, id: "rocketnautics:titanium_alloy_sheet" }
+					type: "item"
+				}
+				{
+					id: "9BF213B6DEF2450C"
+					item: { count: 1, id: "rocketnautics:titanium_alloy_nugget" }
+					type: "item"
+				}
+			]
+			dependencies: ["04FD203C70CA4173"]
+			shape: "gear"
+			size: 2d
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			title: "§7§l高强度防护外壳"
+			subtitle: "§8发烧部件的统一外皮"
+			description: [
+				"§f▶ 用途：给发动机舱与承力结构包壳，也做部件外壳"
+				"§7▶ 用法：外形统一便于接线与贴标识，先备一批"
+			]
+			id: "88DAF52662F24634"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "8455C94F3518405A"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "E7598BB186364A79"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "088B06D323D549E8"
+				item: { count: 1, id: "rocketnautics:titanium_casing" }
+				type: "item"
+			}]
+			dependencies: ["5413032D260D4F3E"]
+			x: -5.4d
+			y: -2.4d
+		}
+		{
+			title: "§7§l发动机喷管"
+			subtitle: "§8把燃气变成推力"
+			description: [
+				"§f▶ 用途：燃烧室的高压燃气从这里喷出，推力效率靠它"
+				"§7▶ 用法：装在发动机底部，钟形开口朝下"
+				"§c▶ 运转时正下方别站人，也别放可燃物"
+			]
+			id: "2B503240531C4E51"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "D4C55861EA1647D9"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "3C5602EB0BE34E5D"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "7CA77CEB2A25465A"
+				item: { count: 1, id: "rocketnautics:engine_nozzle" }
+				type: "item"
+			}]
+			dependencies: ["5413032D260D4F3E"]
+			x: 0.0d
+			y: 4.8d
+		}
+		{
+			title: "§7§l发动机循环管路"
+			subtitle: "§8扳手切换热力循环"
+			description: [
+				"§f▶ 用途：决定闭式、开式、全流量、膨胀四种循环"
+				"§7▶ 用法：拿扳手右键切换；不同循环推力与耗油差别很大"
+			]
+			id: "7A8127DD66EA4D9F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "76BF3E0EEE5A47CB"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "3BA2694D377F42A2"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "A149472BCFCC47A1"
+				item: { count: 1, id: "rocketnautics:engine_pipes" }
+				type: "item"
+			}]
+			dependencies: ["2B503240531C4E51"]
+			x: -4.8d
+			y: 7.4d
+		}
+		{
+			title: "§7§l发动机支架"
+			subtitle: "§8把推力传回箭体"
+			description: [
+				"§f▶ 用途：重型承力结构，防止推力把箭体顶穿"
+				"§7▶ 用法：发动机与箭体之间必须垫一层，别直接贴着装"
+			]
+			id: "B09E365418314C45"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "48F99E552597488A"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "768C701E0C974E36"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "1875A5D9B02E4FA3"
+				item: { count: 1, id: "rocketnautics:thruster_mount" }
+				type: "item"
+			}]
+			dependencies: ["7A8127DD66EA4D9F"]
+			x: 4.8d
+			y: 7.4d
+		}
+		{
+			title: "§6§l火箭发动机"
+			subtitle: "§8液体燃料的核心机"
+			description: [
+				"§f▶ 用途：持续供给熔岩推进剂即可产生推力"
+				"§7▶ 用法：推力由泵的转速调控，转速就是油门"
+				"§c▶ 尾焰温度极高，起飞台下别堆东西"
+			]
+			id: "502D815937D44029"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "7D637B51072F4F59"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "B4F90D8ACDA94186"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [{
+				id: "1A01A05949A9448B"
+				item: { count: 1, id: "rocketnautics:rocket_thruster" }
+				type: "item"
+			}]
+			dependencies: ["7A8127DD66EA4D9F", "B09E365418314C45"]
+			shape: "hexagon"
+			size: 1.75d
+			x: 0.0d
+			y: 10.8d
+		}
+		{
+			title: "§b§l管路固定接头"
+			subtitle: "§8柔性走线的落点"
+			description: [
+				"§f▶ 用途：两处远距离设备之间的软管接口"
+				"§7▶ 用法：放两个接头再用软管相连，液位自动平衡、压力双向互通"
+			]
+			id: "1F255C353ADD4FC1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "F3765E7A0C974033"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "ED66054B7E4D4550"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "C8E88B416283407A"
+				item: { count: 1, id: "rocketnautics:hose_anchor" }
+				type: "item"
+			}]
+			dependencies: ["7A8127DD66EA4D9F"]
+			x: -8.6d
+			y: 9.6d
+		}
+		{
+			title: "§b§l流体软管"
+			subtitle: "§8能绕弯的输油管"
+			description: [
+				"§f▶ 用途：连接两个接头，生成实体柔性通路"
+				"§7▶ 用法：先点第一个接头再点第二个；Shift 点空中可拆除"
+				"§c▶ 里面灌的是熔岩，别当吸管用"
+			]
+			id: "0783EA0E13F744AE"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "CC321462E5DA4E76"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "480DFCFB23F84BC6"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "18CDD7211BFF4C55"
+				item: { count: 1, id: "rocketnautics:fluid_hose" }
+				type: "item"
+			}]
+			dependencies: ["1F255C353ADD4FC1"]
+			x: -12.0d
+			y: 11.4d
+		}
+		{
+			title: "§6§l矢量火箭发动机"
+			subtitle: "§8靠摆动换航向"
+			description: [
+				"§f▶ 用途：可转向发动机，侧向红石信号控制喷管倾角"
+				"§7▶ 用法：省掉一整套姿控发动机，俯仰偏航都靠它一个"
+			]
+			id: "E8A250FED49A4D05"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "F62108751AD04082"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "FAAC7DAED0ED4DC8"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "ED086C89C1644BD2"
+				item: { count: 1, id: "rocketnautics:vector_thruster" }
+				type: "item"
+			}]
+			dependencies: ["502D815937D44029"]
+			x: -5.8d
+			y: 13.8d
+		}
+		{
+			title: "§c§l固体火箭发动机"
+			subtitle: "§8一点就着的助推器"
+			description: [
+				"§f▶ 用途：巨大的初始推力，燃料是煤炭块"
+				"§7▶ 用法：只在起飞段用，烧完就分离扔掉"
+				"§c▶ 点火后不能调推力也关不掉，配平没做好就解体的那种"
+			]
+			id: "B55CBEC1C25548AD"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "BA901E3396A8426A"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "414CC96C0AB4488B"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "62AA14C758234FC6"
+				item: { count: 1, id: "rocketnautics:booster_thruster" }
+				type: "item"
+			}]
+			dependencies: ["502D815937D44029"]
+			x: -0.6d
+			y: 15.0d
+		}
+		{
+			title: "§b§l姿控发动机"
+			subtitle: "§8真空里的微调"
+			description: [
+				"§f▶ 用途：真空环境下的高精度姿态修正，靠压缩气体工作"
+				"§7▶ 用法：四角各放一组，小推力多次点，别猛推"
+			]
+			id: "5AA28C9138944359"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "ED0F25CB11AD48BA"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "3EE92DEC74DA4B55"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "0D2F4EB2D3D54142"
+				item: { count: 1, id: "rocketnautics:rcs_thruster" }
+				type: "item"
+			}]
+			dependencies: ["502D815937D44029"]
+			x: 4.6d
+			y: 15.0d
+		}
+		{
+			title: "§e§l创造火箭发动机"
+			subtitle: "§8试车台上的作弊器"
+			description: [
+				"§f▶ 用途：不吃燃料，最高 10,000 N 纯净推力"
+				"§7▶ 用法：推力与红石信号强度成正比，做配平与试车最方便"
+			]
+			id: "CE5B8117D0A94492"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "613BC20A72E24AE3"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "E1F8F3DE270140F5"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "0DA0C3F9EDB44632"
+				item: { count: 1, id: "rocketnautics:creative_thruster" }
+				type: "item"
+			}]
+			dependencies: ["E8A250FED49A4D05"]
+			x: -9.6d
+			y: 16.6d
+		}
+		{
+			title: "§c§l分离器"
+			subtitle: "§8可控爆炸，甩掉空油箱"
+			description: [
+				"§f▶ 用途：级间分离的爆炸螺栓，扔掉死重提性能"
+				"§7▶ 用法：红石脉冲触发，飞过一段就炸开一级"
+			]
+			id: "BBBEDD1892F34C18"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "99F7C0C7A21A4B96"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "B3AAF2A027874D2B"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "A8209C342B10484C"
+				item: { count: 1, id: "rocketnautics:separator" }
+				type: "item"
+			}]
+			dependencies: ["502D815937D44029"]
+			x: 9.2d
+			y: 13.6d
+		}
+		{
+			title: "§c§l装药分离器"
+			subtitle: "§8更强力的一刀"
+			description: [
+				"§f▶ 用途：爆炸螺栓加小型聚能装药，分离更彻底"
+				"§7▶ 用法：多层结构才用；注意别把要留的舱段也崩掉"
+			]
+			id: "B225224B8F584594"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "DF3F04FDE0244B47"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "C4BE6FF084B9468D"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "42D71965317D4670"
+				item: { count: 1, id: "rocketnautics:separator_charge" }
+				type: "item"
+			}]
+			dependencies: ["BBBEDD1892F34C18"]
+			x: 12.6d
+			y: 15.8d
+		}
+		{
+			title: "§c§l传动分离器"
+			subtitle: "§8带着传动杆一起断"
+			description: [
+				"§f▶ 用途：分离时还要断开传动轴的场合"
+				"§7▶ 用法：装在齿轮箱与发动机之间，脉冲一响轴与结构同时脱开"
+			]
+			id: "6FD3CA7161DF4FE3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "0FD538CDCC2748F5"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "FF758B2155D04195"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "B8F72AFFDC1F4EF0"
+				item: { count: 1, id: "rocketnautics:separator_shaft" }
+				type: "item"
+			}]
+			dependencies: ["B225224B8F584594"]
+			x: 15.6d
+			y: 17.6d
+		}
+		{
+			title: "§d§l斯普特尼克 1 号"
+			subtitle: "§8会哔哔叫的金属土豆"
+			description: [
+				"§f▶ 用途：永久维持区块加载，同步回传生物群系色彩数据"
+				"§7▶ 用法：接 ComputerCraft 后成为 sputnik 外设，提供 getBiomeInfo、getGlobalPos、getPhysics、getDeepSpaceData"
+				"§b▶ getPhysics 能读出质量、四元数与欧拉角、速度与重力分量，全船遥测靠它"
+			]
+			id: "65908CEA708A43D5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "3EC009C0FDC14D3A"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "83485B8DCA07472E"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "0D19CF6A9AF34D06"
+				item: { count: 1, id: "rocketnautics:sputnik" }
+				type: "item"
+			}]
+			dependencies: ["5413032D260D4F3E"]
+			x: 5.4d
+			y: -2.4d
+		}
+		{
+			title: "§d§l陀螺仪 · 姿态控制"
+			subtitle: "§8控制力矩陀螺"
+			description: [
+				"§f▶ 用途：主动三轴姿态稳定，能顶掉一整套 RCS"
+				"§7▶ 用法：模式有 off、sas、hold、prograde、retrograde、normal、antinormal、radial_in、radial_out、horizon、sun"
+				"§b▶ 脚本里 setGyrodyneMode 可一次设定全船，rotorSpeed 用来判稳"
+			]
+			id: "FEBD36E2EAD749C7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "870E1492395D4D33"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "127AB435E830491F"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "137699D976384584"
+				item: { count: 1, id: "rocketnautics:gyroscope" }
+				type: "item"
+			}]
+			dependencies: ["65908CEA708A43D5"]
+			x: 9.0d
+			y: -4.6d
+		}
+		{
+			title: "§d§l磁力稳定器"
+			subtitle: "§8专治越转越快"
+			description: [
+				"§f▶ 用途：抵消载具自身角动量，抑制自旋"
+				"§7▶ 用法：给红石信号即工作，起飞与再入阶段保持开启"
+			]
+			id: "3FBF315187B74596"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "66692D90210C4ED7"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "9A7C3239D69A4F8C"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "70E5CE29C3734544"
+				item: { count: 1, id: "rocketnautics:magnetic_stabilizer" }
+				type: "item"
+			}]
+			dependencies: ["FEBD36E2EAD749C7"]
+			x: 12.0d
+			y: -7.0d
+		}
+		{
+			title: "§d§l全息操作台"
+			subtitle: "§8整片宇宙摊在桌上"
+			description: [
+				"§f▶ 用途：按自定义比例与尺寸投射周边宇宙的全息影像"
+				"§7▶ 用法：轻点调节点位即可放大缩小，用来规划下一次转移窗口"
+			]
+			id: "B0F67925CBBC4CBB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "DA63F2316DB5454B"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "385F033972494149"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "8053917D4F054FD1"
+				item: { count: 1, id: "rocketnautics:hologram_block" }
+				type: "item"
+			}]
+			dependencies: ["3FBF315187B74596"]
+			x: 15.0d
+			y: -9.4d
+		}
+		{
+			title: "§d§l外设枚举与读写"
+			subtitle: "§8先点名，再读写"
+			description: [
+				"§f▶ getPeripheralIds 列出船上所有外设 UUID，getPeripheralType 判断类型"
+				"§7▶ readPeripheral 读一个数，writePeripheral 写一个数"
+				"§b▶ 矢量参数用 writePeripheralValues 一次写多个，比如 gimbal 的俯仰与偏航"
+			]
+			id: "751C44A9030544A4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 1
+					id: "9550CBA355474214"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "4925C7A1E9CC4531"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "01141CD2B13F40B9"
+				type: "checkmark"
+			}]
+			dependencies: ["65908CEA708A43D5"]
+			x: 7.8d
+			y: 1.8d
+		}
+		{
+			title: "§d§l发动机外设接管"
+			subtitle: "§8用脚本写油门"
+			description: [
+				"§f▶ 读 thrust 得到实时推力（牛顿），等于 flow × 100"
+				"§7▶ 写 throttle 直接给 0 到 1 油门；写 thrust 按设定最大推力换算"
+				"§b▶ 自动着陆、姿态保持、级间节流都能交给脚本，人只管看仪表"
+			]
+			id: "F568073CE26B4037"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 1
+					id: "385D1464756E4D5A"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "9143F0EF9AD244A9"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "FDEA5772E4F641B4"
+				type: "checkmark"
+			}]
+			dependencies: ["FEBD36E2EAD749C7", "502D815937D44029"]
+			x: 11.4d
+			y: 4.2d
+		}
+		{
+			title: "§a§l航天头盔"
+			subtitle: "§8先能呼吸再谈上天"
+			description: [
+				"§f▶ 用途：配加压气源后可在太空或水下呼吸"
+				"§7▶ 用法：没接气源就是普通头盔，出舱前先补满"
+			]
+			id: "C32ECA4415514106"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "BBAB444AA11343F9"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "02EE79DD3068413D"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "084BA321D3B6492A"
+				item: { count: 1, id: "rocketnautics:space_helmet" }
+				type: "item"
+			}]
+			dependencies: ["5413032D260D4F3E"]
+			x: -5.6d
+			y: 2.4d
+		}
+		{
+			title: "§a§l宇航喷气背包"
+			subtitle: "§8给引力太黏人的你"
+			description: [
+				"§f▶ 用途：穿戴式飞行装置，G 键切换，长按空格可短暂挣脱重力"
+				"§7▶ 用法：熔岩桶按 Alt 点击可补燃料，也能用流体喷口加注"
+				"§b▶ 穿着时缓慢消耗燃料，为需要加压气源的设备供压缩空气"
+			]
+			id: "682A363E786C45C4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "17992AFC04794F29"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "FB7C38B042754FA6"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "BA96A227FEA34040"
+				item: { count: 1, id: "rocketnautics:jetpack" }
+				type: "item"
+			}]
+			dependencies: ["C32ECA4415514106"]
+			x: -9.0d
+			y: 4.8d
+		}
+		{
+			title: "§a§l铜腿部推进器"
+			subtitle: "§8不想四处飘移"
+			description: [
+				"§f▶ 用途：消耗压缩空气即可创造模式飞行，自带惯性阻尼器"
+				"§7▶ 用法：Z 键开关阻尼；水中效率翻倍，太空提升到四倍"
+			]
+			id: "B7B367D656444DA1"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "9E23C05031444171"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "01C1ADDAB4554A2A"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "01ADAA93D71242F7"
+				item: { count: 1, id: "rocketnautics:copper_leg_thrusters" }
+				type: "item"
+			}]
+			dependencies: ["682A363E786C45C4"]
+			x: -12.2d
+			y: 6.8d
+		}
+		{
+			title: "§a§l铜锚定靴"
+			subtitle: "§8把重力还给你"
+			description: [
+				"§f▶ 用途：站在方块上生成微弱重力，能像在地面一样走"
+				"§7▶ 用法：兼作铜潜水靴，舱内移动与爬楼梯全靠它"
+			]
+			id: "A452D7187B9648F8"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 2
+					id: "F57234F454C243F3"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "36F23A5BDA9641D0"
+					type: "xp"
+					xp: 6
+				}
+			]
+			tasks: [{
+				id: "BA9FE7E4B90740FA"
+				item: { count: 1, id: "rocketnautics:copper_anchor_boots" }
+				type: "item"
+			}]
+			dependencies: ["B7B367D656444DA1"]
+			x: -15.2d
+			y: 8.6d
+		}
+		{
+			title: "§2§l月壤与月岩"
+			subtitle: "§8第一次踏上去的纪念"
+			description: [
+				"§f▶ 用途：月面建筑的基础料，也是任务达成的最好证明"
+				"§7▶ 用法：着陆后先采一批，月壤能烧成砖，碎散月壤也能烧回月壤"
+			]
+			id: "307B807E76274713"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "9DDC9E72B8DA4A08"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "1874DA250A3F4682"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "11746D8F842F4BC1"
+					item: { count: 1, id: "rocketnautics:lunar_regolith" }
+					type: "item"
+				}
+				{
+					id: "4B46E9AEDBE04001"
+					item: { count: 1, id: "rocketnautics:lunar_rock" }
+					type: "item"
+				}
+				{
+					id: "CF4C3B4F689B49A3"
+					item: { count: 1, id: "rocketnautics:lunar_fragmented_rock" }
+					type: "item"
+				}
+			]
+			dependencies: ["502D815937D44029"]
+			x: -14.2d
+			y: 15.6d
+		}
+		{
+			title: "§2§l月壤砖"
+			subtitle: "§8在真空里盖房"
+			description: [
+				"§f▶ 用途：月面基地的墙体与地面，比原始月壤规整"
+				"§7▶ 用法：月壤烧砖，再用切石机做楼梯与台阶"
+			]
+			id: "2E3471AE60F249D5"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "504F83A48F0F4059"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "7513AFFE014B4431"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "BBDEF69179124B87"
+					item: { count: 1, id: "rocketnautics:lunar_regolith_brick" }
+					type: "item"
+				}
+				{
+					id: "5EB58CF4FB504066"
+					item: { count: 1, id: "rocketnautics:lunar_regolith_brick_stairs" }
+					type: "item"
+				}
+				{
+					id: "DD3B4F84C0394DC5"
+					item: { count: 1, id: "rocketnautics:lunar_regolith_brick_slab" }
+					type: "item"
+				}
+			]
+			dependencies: ["307B807E76274713"]
+			x: -16.8d
+			y: 18.0d
+		}
+		{
+			title: "§2§l月藓"
+			subtitle: "§8月球上居然长草"
+			description: [
+				"§f▶ 用途：月面仅有的植被，用来做环境点缀"
+				"§7▶ 用法：贴在月岩与月壤上做绿化，三种收齐算巡礼"
+			]
+			id: "AA9387B1490740C4"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 4
+					id: "70F271F5748F4088"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "4AE90469CE624E28"
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "13348C89FA6D46C9"
+					item: { count: 1, id: "rocketnautics:lunar_moss_short" }
+					type: "item"
+				}
+				{
+					id: "86B317981CBC46DD"
+					item: { count: 1, id: "rocketnautics:lunar_moss_stiff" }
+					type: "item"
+				}
+				{
+					id: "0F258579F9264ABF"
+					item: { count: 1, id: "rocketnautics:lunar_moss_scraggly" }
+					type: "item"
+				}
+			]
+			dependencies: ["2E3471AE60F249D5"]
+			x: -11.8d
+			y: 19.8d
+		}
+		{
+			title: "§9§l星系 · 太阳"
+			subtitle: "§8整个宇宙的根框架"
+			description: [
+				"§f▶ 恒星 Sol 是所有天体的父坐标，半径 3,000,000 km"
+				"§7▶ 质量以引力常数 μ = 6.907×10¹⁸ m³/s² 给出，一切轨道计算从它开始"
+				"§8▶ 自转周期 38,400 秒，行星公转与昼夜都由它定基准"
+			]
+			dependencies: ["B0F67925CBBC4CBB"]
+			id: "3F6E4840DA244988"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "184BB721846E4C23"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "63A1BCBFE8514416"
+					type: "xp"
+					xp: 12
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			tasks: [{
+				id: "44EAF57888BA4D04"
+				type: "checkmark"
+			}]
+			x: 18.0d
+			y: -14.0d
+		}
+		{
+			title: "§9§l地球 · 母星"
+			subtitle: "§8一切从这里起飞"
+			description: [
+				"§f▶ 半径 3,000,000 m，表面重力 11 m/s²，比真实地球大得多"
+				"§7▶ 公转周期 604,800 秒（7 天），大气过渡高度 20,000 m"
+				"§b▶ 出大气层才算进入深空，20 km 以下是你的主场"
+			]
+			dependencies: ["3F6E4840DA244988"]
+			id: "ED9A5E82A5624873"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "628FCDF54F754771"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "0B5A4096853B4A82"
+					type: "xp"
+					xp: 12
+				}
+			]
+			tasks: [{
+				id: "1A7E46FC30BC46D0"
+				type: "checkmark"
+			}]
+			x: 21.5d
+			y: -16.5d
+		}
+		{
+			title: "§9§l月球 · 潮汐锁定"
+			subtitle: "§8第一个够得着的目标"
+			description: [
+				"§f▶ 半径 750,000 m，表面重力仅 2.0 m/s²，跳一下能飘很久"
+				"§7▶ 公转周期 28,800 秒（8 小时），潮汐锁定 1:1，永远只朝地球一面"
+				"§c▶ 大气从 21,000 m 起只有极稀薄的一层，落月几乎全靠反推"
+			]
+			dependencies: ["ED9A5E82A5624873"]
+			id: "2E72D4FFAD834A91"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "14099397C10242BF"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "F2D4C08038434D21"
+					type: "xp"
+					xp: 12
+				}
+			]
+			tasks: [{
+				id: "772590E8CDAB4E9D"
+				type: "checkmark"
+			}]
+			x: 21.5d
+			y: -13.0d
+		}
+		{
+			title: "§9§l火星 · 中距航线"
+			subtitle: "§8第一次真正的行星际"
+			description: [
+				"§f▶ 半径 1,590,000 m，表面重力 3.7 m/s²"
+				"§7▶ 公转周期 1,136,400 秒（约 13.2 天），比地球慢近一倍"
+				"§c▶ 出发窗口要等两颗星对上相位，硬飞就是烧光燃料"
+			]
+			dependencies: ["ED9A5E82A5624873"]
+			id: "DDC9DA3415364C9F"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "E8CD6B8375744961"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "86A75B2A1A03417E"
+					type: "xp"
+					xp: 12
+				}
+			]
+			tasks: [{
+				id: "C58C18901C1643E6"
+				type: "checkmark"
+			}]
+			x: 24.5d
+			y: -10.0d
+		}
+		{
+			title: "§9§l巨行星与外圈"
+			subtitle: "§8大引力与超长周期"
+			description: [
+				"§f▶ 气态巨行星半径 12,600,000 m，表面重力 24.8 m/s²，是地球的两倍多"
+				"§7▶ 冰巨星半径 5,400,000 m，重力 11 m/s²，公转 4,838,400 秒（56 天）"
+				"§b▶ 外圈适合做引力借力，但一次往返就是几十天宇宙时间"
+			]
+			dependencies: ["3F6E4840DA244988"]
+			id: "0E7B5EFF067B4A28"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "2331789859E24258"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "D50C5C24677A4209"
+					type: "xp"
+					xp: 12
+				}
+			]
+			tasks: [{
+				id: "D542AA484F784075"
+				type: "checkmark"
+			}]
+			x: 27.0d
+			y: -13.5d
+		}
+		{
+			title: "§b§l深空遥测 · 星历 API"
+			subtitle: "§8把宇宙读成 JSON"
+			description: [
+				"§f▶ 模组自带 HTTP JSON 服务，默认 127.0.0.1:8085，开关在 rocketnautics-server.toml"
+				"§7▶ /api/v1/dump?flat=true 一次拿全部状态，/bodies/{id}/orbit 拿开普勒六要素"
+				"§b▶ 全是 SI 单位：米、米每秒、开尔文、帕；CORS 全开，Three.js 可直接画三维星图"
+			]
+			dependencies: ["3F6E4840DA244988"]
+			id: "0D79E3F9FCF849EF"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "8C7E04C8009A4EF4"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "677476DCACE24DD8"
+					type: "xp"
+					xp: 12
+				}
+			]
+			tasks: [{
+				id: "91441E641B1B4ABA"
+				type: "checkmark"
+			}]
+			x: 24.0d
+			y: -22.5d
+		}
+		{
+			title: "§d§l轨道六要素"
+			subtitle: "§8变轨前先读懂自己"
+			description: [
+				"§f▶ 半长轴、离心率、倾角、升交点赤经、近点幅角、真近点角，六个数定死一条轨道"
+				"§7▶ 半长轴决定周期，离心率告诉你这是圆还是大椭圆"
+				"§b▶ 飞船遥测里 orbit 段直接给这六项，还有近点与远点半径"
+			]
+			dependencies: ["F568073CE26B4037"]
+			id: "DE57C1D530B94AEB"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "E8FDFD9E40A34558"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "613812631FCE4362"
+					type: "xp"
+					xp: 12
+				}
+			]
+			tasks: [{
+				id: "09E71EE863964374"
+				type: "checkmark"
+			}]
+			x: 15.5d
+			y: 6.8d
+		}
+		{
+			title: "§d§l霍曼转移 · 加速"
+			subtitle: "§8两次点火，最省燃料"
+			description: [
+				"§f▶ 第一次在低轨顺行点火，把圆轨道拉成椭圆，远点顶到目标高度"
+				"§7▶ 到远点再点火圆化，这条椭圆就是霍曼转移轨道"
+				"§c▶ 全程只有两次 Δv，慢但省油；急着去就烧更多"
+			]
+			dependencies: ["DE57C1D530B94AEB"]
+			id: "03B19DC33D6549B3"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "DA77E422553D4B69"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "C6D54BB58E29428E"
+					type: "xp"
+					xp: 12
+				}
+			]
+			tasks: [{
+				id: "3CA5119F6F334FE6"
+				type: "checkmark"
+			}]
+			x: 18.5d
+			y: 9.4d
+		}
+		{
+			title: "§c§l变轨点火 · 顺行逆行"
+			subtitle: "§8油门就是 Δv"
+			description: [
+				"§f▶ 顺行点火加速度，抬高远点；逆行点火减速，压低近点"
+				"§7▶ 陀螺仪的 prograde 与 retrograde 模式就是让你对准这两个方向"
+				"§b▶ 要改轨道面就用 normal 与 antinormal，在升交点附近推最省"
+			]
+			dependencies: ["03B19DC33D6549B3"]
+			id: "C16592CBDD50480E"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "D255894756C94B32"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "C0E828AA6EF94D83"
+					type: "xp"
+					xp: 12
+				}
+			]
+			tasks: [{
+				id: "8137010CB13B40EE"
+				type: "checkmark"
+			}]
+			x: 21.5d
+			y: 12.0d
+		}
+		{
+			title: "§c§l会合与近点制动"
+			subtitle: "§8到家门口再踩刹车"
+			description: [
+				"§f▶ 近点速度最快，在那里制动，大椭圆能最快缩成小椭圆"
+				"§7▶ 远点引力最弱，需要克服的反向作用力最小，变轨代价最低"
+				"§c▶ 先对齐轨道面再谈相位；制动踩太晚，就直接撞进地面"
+			]
+			dependencies: ["C16592CBDD50480E"]
+			id: "1930A9A22B064E6B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [
+				{
+					count: 3
+					id: "5173F7A364E84FB9"
+					item: { count: 1, id: "createdelightcore:copper_coin" }
+					type: "item"
+				}
+				{
+					id: "FD8A686B25B9438F"
+					type: "xp"
+					xp: 12
+				}
+			]
+			tasks: [{
+				id: "DF5E0FB08996452D"
+				type: "checkmark"
+			}]
+			x: 24.5d
+			y: 14.6d
+		}
+	]
+}
+
+

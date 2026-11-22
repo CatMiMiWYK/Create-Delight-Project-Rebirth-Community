@@ -1,0 +1,13 @@
+name = "KubeJS Delight 1.1.6"
+filename = "kubejsdelight-1.1.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "66a5de83677d38828242ab3dc96bf1b6f2771198"
+url = "https://cdn.modrinth.com/data/apt5xJoR/versions/YM06FtFG/kubejsdelight-1.1.6.jar"
+
+[update]
+[update.modrinth]
+mod-id = "apt5xJoR"
+version = "YM06FtFG"

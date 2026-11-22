@@ -1,0 +1,13 @@
+name = "Create Deep Seas [BETA] 3.4.5"
+filename = "create_submarine-3.4.5.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a5ba5d5af6e11a546e901f90b287b50274f6c172"
+url = "https://cdn.modrinth.com/data/mva5q4qZ/versions/twCxciVp/create_submarine-3.4.5.jar"
+
+[update]
+[update.modrinth]
+mod-id = "mva5q4qZ"
+version = "twCxciVp"

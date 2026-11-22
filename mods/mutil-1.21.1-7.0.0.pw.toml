@@ -1,0 +1,13 @@
+name = "7.0.0"
+filename = "mutil-1.21.1-7.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "45d74feca7e6695a904094e83acf0c852e3173a2"
+url = "https://cdn.modrinth.com/data/HWHl8Evb/versions/uWdZAndC/mutil-1.21.1-7.0.0.jar"
+
+[update]
+[update.modrinth]
+mod-id = "HWHl8Evb"
+version = "uWdZAndC"

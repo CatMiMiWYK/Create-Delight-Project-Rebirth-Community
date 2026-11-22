@@ -1,0 +1,13 @@
+name = "Butchercraft 2.6.3"
+filename = "[屠宰工艺] butchercraft-2.6.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "26bdda1c67b859d835bdf542e2708df9b243ad99"
+url = "https://cdn.modrinth.com/data/MT2Xm0ih/versions/ltfnxobU/butchercraft-2.6.3.jar"
+
+[update]
+[update.modrinth]
+mod-id = "MT2Xm0ih"
+version = "ltfnxobU"

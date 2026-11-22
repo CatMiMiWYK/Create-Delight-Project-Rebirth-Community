@@ -1,0 +1,13 @@
+name = "Structurify 2.0.43"
+filename = "structurify-neoforge-2.0.43+mc1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "efd954533911c8a63f96cad82b96bcde47120ca2"
+url = "https://cdn.modrinth.com/data/yz7AM2zx/versions/KDqZzIc2/structurify-neoforge-2.0.43%2Bmc1.21.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "yz7AM2zx"
+version = "KDqZzIc2"

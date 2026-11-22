@@ -1,0 +1,13 @@
+name = "RainbowCompound-neoforge-1.21.1-1.3.5.d"
+filename = "[机械动力：彩虹化合物] rainbowcompound-1.21.1-1.3.5.d.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "30efbe36609943c7a5d926710a2f4fcaf91ecb1d"
+url = "https://cdn.modrinth.com/data/DNwAgUpx/versions/lJltWEA9/rainbowcompound-1.21.1-1.3.5.d.jar"
+
+[update]
+[update.modrinth]
+mod-id = "DNwAgUpx"
+version = "lJltWEA9"

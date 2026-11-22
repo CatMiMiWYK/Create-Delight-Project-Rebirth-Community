@@ -1,0 +1,13 @@
+name = "AE2 Crystal Science-1.21.1-1.2.1"
+filename = "[应用能源：水晶科技] ae2cs-1.21.1-1.2.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "affe0184797cb4dc18eb31ef68ace9a98bfebb06"
+url = "https://cdn.modrinth.com/data/uJ9afomy/versions/taIhgdOA/ae2cs-1.21.1-1.2.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "uJ9afomy"
+version = "taIhgdOA"

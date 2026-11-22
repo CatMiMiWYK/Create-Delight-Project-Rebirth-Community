@@ -1,0 +1,13 @@
+name = "AE Omni Cells 1.1.6 for 1.21.1 neoforge"
+filename = "[OMNI 存储元件] ae2omnicells-1.21.1-neoforge-1.1.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f4ddb1cdd107781950653bc056dd34ce148748cf"
+url = "https://cdn.modrinth.com/data/RYE1pYyr/versions/k444ySGT/ae2omnicells-1.21.1-neoforge-1.1.6.jar"
+
+[update]
+[update.modrinth]
+mod-id = "RYE1pYyr"
+version = "k444ySGT"

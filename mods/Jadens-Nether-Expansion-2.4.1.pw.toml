@@ -1,0 +1,13 @@
+name = "Jadens-Nether-Expansion-2.4.1"
+filename = "Jadens-Nether-Expansion-2.4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ccbf6bce83cb9c73c3160a5395fb898132205117"
+url = "https://cdn.modrinth.com/data/v3UlehfS/versions/NactTrv2/Jadens-Nether-Expansion-2.4.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "v3UlehfS"
+version = "NactTrv2"

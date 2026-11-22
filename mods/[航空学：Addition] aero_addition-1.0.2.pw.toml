@@ -1,0 +1,13 @@
+name = "Aeronautics:Addition 1.0.2"
+filename = "[航空学：Addition] aero_addition-1.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "446577102ad03017014c662079a927779f1e0f77"
+url = "https://cdn.modrinth.com/data/uCWxfksC/versions/7d3bWEWk/aero_addition-1.0.2.jar"
+
+[update]
+[update.modrinth]
+mod-id = "uCWxfksC"
+version = "7d3bWEWk"

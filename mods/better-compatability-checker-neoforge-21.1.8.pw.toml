@@ -1,0 +1,13 @@
+name = "Better Compatability Checker - 21.1.8"
+filename = "better-compatability-checker-neoforge-21.1.8.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "186ba3fbacacb0ce93b9c5a5ddca28799c1577cb"
+url = "https://cdn.modrinth.com/data/KJhXPbHQ/versions/NYkU1ldY/better-compatability-checker-neoforge-21.1.8.jar"
+
+[update]
+[update.modrinth]
+mod-id = "KJhXPbHQ"
+version = "NYkU1ldY"

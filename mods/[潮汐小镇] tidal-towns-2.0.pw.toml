@@ -1,0 +1,13 @@
+name = "Tidal Towns 2.0"
+filename = "[潮汐小镇] tidal-towns-2.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "f48816fb1b0759350b60e96cd595512fe2b24baf"
+url = "https://cdn.modrinth.com/data/EEIwvQVo/versions/ahvrY85Y/tidal-towns-2.0.jar"
+
+[update]
+[update.modrinth]
+mod-id = "EEIwvQVo"
+version = "ahvrY85Y"

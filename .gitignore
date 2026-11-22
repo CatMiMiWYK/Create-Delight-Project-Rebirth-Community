@@ -1,0 +1,86 @@
+# ===== 运行时产物：绝对不入库 =====
+# 只匹配实例根目录，避免误伤 kubejs/data/.../schematics 等源码目录
+/saves/
+/logs/
+/crash-reports/
+/debug/
+/downloads/
+/libraries/
+/versions/
+
+# 启动器/实例状态
+options.txt
+options.txt.bak
+optionsshaderpacks.txt
+usercache.json
+usernamecache.json
+command_history.txt
+servers.dat
+servers.dat_old
+launcher_profiles.json
+launcher_accounts.json
+launcher_accounts_microsoft_store.json
+/.pg-native/
+/.mixin.out/
+/.qmenu_opened.marker
+/TrashSlotSaveState.json
+/ponders_watched.json
+/ponders_watched_azimuth.json
+/hec_cape.json
+/patchouli_data.json
+
+# 缓存/索引/运行时目录
+/.cache/
+/cache/
+/dynamic-data-pack-cache/
+/dynamic-resource-pack-cache/
+/local/
+/moddata/
+/simplebackups/
+/fancymenu_data/
+/patchouli_books/
+/PCL/
+/vista_web_content_cache/
+/xaero/
+/XaeroWaypoints_BACKUP*/
+/tacz_backup/
+/tlm_custom_pack/
+/CustomSkinLoader/
+/ldlib2/
+/moonlight-global-datapacks/
+/nodes/
+/schematics/
+/skin_palettes/
+/trees/
+/*-natives/
+/Create-Delight-Project-Rebirth-Community-natives/
+/齿轮盛宴-natives/
+
+# 配置目录里的本地运行状态
+/config/xaero/
+/config/jei/world/local/
+/config/cdr-community-ui/pending/
+
+# 备份/日志/临时文件
+*.bak
+*.log
+*.tmp
+win_event*.txt
+
+# 模组本体不入库：只提交 mods/ 下的 *.pw.toml
+mods/*.jar
+mods/*.jar.disabled
+mods/**/*.jar
+mods/**/*.jar.disabled
+
+# 光影包本体不入库（如需发布，用 .pw.toml 或单独放行）
+shaderpacks/**
+!shaderpacks/*.pw.toml
+
+# 根目录启动器 jar（不是 mod，不需要发布）
+/*.jar
+/*.jar.bak
+
+# 本地辅助文件
+_notes/
+*.code-workspace

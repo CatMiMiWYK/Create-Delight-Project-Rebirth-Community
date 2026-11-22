@@ -1,0 +1,13 @@
+name = "FlyHigher-閻╃繝绗傛稊婵嬫讣 1.0.2"
+filename = "[直上九霄] flyhigher-1.21.1-1.0.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "454660ac9b6df0f1c35f46c55266157d3804e245"
+url = "https://cdn.modrinth.com/data/cePRJjRZ/versions/OzpXNl6w/flyhigher-1.21.1-1.0.2.jar"
+
+[update]
+[update.modrinth]
+mod-id = "cePRJjRZ"
+version = "OzpXNl6w"

@@ -1,0 +1,13 @@
+name = "Creeper Overhaul 4.0.6"
+filename = "[苦力怕改革 ／ 苦力怕革新] CreeperOverhaul-neoforge-1.21.1-4.0.6.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5a07cc032df790e7d110ad3dedb7a76253ffd565"
+url = "https://cdn.modrinth.com/data/MI1LWe93/versions/HNrAYCLH/CreeperOverhaul-neoforge-1.21.1-4.0.6.jar"
+
+[update]
+[update.modrinth]
+mod-id = "MI1LWe93"
+version = "HNrAYCLH"

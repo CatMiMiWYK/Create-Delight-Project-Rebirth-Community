@@ -1,0 +1,13 @@
+name = "[NeoForge 1.21.1] 1.4.1"
+filename = "deeperdarker-neoforge-1.21.1-1.4.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b6094adde68bd4b909bc75c64901e1f3fb99ad8f"
+url = "https://cdn.modrinth.com/data/fnAffV0n/versions/TuD0Zvi3/deeperdarker-neoforge-1.21.1-1.4.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "fnAffV0n"
+version = "TuD0Zvi3"

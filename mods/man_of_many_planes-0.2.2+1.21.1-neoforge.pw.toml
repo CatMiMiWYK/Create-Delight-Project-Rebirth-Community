@@ -1,0 +1,13 @@
+name = "[NeoForge 1.21.1] Man of Many Planes - 0.2.2"
+filename = "man_of_many_planes-0.2.2+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b43cc2658ddfdbf78bee855d7296742f67f18a54"
+url = "https://cdn.modrinth.com/data/9qdTHi0q/versions/Ss5W1tg1/man_of_many_planes-0.2.2%2B1.21.1-neoforge.jar"
+
+[update]
+[update.modrinth]
+mod-id = "9qdTHi0q"
+version = "Ss5W1tg1"

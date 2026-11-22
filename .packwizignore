@@ -1,0 +1,9 @@
+# 这些文件只服务于 GitHub 仓库维护，不随整合包分发
+.git/
+.gitignore
+.gitattributes
+.packwizignore
+README.md
+_unresolved/
+_notes/
+*.md

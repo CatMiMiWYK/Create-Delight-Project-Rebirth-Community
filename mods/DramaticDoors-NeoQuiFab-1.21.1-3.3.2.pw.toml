@@ -1,0 +1,13 @@
+name = "DD 1.21.1-3.3.2"
+filename = "DramaticDoors-NeoQuiFab-1.21.1-3.3.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "548a6af5f638023095f1b2fc6dea456805b6b38b"
+url = "https://cdn.modrinth.com/data/aQ7h7gal/versions/X5oMCwaA/DramaticDoors-NeoQuiFab-1.21.1-3.3.2.jar"
+
+[update]
+[update.modrinth]
+mod-id = "aQ7h7gal"
+version = "X5oMCwaA"

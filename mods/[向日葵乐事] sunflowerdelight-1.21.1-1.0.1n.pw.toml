@@ -1,0 +1,13 @@
+name = "Sunflower Delight 1.0.1n"
+filename = "[向日葵乐事] sunflowerdelight-1.21.1-1.0.1n.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c2e26a5c19db6da6c418e4ec2f8774e9642f972f"
+url = "https://cdn.modrinth.com/data/meomOFXx/versions/v48ZRt5P/sunflowerdelight-1.21.1-1.0.1n.jar"
+
+[update]
+[update.modrinth]
+mod-id = "meomOFXx"
+version = "v48ZRt5P"

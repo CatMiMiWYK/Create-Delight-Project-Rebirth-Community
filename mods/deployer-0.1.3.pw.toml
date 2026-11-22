@@ -1,0 +1,13 @@
+name = "Deployer [0.1.3]"
+filename = "deployer-0.1.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e3a39672f10f2d141ef87e69fd1615042c4985d3"
+url = "https://cdn.modrinth.com/data/OZhUIuou/versions/ltYnbVvP/deployer-0.1.3.jar"
+
+[update]
+[update.modrinth]
+mod-id = "OZhUIuou"
+version = "ltYnbVvP"

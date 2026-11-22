@@ -1,0 +1,13 @@
+name = "The Bumblezone v7.17.3 (1.21.1 MC Neoforge)"
+filename = "[蜜蜂领域／黄蜂领域] the_bumblezone-7.17.3+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7d79d1c61a1c90ee622773bfe4b2311c29519783"
+url = "https://cdn.modrinth.com/data/38tpSycf/versions/LwGXnQCW/the_bumblezone-7.17.3%2B1.21.1-neoforge.jar"
+
+[update]
+[update.modrinth]
+mod-id = "38tpSycf"
+version = "LwGXnQCW"

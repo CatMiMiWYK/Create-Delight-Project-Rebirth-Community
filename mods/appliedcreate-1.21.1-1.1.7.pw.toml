@@ -1,0 +1,13 @@
+name = "Applied Create 1.1.7 for NeoForge 1.21.1"
+filename = "appliedcreate-1.21.1-1.1.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "bcc3e3999c0130c08b36d35d3e2e077c48af280c"
+url = "https://cdn.modrinth.com/data/XmZgyZzj/versions/2bWngfNH/appliedcreate-1.21.1-1.1.7.jar"
+
+[update]
+[update.modrinth]
+mod-id = "XmZgyZzj"
+version = "2bWngfNH"

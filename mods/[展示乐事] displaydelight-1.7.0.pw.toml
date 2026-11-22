@@ -1,0 +1,13 @@
+name = "Display Delight 1.7.0"
+filename = "[展示乐事] displaydelight-1.7.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0d2040a348a1d42907561babff9ac983c466b825"
+url = "https://cdn.modrinth.com/data/yXepZhp8/versions/xiS3GrrW/displaydelight-1.7.0.jar"
+
+[update]
+[update.modrinth]
+mod-id = "yXepZhp8"
+version = "xiS3GrrW"

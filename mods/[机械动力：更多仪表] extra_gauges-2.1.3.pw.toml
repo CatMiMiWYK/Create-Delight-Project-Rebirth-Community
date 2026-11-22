@@ -1,0 +1,13 @@
+name = "Create: Extra Gauges 2.1.3"
+filename = "[机械动力：更多仪表] extra_gauges-2.1.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c82761ebd4459869fd8eacf7da9ca2c3aa1e54f8"
+url = "https://cdn.modrinth.com/data/6YJgomwt/versions/xtIBXji9/extra_gauges-2.1.3.jar"
+
+[update]
+[update.modrinth]
+mod-id = "6YJgomwt"
+version = "xtIBXji9"

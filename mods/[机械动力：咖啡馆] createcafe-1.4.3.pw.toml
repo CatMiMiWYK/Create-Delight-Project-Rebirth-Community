@@ -1,0 +1,13 @@
+name = "Create Cafe 1.4.3"
+filename = "[机械动力：咖啡馆] createcafe-1.4.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2a9fe857d415bacae3635b19b01e0f5897d15bc7"
+url = "https://cdn.modrinth.com/data/O3hKBfwC/versions/5CZzXBed/createcafe-1.4.3.jar"
+
+[update]
+[update.modrinth]
+mod-id = "O3hKBfwC"
+version = "5CZzXBed"

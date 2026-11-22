@@ -1,0 +1,13 @@
+name = "Cultural Delights 1.21.1 - 0.18.1"
+filename = "[多元乐事] culturaldelights-1.21.1-0.18.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0be069977520f620e9ff771399430e79b51c3640"
+url = "https://cdn.modrinth.com/data/YttyNOFA/versions/jL5hP1qm/culturaldelights-1.21.1-0.18.1.jar"
+
+[update]
+[update.modrinth]
+mod-id = "YttyNOFA"
+version = "jL5hP1qm"

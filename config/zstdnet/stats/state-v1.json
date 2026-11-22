@@ -1,0 +1,15 @@
+{
+  "active": true,
+  "runId": "1795348238742-99c1eb8e",
+  "runStartedAt": 1795348238742,
+  "lastSampleAt": 1795348238742,
+  "metrics": {
+    "durationMillis": 0,
+    "rawIngress": 0,
+    "rawEgress": 0,
+    "tcpIngress": 0,
+    "tcpEgress": 0,
+    "udpIngress": 0,
+    "udpEgress": 0
+  }
+}

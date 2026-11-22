@@ -1,0 +1,13 @@
+name = "KubeJS Diesel Generators 1.21.1-1.2.4"
+filename = "dg_js-1.21.1-1.2.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "14cd625ef2cfa0637dcc4855d5008edb089d7268"
+url = "https://cdn.modrinth.com/data/10UMLVgM/versions/gIjWAdme/dg_js-1.21.1-1.2.4.jar"
+
+[update]
+[update.modrinth]
+mod-id = "10UMLVgM"
+version = "gIjWAdme"
