@@ -21,6 +21,63 @@
       "structure": "minecraft:mansion",
       "factor": 2
     },
+    // Alex's Caves 结构豁免全局 1.5 倍稀释，与参考包一致（模组文档说明改动其结构会引发生成问题）
+    {
+      "structure": "alexscavesup:abyssal_ruins",
+      "factor": 1
+    },
+    {
+      "structure": "alexscavesup:acid_pit",
+      "factor": 1
+    },
+    {
+      "structure": "alexscavesup:cake_cave",
+      "factor": 1
+    },
+    {
+      "structure": "alexscavesup:dino_bowl",
+      "factor": 1
+    },
+    {
+      "structure": "alexscavesup:donut_arch",
+      "factor": 1
+    },
+    {
+      "structure": "alexscavesup:ferrocave",
+      "factor": 1
+    },
+    {
+      "structure": "alexscavesup:forlorn_bridge",
+      "factor": 1
+    },
+    {
+      "structure": "alexscavesup:forlorn_canyon",
+      "factor": 1
+    },
+    {
+      "structure": "alexscavesup:gingerbread_town",
+      "factor": 1
+    },
+    {
+      "structure": "alexscavesup:licowitch_tower",
+      "factor": 1
+    },
+    {
+      "structure": "alexscavesup:ocean_trench",
+      "factor": 1
+    },
+    {
+      "structure": "alexscavesup:soda_bottle",
+      "factor": 1
+    },
+    {
+      "structure": "alexscavesup:underground_cabin",
+      "factor": 1
+    },
+    {
+      "structure": "alexscavesup:volcano",
+      "factor": 1
+    }
     // add the structures you want to modify in the format:
     // (don't forget to remove "//", and use dots for decimal numbers)
     //

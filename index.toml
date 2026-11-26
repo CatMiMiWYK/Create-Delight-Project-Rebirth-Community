@@ -1266,7 +1266,7 @@ hash = "ee344cb26d156e67baa987f193fb44947fa6b3869b80aa16ef2b257370dc1ff1"
 
 [[files]]
 file = "config/bettervillage_1.properties"
-hash = "7aa4742d043619a6512ae37d4390183a728921b327ced37133180edaccdf3e35"
+hash = "5beec4296b6a0425a05059c4b8ec1d82533d6c63ef3dedb2faf5c7a90dc75a23"
 
 [[files]]
 file = "config/betterwitchhuts-neoforge-1_21.toml"
@@ -3602,7 +3602,7 @@ hash = "33c27e16aebec6cde9e35473baf3ea62edc0ffe8ffd0a7b63d4a8859c148f211"
 
 [[files]]
 file = "config/ftbchunks-client.snbt"
-hash = "bf5a4454f2c3229eb43803a60dbb3a46d8791fda95516f19ecaf30cb156ee463"
+hash = "74bc9f90f26cf99486d1401bf68709d8167e8403120ff1fd53b5e4f43f30c698"
 
 [[files]]
 file = "config/ftbchunks-world.snbt"
@@ -4578,7 +4578,7 @@ hash = "15368f572e0593f6246150289dfd05d0d282c4df3abee4996a8f06cb6b478e08"
 
 [[files]]
 file = "config/libraryferret_1.properties"
-hash = "1e55fc035e4d9a1b69112ddff02e70a7bb2f4b4afd3b49f0b0c55f1d6b0296d7"
+hash = "357bbfb30a017c85fc98bacbfa9272972654e05266d0e63f3f156af6916c90a5"
 
 [[files]]
 file = "config/lightmanscurrency/MasterCoinList.json"
@@ -5290,7 +5290,7 @@ hash = "8057ccf4540ea269b0fc332225859f44d8f3a55d891fa2e7a3447b6202658d2a"
 
 [[files]]
 file = "config/sparsestructures.json5"
-hash = "b972fd8a9a875b139df83e36330d71dbea45375b75f26a28872552aa88d1deb8"
+hash = "4c4d9793215782fb8134d059e3eb3a097015dcf539b88e474f5a4ba86053ac87"
 
 [[files]]
 file = "config/structurify.json"
@@ -5666,7 +5666,7 @@ hash = "ea1fa91de03d8f6f3c36b0c6cef77375a8365790ac0acb63fd558643d54d677f"
 
 [[files]]
 file = "config/zfastnoise.mixin.properties"
-hash = "6a5cb9f40456a8c36860ea55b6d42bcb557ceca4225ec60047678c3d2e7d09ed"
+hash = "314be2d0e590e20721bc5e64695e814384f83bbf207920419e3e316ec3f9afcc"
 
 [[files]]
 file = "config/zstdnet-client.toml"
@@ -18845,10 +18845,6 @@ file = "kubejs/config/kubejs_editor/project.previous.json"
 hash = "d96e50dcd6f284f18bfc2f0f82c6711865d9be3c402a1b7fd3cee5008909179c"
 
 [[files]]
-file = "kubejs/config/web_server.json"
-hash = "99386740c0775de69254e66ba1a9876f71585aedb542dfc7e033525a0d2386ba"
-
-[[files]]
 file = "kubejs/data/alexscavesup/worldgen/biome/abyssal_chasm.json"
 hash = "44230338a32e2aebe3d4810e13d62fdd3d12aa0ac627fa04b092691d5ee74df1"
 
@@ -20445,8 +20441,16 @@ file = "kubejs/data/createdelightcore/dimension/candy_cavity_dimension.json"
 hash = "0d689bb334e7dc58772ac562dc213081cd0ee3f34e161efdfb306c90fdbcb224"
 
 [[files]]
+file = "kubejs/data/createdelightcore/dimension/lunar_farside.json"
+hash = "76d244ced22bb09ba48acb174d8cc36ead7c10dab964a327aa74bf02365e7904"
+
+[[files]]
 file = "kubejs/data/createdelightcore/dimension/primordial_caves_dimension.json"
 hash = "5c2c958c78962e296feb328aaf364f0ba5f831e01221185c2137e693b8cd25df"
+
+[[files]]
+file = "kubejs/data/createdelightcore/dimension_physics/lunar_farside.json"
+hash = "777bab323e491fdbfdc93a162a44f31bf2c045254213ab55e12b1541e294f3e2"
 
 [[files]]
 file = "kubejs/data/createdelightcore/gateways/a_place_of_melting.json"
@@ -20603,6 +20607,14 @@ hash = "80ba527f7c5a2b282b2205bc29495756b60fdf3beb5a78fde450dc4070f1055a"
 [[files]]
 file = "kubejs/data/createdelightcore/neoforge/biome_modifier/remove_titanium.json"
 hash = "475f1d3cfb1da09de647ac65f35110b8ff5fabb6eae81e7821e25cddac83b1c1"
+
+[[files]]
+file = "kubejs/data/createdelightcore/northstar/planet/lunar_farside.json"
+hash = "b1a514e0b00730b251eeaae45daabfb035bd82c7eebfbc112560d31c118dae24"
+
+[[files]]
+file = "kubejs/data/createdelightcore/northstar/planet_dimension/lunar_farside.json"
+hash = "ab9cb67ef06da1e5341335f41093b900ab6539747c4ddb9c8fa5fa1617e088f7"
 
 [[files]]
 file = "kubejs/data/createdelightcore/recipe/control_configuration_module_refill.json"
@@ -20822,7 +20834,7 @@ hash = "771d8be8550f23c6bf9097344052451bfb42b87db54814d79b5e42e8b717595a"
 
 [[files]]
 file = "kubejs/data/createdelightcore/tags/worldgen/biome/lunar_farside_surface.json"
-hash = "0c615d27d6e7932dab70603593b0d4b2098f06e605c17c7e8549a677ec84ef94"
+hash = "81758b63f21298d601a027878f1ddb21f091e836824c5e8cb80f32bfecc13681"
 
 [[files]]
 file = "kubejs/data/createdelightcore/worldgen/biome/lunar_farside_crater_fields.json"
@@ -20851,6 +20863,10 @@ hash = "ec92d0659dbdd4d477997b11eec927626036503768332da3ba30287ecf212a3e"
 [[files]]
 file = "kubejs/data/createdelightcore/worldgen/noise_settings/candy_cavity_dimension.json"
 hash = "100e8d294cd84abcd9984683e143f93b2c6bcde34fa1aab2c2098ee3b350f1ff"
+
+[[files]]
+file = "kubejs/data/createdelightcore/worldgen/noise_settings/lunar_farside.json"
+hash = "86559eea15a83f9a5af4eee55a82f56e58114ea99850d6a0a43be13863d75182"
 
 [[files]]
 file = "kubejs/data/createdelightcore/worldgen/placed_feature/ore_tin_middle.json"
@@ -21206,19 +21222,19 @@ hash = "9f9475746a80bd67da1aa0ac470520fa4a440766c79e93cd2a4bc67db1a6e51a"
 
 [[files]]
 file = "kubejs/data/feywild/neoforge/biome_modifier/autumn_pixie_spawn.json"
-hash = "4a3cf5b78d03a571858e11a93d2d77ee529d08f09566a693b80ae392b7a1cfa2"
+hash = "713246675f223df551e79254d0747ac745e28efbd724ff66c45facf62478b392"
 
 [[files]]
 file = "kubejs/data/feywild/neoforge/biome_modifier/spring_pixie_spawn.json"
-hash = "6475da13b6e5bb04ca2e958f42bd49521175e50c1c3ca7811c6d09460ec0e41f"
+hash = "e9ff13ecb6647e5e6cf8855026b53b8399d8cea1172d7ada83205f5fbde2f430"
 
 [[files]]
 file = "kubejs/data/feywild/neoforge/biome_modifier/summer_pixie_spawn.json"
-hash = "5b2ae7f1f75fa3b097cf8eca02c279b6c73cc386b11d7989c748b56485967a8e"
+hash = "3bb0769ea2a857ada9a438cb1c6e6f26d5baac0ffcf1b60844f88c3868cb0859"
 
 [[files]]
 file = "kubejs/data/feywild/neoforge/biome_modifier/winter_pixie_spawn.json"
-hash = "5a019c697194d362dc084bb2149770906bdc1c99de9b86e7c3e384604ab0c456"
+hash = "285f30586dde5bcfe0b3b92581d365775436c0541166f1136a2124994d27d013"
 
 [[files]]
 file = "kubejs/data/fluidlogistics/tags/block/mechanical_fluid_gun_targets.json"
@@ -21314,91 +21330,91 @@ hash = "622b2cf2855790ee543806154a3fbb627766ba59f92fb4518b1ea0ad25fb4297"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/entity_gen/amphithere.json"
-hash = "68d4fa8619b2a7523f54cf382ccfc20665d9dd8b2e752a0a6f80d4ddbf3d31ea"
+hash = "fd8f86e0cdfa51a36d17b68495e59aba6150a715d041c7d7a226a6ee70390593"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/entity_gen/deathworm.json"
-hash = "ad317f684b92acb82b73de4ddabbb95bd430ddb2d866018dc077459010be29d0"
+hash = "c6728cd736cc479140ab48b111c6cd22335f1ce00d62b7eb1a0065ea09ee262e"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/entity_gen/hippogryph_black.json"
-hash = "19d088b045c64e98528cae0f68545bb27889e0da1c777ca434b5171e9b025da5"
+hash = "99c8e5ffbf183d4944bc33b3ebd527d06d39a7a364222d5ca5afc948ad0d3664"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/entity_gen/hippogryph_brown.json"
-hash = "b807650f8236112c09f21db6b2a27cc0ac5a023e05bb495e1b0dd64ea0141300"
+hash = "0c615d27d6e7932dab70603593b0d4b2098f06e605c17c7e8549a677ec84ef94"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/entity_gen/hippogryph_chestnut.json"
-hash = "93e81e279b731b9206ea39a461d82a2cdbacace92746c41f79a18aebbf02fa7a"
+hash = "3dc544431336a8612a9b75a774ae5f383578f7b2c55c57a1da7436cf0a5a7763"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/entity_gen/hippogryph_creamy.json"
-hash = "cf91b1c9af59793e0befe07adcd864607a1ade5e838f5ff5cf7f4c152ff8b064"
+hash = "58fd1acbca23fa1c7a65401b27b4a797cecfd8f53c6020b1d2c343efd9fd8d93"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/entity_gen/hippogryph_dark_brown.json"
-hash = "0a7762fc685924f9fadee1c66f9f706c2d1b7bfae68883befeefc7bf0536602b"
+hash = "39168bd74ddc63ee2e6b9438cc394b22b4c5e6a1a194c2b9ca06bc719e5ca73e"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/entity_gen/hippogryph_gray.json"
-hash = "09301e5953d24c175309468e70a14b6bd4c6334f1cc53955472f21675be8116b"
+hash = "98e05af0c14d6685bd0ba0cbf40f3e4978557cc6fd777cbeb428eb77debda819"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/entity_gen/hippogryph_white.json"
-hash = "b807650f8236112c09f21db6b2a27cc0ac5a023e05bb495e1b0dd64ea0141300"
+hash = "b41fab1d9517ac77017208a7fd90c724ca4c7f9ddda74cbb689f9c748c8bfd1a"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/entity_gen/sea_serpent.json"
-hash = "533a677afb89f2c71faa024b2ba2cacd87afc0c9ccfb7f845d3bc49cafe56c57"
+hash = "771d8be8550f23c6bf9097344052451bfb42b87db54814d79b5e42e8b717595a"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/entity_gen/stymphalian_bird.json"
-hash = "092a795020321773d35d01132043eefe4f1d2dd0c97378e0e6627c36fa822a18"
+hash = "2532725e0eb4644d3064c7ef143f89121fa645a99feb2b8cd6497287d2ee003a"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/entity_gen/wandering_cyclops.json"
-hash = "eaf0882e24141450b8155b4e7ddd876f2f9981e1becc754b51c178b1064861bc"
+hash = "b5a2cda3b009ddc1494112768f101195e2fd3e363b180b7d3ce4e394567cfa16"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/ore_gen/sapphire.json"
-hash = "f57e4f6e9028c5c0d2ecc2e1db22455f4445ca1cc21b94a4ddefa9cfb7b39981"
+hash = "ec39c0a46b40105495ef204614504ea0bf8d31b1f60e52f81bf1e08485efa202"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/structure_gen/cyclops_cave.json"
-hash = "7416261e424b8c92b367c5f1fb9f37504bf892b2009d23efb85d35ca5e623760"
+hash = "c667ece797cc32f2d06ad978a7715e469144738f0d351b1b3aed357bff8c7bfb"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/structure_gen/fire.json"
-hash = "856440c33c031b989413243eb1e7555b77207f77ac5112f191d1522a189e21f7"
+hash = "32566367a9f5a2ff584082e6ded70bdd5202e03ead32e82aca2f734996ab1e77"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/structure_gen/gorgon_temple.json"
-hash = "7416261e424b8c92b367c5f1fb9f37504bf892b2009d23efb85d35ca5e623760"
+hash = "2c24fbee3bbe010975534a1079a3f94bc596db404560942cc04dbf1b67c7ec5e"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/structure_gen/hydra_cave.json"
-hash = "9c300a4dd07ff551a8091716602c85b0ab7c1c2e8f2bf2ea640d2032c185f9fc"
+hash = "c84edab5cf5c9d38ba9d0fe94519a2f87e3def2c144767489dd7993e3013b49e"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/structure_gen/ice.json"
-hash = "8302b2e69bab3cb60d3ca48a1ec88f918cb549e88f02ae138a5f0c56e3912bda"
+hash = "102350bf14dcade397e80633dca9177a00ad42a625cf444aa78fe9240ff28785"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/structure_gen/lightning.json"
-hash = "0a7d550dc8545a508afb44246774238bb5f0db949a35d2bee3ce4d31143ac5c3"
+hash = "2eb37cb9d35815250b05fd10369741fc8f492ea4a8d69ead3521751fb3aad08d"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/structure_gen/mausoleum.json"
-hash = "b31d3d56feb6a08e4b9d7d0add9ec43550cf1374e0460a8241c5b23136893a11"
+hash = "9728ef42e644e5537a38a995069e3c04729173c28907e6235a060c9999418431"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/structure_gen/pixie_village.json"
-hash = "e211a32e68ade8c8399f960847f8e3eccc937e4508e23a8e0ae94c352ab3ea35"
+hash = "815a3806cdd2c751b4d7958366fb6881b6efc4426162e4981906d6215c9af66b"
 
 [[files]]
 file = "kubejs/data/iceandfire/tags/worldgen/biome/structure_gen/siren_island.json"
-hash = "533a677afb89f2c71faa024b2ba2cacd87afc0c9ccfb7f845d3bc49cafe56c57"
+hash = "771d8be8550f23c6bf9097344052451bfb42b87db54814d79b5e42e8b717595a"
 
 [[files]]
 file = "kubejs/data/iceandfire/worldgen/structure_set/dragon_cave.json"
@@ -22733,8 +22749,24 @@ file = "kubejs/data/tetra/crafting_effects/meterial/pristine_emerald.json"
 hash = "8ac2bb95067c486db5f026558851e8469115c42fe14d5202b213c0049cccf483"
 
 [[files]]
+file = "kubejs/data/tetra/crafting_effects/scroll/mmt_high_settled_scroll.json"
+hash = "b17f15540ce6e86c833e471eccb310891f3828522a8ab9f8c530073dac5657ec"
+
+[[files]]
+file = "kubejs/data/tetra/crafting_effects/scroll/mmt_settled_scroll.json"
+hash = "6499c338792b7ede0394b9dcd0edd1a45c3434f417c2f679ad8498ac82d47dca"
+
+[[files]]
 file = "kubejs/data/tetra/improvements/bow/shared/powder_cannon.json"
 hash = "d724cd5bc507e6c58db9c9e8ac5e6c81479f036d967ce7a83c1241b682e6f38b"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/bow/shared_stave/hone_speed.json"
+hash = "dae9ce84d3b085e46baa210a2b4903c830e7247b1c93dd98328230bae16f4eb9"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/bow/shared_string/hone_damage.json"
+hash = "03a11224d87b5895f483edc81570029e4cfe094fcf53be5cb606a61bf94c196c"
 
 [[files]]
 file = "kubejs/data/tetra/improvements/crossbow/shared/powder_cannon.json"
@@ -22757,6 +22789,62 @@ file = "kubejs/data/tetra/improvements/double/shared_head/pristine_emerald.json"
 hash = "e3b1c9060766c5f46dc044fadc1829a1de79bde6aa44f2093eb86861ec1b66be"
 
 [[files]]
+file = "kubejs/data/tetra/improvements/shared/cyrene/ode_to_cyrene.json"
+hash = "a876f46c3ff262dabc88b92e8d2b8c021faefd58648d9b25e268ebc69d24799d"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shared/cyrene/ode_to_death.json"
+hash = "3d267be3b5a8895d0af53aff92ffd1e59f3e93c3bb625eb923fb408ec23fa11c"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shared/cyrene/ode_to_earth.json"
+hash = "f1421461e88c779229329df21fd6897a9a3359757192f8a845adc6df0c6f5716"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shared/cyrene/ode_to_law.json"
+hash = "a554e2d1913420f45721a5bf6591f7615d46c3fdbb188e660ffff5a87939dd11"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shared/cyrene/ode_to_ocean.json"
+hash = "8c614c684e23f9856f6af93a66017ed8793e90fb14691deb5e9aa46e87b8f951"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shared/cyrene/ode_to_passage.json"
+hash = "c5420b06cae4dd66d9f4a66271c153c2bf45118e5f29afc570a13bdf4e8d3ff2"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shared/cyrene/ode_to_reason.json"
+hash = "d81b7c460fff740b6652375ad9ad67a5da9937ce0ecd067b111477fca0dfb493"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shared/cyrene/ode_to_romance.json"
+hash = "8bdc91c0e6174226c93d48cf1f0f900f57e5e11c121c700a71da5fd93ddb01c5"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shared/cyrene/ode_to_sky.json"
+hash = "57631ffdee1e0c2ee99617040b963c09cc6f043ba024943c54ce4c0a756c97f7"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shared/cyrene/ode_to_strife.json"
+hash = "b08e4a5ee255009342e69e17b1b052a59d5f1c851ca226d65c985dd955386079"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shared/cyrene/ode_to_time.json"
+hash = "9ae46a8021bfecf8f0ccab591407060d56435a22358862cfea109ad33f31479b"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shared/cyrene/ode_to_trailblaze.json"
+hash = "759a4099e5ef246dea224521cc64a7e36ad9ca303edc9caae92d002ce8908f54"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shared/cyrene/ode_to_trickery.json"
+hash = "59ad9849fa754a58bbe5842f44af4d33c07b29eb8bcf5634b1796f6b99615f53"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shared/cyrene/ode_to_worldbearing.json"
+hash = "93dfb67d8f8e9a995676ca5e5fa3212d28c870827b9048f1c6ba096902595b6d"
+
+[[files]]
 file = "kubejs/data/tetra/improvements/shared/polished.json"
 hash = "e0551d3cbf0f0079420b92de8b1fc26d9ee52e20ea85413ae9fcf7dd0f0bfff4"
 
@@ -22771,6 +22859,66 @@ hash = "ab32d4eb0d547a45133e80e133ac623f5e080bcfde0e4ad2a45ec67f1f603537"
 [[files]]
 file = "kubejs/data/tetra/improvements/shared/pristine_emerald.json"
 hash = "975d7391c21cb3bf0510328d20675fe398aa899b68405d2c220c8fa3ea8efc36"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shared/titan/the_legend_scroll_of_death_titan_up.json"
+hash = "cd123a0dda036f28678055302e30bd221b100f7461e7cf1cd3692937702b5b16"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shared/titan/the_legend_scroll_of_earth_titan_up.json"
+hash = "7e99569bf34d7f2db0f3b8cf4d59faf07a70715738dfa0ed65fb0eda369b78d0"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shared/titan/the_legend_scroll_of_law_titan_up.json"
+hash = "33d8a72d60fe3e9d4ed87c5cc37c23c457b6063a7bb5fad84d3ad814bed1e0ff"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shared/titan/the_legend_scroll_of_ocean_titan_up.json"
+hash = "a392c31f941679b982a9e62e860059ffd51539e098bbcd618c91e0434c5e29df"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shared/titan/the_legend_scroll_of_passage_titan_up.json"
+hash = "d70e11fb6755a881798e12cb3a0e20550be8e00faec98acce05b266f49edaf37"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shared/titan/the_legend_scroll_of_reason_titan_up.json"
+hash = "29197887c1dc9c1d556773b622f2a91c66515fb7471b15606648517f4141b497"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shared/titan/the_legend_scroll_of_romance_titan_up.json"
+hash = "9a019555ee4fab10dabc232b5445388461f6d31c92a900b04502ae4b188e9ece"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shared/titan/the_legend_scroll_of_sky_titan_up.json"
+hash = "7d3247d21fe9792c488a92164d63bad92f63a95719350cd94f88ac883938f56c"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shared/titan/the_legend_scroll_of_time_titan_up.json"
+hash = "bba0daa28807f8cb7fbacad28486673c1629b1b242d1d971f4d4dd06a282c1d0"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shared/titan/the_legend_scroll_of_trickery_titan_up.json"
+hash = "d2e1cb2be80ad8a85578cf76ffefbde3654569c627149c4f2c154cdfd7eb7602"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shared/titan/the_legend_scroll_of_worldbearing_titan_up.json"
+hash = "269879ac829ab1c92c07f3f2e858930c008ee840004349bc18175c8804460ae3"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shared/titan/titan_attunement.json"
+hash = "d9aa760478c597afbed44252e82247a4bad645c01fbc9d64bee37a90b852e7aa"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shield/grip/basic_grip/hone_speed_mult.json"
+hash = "d6d017ee74c7720421a8e2c29ad073caa4b9efd01164d023cee15a9ece290504"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shield/grip/straps/hone_damage_mult.json"
+hash = "087f0e47885641e52bc3661416478966ce506a2e8b72c92602047e8935cdc188"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/shield/plate/shared/hone_speed.json"
+hash = "5481457a87e45c37c293a15a0a21e99cd4a2859d39ccd0a6ab55e2623d26eef2"
 
 [[files]]
 file = "kubejs/data/tetra/improvements/shield/plate/tower/vinery_standard.json"
@@ -22797,6 +22945,10 @@ file = "kubejs/data/tetra/improvements/single/shared/pristine_emerald.json"
 hash = "0eaf07f17581eb004935c926e7e67e567add8a596b7a56ccdeaae533ac10a6da"
 
 [[files]]
+file = "kubejs/data/tetra/improvements/single/shared_handle/hone_speed.json"
+hash = "6e1aefb6eb9fcf74d0b33ba1aa33dcc4a3ad5d07ebb5d3097073da5f9e36afdf"
+
+[[files]]
 file = "kubejs/data/tetra/improvements/sword/shared/powder_cannon.json"
 hash = "cd6753d014c2eb709ddff24a214fc78acbc3ca1e21e6d240373eed3a93ec4706"
 
@@ -22811,6 +22963,14 @@ hash = "99e5fc4696524ec310b624ecb47cdfbf003b7e1f3aa70afa9ae3d103270feae7"
 [[files]]
 file = "kubejs/data/tetra/improvements/sword/shared/pristine_emerald.json"
 hash = "4cdc83d5f2b33f8d2ab99a3103143792915f0a526b2644a6d5330d2dbbf765e6"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/sword/shared_blade/hone_speed.json"
+hash = "0f5a4154187bd47eb1d2892d7b4edccd2de043513c11a2e846a5121684f525df"
+
+[[files]]
+file = "kubejs/data/tetra/improvements/sword/shared_hilt/hone_damage.json"
+hash = "e6d723900107919e6c9adf1af2af1fb08794a322a0a0a9f47a1d239d5f866744"
 
 [[files]]
 file = "kubejs/data/tetra/item_effects/freeze.json"
@@ -23885,6 +24045,10 @@ file = "kubejs/server_scripts/mods/farmersdelight/tags.js"
 hash = "30cd897f6218908789d1955269dbb59fe30492900bdd2cee20b5fdcb6d7b5b93"
 
 [[files]]
+file = "kubejs/server_scripts/mods/feywild/biome_tags.js"
+hash = "570bf46911d88f77869012de7db554a472e194787582546ee11664626c857b24"
+
+[[files]]
 file = "kubejs/server_scripts/mods/fruitsdelight/loot.js"
 hash = "dc84bb7c2a8375875be9da57ce21184166083d3723753483438f2284200c417c"
 
@@ -24161,6 +24325,10 @@ file = "kubejs/server_scripts/mods/tacz/recipes.js"
 hash = "e56c4ba7f5b98d792cb819770fd2a770f45a683dcef7fb4be910df57426fb7ea"
 
 [[files]]
+file = "kubejs/server_scripts/mods/tetra/balance.js"
+hash = "5f1edae6517c123175138e6a9fb24909235f07a729cf2d3932ca5929ba7e161d"
+
+[[files]]
 file = "kubejs/server_scripts/mods/tetra/recipes.js"
 hash = "fc5edfe3e2ffe08b14df1b20ca50a41c1d4587f29484417848b99821746b0617"
 
@@ -24407,1712 +24575,1370 @@ hash = "27d151f172f45806c8e5fcd34eef962874441b5d032a88bd36a95c1d58c04fa8"
 [[files]]
 file = "mods/[1.3support]trailandtales_delight-2.40.pw.toml"
 hash = "92985ccfc34ee857db8441eaadcf42bd3de95176d8f873e968e1a0e225c51039"
-metafile = true
 
 [[files]]
 file = "mods/[3D 皮肤层] skinlayers3d-neoforge-1.11.4-mc1.21.1.pw.toml"
 hash = "3fa12aea372ad6639e469e168f0f9cecd2a9e26520c9bacd9457a68de1ca6e43"
-metafile = true
 
 [[files]]
 file = "mods/[AE2无线终端] ae2wtlib-19.5.1.pw.toml"
 hash = "e6dce308155b43fe946a08c9f0ef206b789690757014f47da4624fdeff633e38"
-metafile = true
 
 [[files]]
 file = "mods/[C^2M 引擎] c2me-neoforge-mc1.21.1-0.4.0-alpha.0.124.pw.toml"
 hash = "497b8dacf102f6796b1f174982f6614a7a1bc97d1d5700dfce81663112b1a0aa"
-metafile = true
 
 [[files]]
 file = "mods/[JEI物品管理器] jei-1.21.1-neoforge-19.70.0.469.pw.toml"
 hash = "44d6230abcbd7d48259523b4145045691239ef4813f0c8b756be35dfb874c233"
-metafile = true
 
 [[files]]
 file = "mods/[MC百科搜索] searchonmcmod-neoforge-1.21-1.21.8-0.1.0.pw.toml"
 hash = "647b6758505143866c5b8cca9ceb44614df7b5402954dfed8867c3f7d3f777c1"
-metafile = true
 
 [[files]]
 file = "mods/[MEGA存储单元] megacells-4.11.0.pw.toml"
 hash = "e891ec59f57116d7efadd34bd7a598e86ff606467e81154a4b2a722037d0e2c7"
-metafile = true
 
 [[files]]
 file = "mods/[OMNI 存储元件] ae2omnicells-1.21.1-neoforge-1.1.6.pw.toml"
 hash = "08923fa73b33b287d999391bd090908c6acaedfc2469316aa11bdf152ce12d39"
-metafile = true
 
 [[files]]
 file = "mods/[RS 无限范围增幅卡] rsinfinitybooster-neoforge-2.0.0+mc1.21.1.pw.toml"
 hash = "6fbff68ca7dbe29923c49ee48c1fb54bfcf09c528717874f96a95c8454cc5d23"
-metafile = true
 
 [[files]]
 file = "mods/[Xaero的小地图] xaerominimap-neoforge-1.21.1-26.6.0.pw.toml"
 hash = "a6a0911cdc6b7ded85a2f777b3d8a7159d0f5727293ae7095800c9ad13d32310"
-metafile = true
 
 [[files]]
 file = "mods/[YUNG 的末地岛屿优化] YungsBetterEndIsland-1.21.1-NeoForge-3.1.2.pw.toml"
 hash = "293e394b543a9cd5df5523b11497007473987a43719a43c5ee5700c7355ffa49"
-metafile = true
 
 [[files]]
 file = "mods/[搬运] carryon-neoforge-1.21.1-2.2.6.13.pw.toml"
 hash = "d2c6f3970bbc5ada3959cbe9bb13dd40d5849369445fa282eb1f58f437db26e9"
-metafile = true
 
 [[files]]
 file = "mods/[崩溃助手] CrashAssistant-neoforge-1.20.6-1.21.4-1.11.12.pw.toml"
 hash = "3fe8b23e041823face3c2b8049a7eff80f4ed999eb01d5aa8d83d8f5589b712a"
-metafile = true
 
 [[files]]
 file = "mods/[冰山] Iceberg-1.21.1-neoforge-1.3.2.pw.toml"
 hash = "0bcfcf5becc5451df55ca259fbec6aa570d57bd4c7d3ab137895e5822e7b2d58"
-metafile = true
 
 [[files]]
 file = "mods/[潮汐小镇] tidal-towns-2.0.pw.toml"
 hash = "8e4e02acf9d784f350c376fb9710be84939305e638efd1222e77f117a63a9804"
-metafile = true
 
 [[files]]
 file = "mods/[车万女仆] touhoulittlemaid-1.5.3-neoforge+mc1.21.1.pw.toml"
 hash = "8e7dbd7ce528e1680a90a75f987c3001dc6828e71154a5a9c971e7a907ee4f03"
-metafile = true
 
 [[files]]
 file = "mods/[地牢建筑统合] idas-1.13.7+1.21.1-neoforge.pw.toml"
 hash = "b277e93f82089f9fb2550c756c084efc4d4121c7414181d4a1597b5678663117"
-metafile = true
 
 [[files]]
 file = "mods/[动力乐事] delightfulcreators-1.2.1.pw.toml"
 hash = "9404427455351e1bc88584c54f5f104ea31c66fe28e2cac81f23a29615d66a93"
-metafile = true
 
 [[files]]
 file = "mods/[动态 FPS] dynamic-fps-3.11.4+minecraft-1.21.0-neoforge.pw.toml"
 hash = "9fd7ed3e6b5ef5798f4d82c1b3999e1d7756de182cb20bc90cb0e35f72bb1e3a"
-metafile = true
 
 [[files]]
 file = "mods/[动态准星] dynamiccrosshair-9.11+1.21.1-neoforge.pw.toml"
 hash = "cf7edb8df7c5d35a55db045b0d85d9a7fa59221a81e7d5c5b559d41cc6a4ff24"
-metafile = true
 
 [[files]]
 file = "mods/[多趣乐事] moredelight-26.05.20a-1.21-neoforge.pw.toml"
 hash = "05d4bb23c5d868408f017610f6ed118dc6ed74b5a7744aa7aba204d7e743ccc1"
-metafile = true
 
 [[files]]
 file = "mods/[多态合成] polymorph-neoforge-1.2.0+1.21.1.pw.toml"
 hash = "7ad0d1a7f4e9dc6b9861f4a5f8fc39178223533b01e01b083f4d8ffc45089f40"
-metafile = true
 
 [[files]]
 file = "mods/[多元乐事] culturaldelights-1.21.1-0.18.1.pw.toml"
 hash = "eee5cca05c8d5d540fdf85b26849a43d2fa4f5eae70dc85020a5912eaa5f06e7"
-metafile = true
 
 [[files]]
 file = "mods/[丰富的生态] ecologics-1.21.1-2.3.8.pw.toml"
 hash = "8dffb751bf1bd54d154974d165430eb7209cc15c06476b049e297545395ce9e5"
-metafile = true
 
 [[files]]
 file = "mods/[丰饶食记] bountifulfares-neoforge-1.21.1-3.0.13.pw.toml"
 hash = "d1cb23137eef429fb38784a371614921cb9c3e2c2f71db5446dc52cdb2baf10c"
-metafile = true
 
 [[files]]
 file = "mods/[凤梨乐事] pineapple_delight-1.1.4-1.21.1-neoforge.pw.toml"
 hash = "b105b83a85484abd682466eb61b716aba6f7300abe91f36235ca0e180f032bd3"
-metafile = true
 
 [[files]]
 file = "mods/[鈇] flerovium-neoforge-1.21.1-1.1.2-all.pw.toml"
 hash = "e381df66a552f00865ad5ae9d068988da568c597b9bdb81ad174f986cd893526"
-metafile = true
 
 [[files]]
 file = "mods/[高级战利品信息显示] AdvancedLootInfo-neoforge-1.21.1-2.5.0.pw.toml"
 hash = "6cd6503696fffc989242b22f2aacc869c54aeba6e6d9e0dafb4b1dc1a4404f43"
-metafile = true
 
 [[files]]
 file = "mods/[更好的Boss血条] enhanced_boss_bars-1.1.3-1.21.1-neoforge.pw.toml"
 hash = "c5f8388223881fef6149da2e9952678e0d110da5d60cbca27d55823e89c12ad9"
-metafile = true
 
 [[files]]
 file = "mods/[更好的F3] BetterF3-11.0.3-NeoForge-1.21.1.pw.toml"
 hash = "84cac68bc8cbc99d291bcfb08b0a59ea4248e579e8d605529f55900aa1f67297"
-metafile = true
 
 [[files]]
 file = "mods/[更好的村庄] bettervillage-neoforge-1.21.1-3.3.1.pw.toml"
 hash = "5e1f3fba6efb9e54a3e6f7481fd2e7897ffc611182ec8679eb1dc72eb47b77f7"
-metafile = true
 
 [[files]]
 file = "mods/[更好的进度] BetterAdvancements-NeoForge-1.21.1-0.4.3.21.pw.toml"
 hash = "6dde6843b56535e08d7a478f2d081a4ff1336cb05eb9474e778d2a0e63f2bf2e"
-metafile = true
 
 [[files]]
 file = "mods/[更好的模组列表] better_modlist-21.1.5.pw.toml"
 hash = "f19e2f50dbf56ae13a88c82aecf011ead87ff4ab252fca42595db693b8c7c1e7"
-metafile = true
 
 [[files]]
 file = "mods/[更美观的血条] colorfulhearts-neoforge-1.21.1-10.5.9.pw.toml"
 hash = "faef55daf1a7a09263003ff17c17530779c12c1e2817be79c546853d21e17ba3"
-metafile = true
 
 [[files]]
 file = "mods/[功能性存储] functionalstorage-1.21.1-1.5.7.pw.toml"
 hash = "2d620eebea7159398559d2af72d35699b5a7ff00c9f41332abadae2fc9d2ca6a"
-metafile = true
 
 [[files]]
 file = "mods/[怪物增强] improvedmobs-1.21.1-1.16.0.b-neoforge.pw.toml"
 hash = "ea0330e40d84a515b24c2acdd0e1e3eee5cf13e4dd81701c7615e5d06ea75c4e"
-metafile = true
 
 [[files]]
 file = "mods/[果园乐事] fruitsdelight-1.2.14.pw.toml"
 hash = "4475d2dad6ced4614f03926d35cd9283cb4d874ecf41a782be0ff8cbf321a3de"
-metafile = true
 
 [[files]]
 file = "mods/[航空学：Addition] aero_addition-1.0.2.pw.toml"
 hash = "dc28b95578608ffd559676f1416264152c472d0dff8d80be9b079282b1b41d13"
-metafile = true
 
 [[files]]
 file = "mods/[航空学：传动与连结] create_aeronautics_transmission_linkage-0.2.9.pw.toml"
 hash = "aa59c8839f737ae22bf565daa1d67153b6b85256fbfa878115913c0c16fb6e37"
-metafile = true
 
 [[files]]
 file = "mods/[烘焙坊] bakeries-1.21.1-NeoForge-1.0.5.pw.toml"
 hash = "61f6ec79a2b09d6654c4b505361242f6b0d929d72f685c87fcb198e75cab4ca3"
-metafile = true
 
 [[files]]
 file = "mods/[火花] spark-1.10.124-neoforge.pw.toml"
 hash = "197109fd4a041e6adb4caf5f308f3ddfccfe6d9de8dc2c8762630718a46623d1"
-metafile = true
 
 [[files]]
 file = "mods/[火炬大师] torchmaster-neoforge-1.21.1-21.1.13.pw.toml"
 hash = "e859ed65d60c06f576437cbbdb9e2a15020702823c1a99c0a50010e77e29462f"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：彩虹化合物] rainbowcompound-1.21.1-1.3.5.d.pw.toml"
 hash = "e608d4409903c17a36f684f12cc21d597a0aa5a1a4245f6f813ae3a968086b81"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：柴油动力] createdieselgenerators-1.21.1-1.3.15.pw.toml"
 hash = "c69b5caf4ea1a6981b42033b3f161478248a4f0172a39971aa8a9a1a5f859808"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：齿轮与麦穗] create_ratatouille-1.21.1-1.4.0.pw.toml"
 hash = "3747d002fe3573a4de2eff85820c5006d50fd39fd1c6188c6cc96ceec3e0f275"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：创想附加] createaddition-1.7.2.pw.toml"
 hash = "8fd1239484e1d3a21e865a1828f40c4c1c6fbf8d946ac8f440c4c7e4a7a78385"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：创意传动] create_connected-1.3.3-mc1.21.1.pw.toml"
 hash = "40058527a1d6bdab5da9bcd93fc272af3a6d8334a93ff67e3df033684bde9f49"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：电气时代] create-new-age-1.2.0+neoforge-mc1.21.1.pw.toml"
 hash = "321dfcccd37264e4ccab24ace51e7914a4ab71a9ea71e6a5f3fcde52c427a11d"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：动力刷怪笼] create_mechanical_spawner-1.21.1-1.3.2-6.0.10.pw.toml"
 hash = "dac64251b0a7b648c748cabebe9789151661f3e705aee72f67b9da5c96f5c192"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：高级遥控器] create_tweaked_controllers-1.21.1-1.2.7.pw.toml"
 hash = "c0556346dca14b3cb815ae07ae88ee107ddcb24738556f7f8a5c7f0a43268eb2"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：更多仪表] extra_gauges-2.1.3.pw.toml"
 hash = "2e78dcc497533ad89a2c90aeaebd3941c34ddda7d078e976082b902fcf2f8901"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：更快的蓝图加农炮] CreateFastSchematicCannon-1.4.1-neoforge-1.21.1.pw.toml"
 hash = "b2728bb7e19343373635f7a8ec9bf6cff4f477e540f2eb5a5a407e1a7aa90632"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：航空发动机] AeroEngine-1.3.0.pw.toml"
 hash = "4649e7e891d00c1468d1a779f148c1f52b848ff431480e26a5a6f33249a27260"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：航空学] create-aeronautics-bundled-1.21.1-1.3.2.pw.toml"
 hash = "038e9dd8ef634ba7fd28333ddad1e61fd46ecc2ad378e6df95972efe08ce1e4e"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：红石信号终端GUI] createredstonelinkgui-1.21.1-1.9.2.pw.toml"
 hash = "0d7a9449c22e3aa8c16727432aa875632c581bfb8f7796f28e87bbff755b0420"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：火炮] createbigcannons-5.11.7+mc.1.21.1.pw.toml"
 hash = "27d5c877159905ce74c7b7e759f547955c59ccb8a4a54e6064787e5fb364adea"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：交错电网] powergrid-mc1.21.1-0.6.2.pw.toml"
 hash = "d7e6cebb6f5f7c765a65aebde0078762033c5683569ef23e99996bbdf325719c"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：咖啡馆] createcafe-1.4.3.pw.toml"
 hash = "e94b374e4ddb1bf9e03ea38e460f0e94394b9e8e3c8a54e5261189867c58d03d"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：矿石开掘] createoreexcavation-1.21-1.6.8.pw.toml"
 hash = "4607d07adc4f298b2cb31316cd45982a0f292061eb486efd707dafbeb30b2188"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：流光溢彩] createprism-1.2.2.pw.toml"
 hash = "052491624f81b883fe9277bb716732357c81e18b690dca514fc7834c913e7b13"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：龙+] CreateDragonsPlus-1.11.9.pw.toml"
 hash = "024d245790c0195ae3c2ec5b66dee00e4999dc1e0833edc98793d8bceeca07a6"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：喷气背包] create_jetpack-forge-5.2.1.pw.toml"
 hash = "74cff7bfd28fb3365f9295bf5c86288e8ce2230565e7b1c72003cab797d63f9c"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：甜食] create-confectionery1.21.1_v1.1.3b.pw.toml"
 hash = "29f69373a7511475b33f1297e285b0d1c82e5bcabd319d80d9c85a4eded483cf"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：推进工程] createpropulsion-1.1.5.pw.toml"
 hash = "72db54bbb3b6909e2b268250cd61560f3dc80d9caf26ad60938690f23d54ff7c"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：伪装方块+] copycats-3.0.11+mc.1.21.1-neoforge.pw.toml"
 hash = "be991699716e1f63814106dadd3fbbc5d93e4d8cd919984171685c9d61af741b"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：无人机物流] create_mobile_packages-1.21.1-0.7.8.pw.toml"
 hash = "7beb1472a8e1bc52c182d3a82d6366e8a093f9fd2efcb9ef7a11ef90d8c7c5a9"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：物流附加] createadditionallogistics-1.21.1-1.4.5.pw.toml"
 hash = "ea42a68cd848b41877eaaf6ab8ba2a2f8b6fd06553be9485ea188036b23b87ab"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：物品附加] create-stuff-additions1.21.1_v2.1.4b.pw.toml"
 hash = "64bb47993a8921bba4cb498c3ae090aa020924ecb80ae22e3c950d105f87719a"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：乡村结构] create_rustic_structures-1.0.1-neoforge-1.21.1.pw.toml"
 hash = "ad0c6b307cd3d97b25962426f16146b94e11d3af107de58e73dd1cadfd38dcfb"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：炫彩金库] create_vibrant_vaults-0.3.2.pw.toml"
 hash = "c8948fec5a12ddcbf0624fc86822dbfdd9363ebe644474aee824d66a7d018005"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：冶金学] createmetallurgy-1.0.3-1.21.1.pw.toml"
 hash = "300fff557ca3531f643f7ac07f6952c9e4c6ee97a812e26fc518cca1ad271fc2"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：液体燃料] createliquidfuel-3.0.0-1.21.1.pw.toml"
 hash = "4d9c41ac0674429d64354d99934521f01d1d66a4b177510bc0ba55738f66b770"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：油炸] create_deepfried+1.21.1-0.1.4.pw.toml"
 hash = "c39d48045299404ed143bd19550e4cf195615dbca2a96b18e117974864b5a773"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：原子核动] createnuclear-2.0.0-neoforge.pw.toml"
 hash = "08afa8bbdc4e4988f3d7e7974c01fe4e599ba28b28c59bbf4504e8219a108bfd"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力：中央厨房] create-central-kitchen-2.6.2b.pw.toml"
 hash = "5a22dd30755215ae5c2dbc79fed3ef8df4021e2188ba0c4332947e0300814ef8"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力] create-1.21.1-6.0.10.pw.toml"
 hash = "4f983a53845ebd134f67635fbcad93037fbcba964cf3e0c6db8a303687a0a88e"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力火炮：火力组件] cbc_firepower_components-neoforge-1.21.1-0.4.4+mc.1.21.1-neoforge.pw.toml"
 hash = "009a5ebe7347dacd1df1be5a769a83b64d30294d069743a521fcc07067480b5e"
-metafile = true
 
 [[files]]
 file = "mods/[机械动力汽鸣铁道：重铸] railways-0.2.1+neoforge-mc1.21.1.pw.toml"
 hash = "3b81e6704847e0d1bf242b6acf39ef7917d25ab3aba4568ad8f8e00f5c1d503c"
-metafile = true
 
 [[files]]
 file = "mods/[鸡尾酒乐事] Cocktails-Delight-1.21.1-NeoForge-1.1.12.pw.toml"
 hash = "37515e4a47dff4d5d5036db6ff3d3567ddf8abf35cc41c4688148f97297af862"
-metafile = true
 
 [[files]]
 file = "mods/[简单备份] SimpleBackups-1.21-4.0.21.pw.toml"
 hash = "9000c1617b075a53ae3e645642249d4914dc607717a7e2be6bedc05178a546f6"
-metafile = true
 
 [[files]]
 file = "mods/[简单帽子] simplehats-neoforge-1.21.1-0.4.1.pw.toml"
 hash = "7013f2e6824280fc54cec7b06c0987ded2ac9d35285cc47c1bf110a0513037a0"
-metafile = true
 
 [[files]]
 file = "mods/[键位冲突显示] Controlling-neoforge-1.21.1-19.0.5.pw.toml"
 hash = "d23719078ff6d76b0e7262d20cf5aefb57600480fc76f97b2ed84225852b9ab4"
-metafile = true
 
 [[files]]
 file = "mods/[节日乐事] festive_delight-2.0.0-neoforge-1.21.1.pw.toml"
 hash = "e03f4b122980b349899c785786e93757cf45c99e90cfd54b044ad9772d49633b"
-metafile = true
 
 [[files]]
 file = "mods/[锦致装饰] supplementaries-1.21.1-4.0.2-neoforge.pw.toml"
 hash = "6de0974cd365ab04cd6900cdf445c26be1952a8699cb8d2489d9b171fc209477"
-metafile = true
 
 [[files]]
 file = "mods/[经验机制改革] Clumps-neoforge-1.21.1-19.0.0.1.pw.toml"
 hash = "3e68f6d5246dbb550879616a645035c674300610352abe87a6b19639be152fec"
-metafile = true
 
 [[files]]
 file = "mods/[精致存储] refinedstorage-neoforge-2.0.9.pw.toml"
 hash = "3a059eac43c8cad11df39bbfa12c89d38873f02dcaa256d464db8be51a7b017d"
-metafile = true
 
 [[files]]
 file = "mods/[咖啡乐事] coffee_delight-1.4.1.pw.toml"
 hash = "db6b6ff16da5c60456d06db78336b368028015d14add30c36a6bf75bddf35c3c"
-metafile = true
 
 [[files]]
 file = "mods/[可视化工作台] VisualWorkbench-v21.1.2-1.21.1-NeoForge.pw.toml"
 hash = "d6cbf97996c32191cdb490f058001a8c0a7e1c7a8ea78ad7141fe3e0936b4fbe"
-metafile = true
 
 [[files]]
 file = "mods/[苦力怕改革 ／ 苦力怕革新] CreeperOverhaul-neoforge-1.21.1-4.0.6.pw.toml"
 hash = "0b38d0f5a4de4a84886dd75e104453eec823b2c94d5bf6a70c9c1d61998fa56d"
-metafile = true
 
 [[files]]
 file = "mods/[夸克] Quark-4.1-488.pw.toml"
 hash = "ae47083af2404e915a3c7257b4753d2fca58b1026cd33eebd0ad0208b811705d"
-metafile = true
 
 [[files]]
 file = "mods/[旷野之息高塔 ：再重制] totw_modded-neoforge-1.21-1.0.9.pw.toml"
 hash = "a3ee6b059989b98354a31342ba50a2b71180a4fee8f046398f0cd3928c0abca8"
-metafile = true
 
 [[files]]
 file = "mods/[矿工乐事] minersdelight-1.21.1-1.4.5.pw.toml"
 hash = "c75da8f3ed4861209b01f30c47f51fdbd06ec3ac668d9c9071fcf4305c51e6d3"
-metafile = true
 
 [[files]]
 file = "mods/[扩充乐事] expandeddelight-0.1.4.pw.toml"
 hash = "b49fb28527ac0592c5470c90aaa6328f681e68b700bf3a8239966ea6d8a3c26f"
-metafile = true
 
 [[files]]
 file = "mods/[垃圾桶] trashcans-1.1.2-neoforge-mc1.21.pw.toml"
 hash = "48f62ed6aabd11f387435e2d4203474ed6591b1122ddc431097cdbdf3003b14c"
-metafile = true
 
 [[files]]
 file = "mods/[锂] lithium-neoforge-0.15.4+mc1.21.1.pw.toml"
 hash = "0223f28362b0c28fb634ee3a1f4710dfbff90f44e709b14d6ebf3d1e5506f3e9"
-metafile = true
 
 [[files]]
 file = "mods/[聊天头像] chat_heads-0.15.7-neoforge-1.21.pw.toml"
 hash = "15cfd9403fad923fd0e229f82f938ee609a9f75f0441272cd27a9bc9c10ce21f"
-metafile = true
 
 [[files]]
 file = "mods/[旅人标题] TravelersTitles-1.21.1-NeoForge-5.1.3.pw.toml"
 hash = "443ad0c96a919cd396664859e05a8708c21d08aef448597bb8bfcefdb40cba20"
-metafile = true
 
 [[files]]
 file = "mods/[蜜蜂领域／黄蜂领域] the_bumblezone-7.17.3+1.21.1-neoforge.pw.toml"
 hash = "5bbb84ba2bae39dbda803848091ec684d108d0215ca3187d0d17dfc5de1ad48a"
-metafile = true
 
 [[files]]
 file = "mods/[末地乐事] ends_delight-2.6.1+neoforge.1.21.1.pw.toml"
 hash = "9ff7699a1c9ad6abf14d87c14d49873ab9f334eec33b173ad4d9aea7c0160d73"
-metafile = true
 
 [[files]]
 file = "mods/[钠 · 扩展] sodium-extra-neoforge-0.9.5+mc1.21.1.pw.toml"
 hash = "ed48d9b3f2c9f54f057ead9571486801e0cf68750da1222438b893d56c44bde0"
-metafile = true
 
 [[files]]
 file = "mods/[钠] sodium-neoforge-0.8.13+mc1.21.1.pw.toml"
 hash = "eee02d324c850a23f7e1501e2708d092287522cf0951c34d85c843065b6a0186"
-metafile = true
 
 [[files]]
 file = "mods/[女仆摇曲柄] MaidUseHandCrank_1.6.2-neoforge_21.1.219-1.21.1.pw.toml"
 hash = "438d5f69556c3f5caef5c22988e9369be2559406c10ef969e45bb4f806ba5895"
-metafile = true
 
 [[files]]
 file = "mods/[帕秋莉手册] Patchouli-1.21.1-93-NEOFORGE.pw.toml"
 hash = "a307d3f842ec380b7e5d438d5111cac1c90a618bf82aebfb82ac0132a9faaa51"
-metafile = true
 
 [[files]]
 file = "mods/[平滑转移] smoothswapping-0.9.3.2-1.21.1-neoforge.pw.toml"
 hash = "0731f384ac16c94e5b56399e039f1da1a887011eecb00130e72dc56ff65e378b"
-metafile = true
 
 [[files]]
 file = "mods/[苹果皮] appleskin-neoforge-mc1.21-3.0.9.pw.toml"
 hash = "70cb0638ca19334405c8d6c6185fcd5a3a8dd3ec49e0db8f756659e75ee27058"
-metafile = true
 
 [[files]]
 file = "mods/[葡园酒香] letsdo-vinery-neoforge-1.5.6.pw.toml"
 hash = "caf9013a5dff5b6289da5b49be5b77f64f86230c4904be7f740b15c55d54e227"
-metafile = true
 
 [[files]]
 file = "mods/[群系间谍] biomespy-neoforge-1.21.1-1.3.3.pw.toml"
 hash = "e99662559423939fbc51a8b1bcb6d8d70f62f8ba86933d2147d55002661501ee"
-metafile = true
 
 [[files]]
 file = "mods/[三角洲乐事] delta_delight-1.3.926_neoforge_1.21.1.pw.toml"
 hash = "1948f9d72671878a3d9f12308ec0c0f28833f5a7578ff32e62b09dda582a9aee"
-metafile = true
 
 [[files]]
 file = "mods/[实体渲染机制优化] entityculling-neoforge-1.11.3-mc1.21.1.pw.toml"
 hash = "72f63edfd7b5b421d8ec9f30f502b2fa32e51f830581f5e93832bfa537fb12e2"
-metafile = true
 
 [[files]]
 file = "mods/[拾光定影] exposure-neoforge-1.21.1-1.9.19.pw.toml"
 hash = "375a07c2b42c1809dced49f22535baf810486daa65465a629db9e3d8ae558076"
-metafile = true
 
 [[files]]
 file = "mods/[试验假人] dummmmmmy-1.21-2.1.2-neoforge.pw.toml"
 hash = "3892f12d6d1c11ebee44fc9dd8bb4a9d88ef638e17b9766bc49f197fdb399d16"
-metafile = true
 
 [[files]]
 file = "mods/[首领崛起] block_factorys_bosses-2.1.2-neo-1.21.1.pw.toml"
 hash = "185fd799a1b9c39c3167d7b192beaea6521323575bf6c93f462b14be12363cb7"
-metafile = true
 
 [[files]]
 file = "mods/[输入法冲突修复] IMBlocker-5.6.2.1-neoforge+1.20.6-1.21.8.pw.toml"
 hash = "ec9c4e424ef15a15b3f429e9ab0f15d0ba0bf340e606d2ea12bb88ebc02e9e37"
-metafile = true
 
 [[files]]
 file = "mods/[属性修复] attributefix-neoforge-1.21.1-21.1.3.pw.toml"
 hash = "ecb8fb77520d3f2c58c1642f821eb7bde6390a5583ccc2123fd9da7279b850bd"
-metafile = true
 
 [[files]]
 file = "mods/[鼠标手势] MouseTweaks-neoforge-mc1.21-2.26.1.pw.toml"
 hash = "84134eb254cbd4802249ad75d0dca954ac89f03a198039a1ef15c2bcaca57d30"
-metafile = true
 
 [[files]]
 file = "mods/[钛] titanium-1.21-4.0.52.pw.toml"
 hash = "96b9ac81125efd6a61b6d78472d9b82f66f0b4a2787ace979710da64b43615ee"
-metafile = true
 
 [[files]]
 file = "mods/[铁氧体磁芯] ferritecore-7.0.3-neoforge.pw.toml"
 hash = "eab3b63b62d2f2ce8bd2fe1d9bc43815dadf36babdd417a46b130a474fa2bb22"
-metafile = true
 
 [[files]]
 file = "mods/[通用拼音搜索] jecharacters-1.21.1-neoforge-4.5.30.pw.toml"
 hash = "4f93181b03d9e7a2242d814d1b3560be6e9fdedf98e8d78aa047d2ece2e09d14"
-metafile = true
 
 [[files]]
 file = "mods/[屠宰工艺] butchercraft-2.6.3.pw.toml"
 hash = "325a70b410b418fc15bd77ed04d0aab3b7b7c771345899c6941ef06cce83054f"
-metafile = true
 
 [[files]]
 file = "mods/[网络音乐机] netmusic-1.3.0-neoforge+mc1.21.1.pw.toml"
 hash = "bfc0064ff3e21bb0a803431bd0e499a35618dcb67003e68c0069a63f8ea229f0"
-metafile = true
 
 [[files]]
 file = "mods/[煨茶酝露] letsdo-herbalbrews-neoforge-1.1.4.pw.toml"
 hash = "d98fc6730045221e60a1d03a7615061ef9e9da0ef284cdcb407aeae907fe1968"
-metafile = true
 
 [[files]]
 file = "mods/[物品边框] ItemBorders-1.21-neoforge-1.2.5.pw.toml"
 hash = "124e453107906d262df0091006dae45a652ceba9ca035d78a33316e05f3eb5bf"
-metafile = true
 
 [[files]]
 file = "mods/[现代化修复] modernfix-neoforge-5.27.27+mc1.21.1.pw.toml"
 hash = "db455e9f5a71d5edfbd1644222cd619ea1724d4155d00ced65509f78fffbca33"
-metafile = true
 
 [[files]]
 file = "mods/[线缆控制：Sable兼容] drivebywire-0.3.0.pw.toml"
 hash = "ade95fabcba195f21dc7c50758c3169c3f4d94ff124ac2700e554020a4d95b4f"
-metafile = true
 
 [[files]]
 file = "mods/[香芋乐事] ubesdelight-neoforge-1.21.1-0.4.15.pw.toml"
 hash = "4313a88ae070d347bb4b2c827bcc3a13ab295562a78e9932e784c382fb3ddbf5"
-metafile = true
 
 [[files]]
 file = "mods/[向日葵乐事] sunflowerdelight-1.21.1-1.0.1n.pw.toml"
 hash = "ce923655dba1343b43b87cc7e36d1c7c11cd2923e15a6febaffb5036f5110841"
-metafile = true
 
 [[files]]
 file = "mods/[蟹农乐事] crabbersdelight-1.21.1-1.3.1.pw.toml"
 hash = "a1882c1adea6a292b56bd940c61bfc4ec19a77820fab3caef218f2fd89736ac1"
-metafile = true
 
 [[files]]
 file = "mods/[一键背包整理Next] InventoryProfilesNext-neoforge-1.21.1-2.2.5.pw.toml"
 hash = "e493e8d37e912d0c3e9247e747f3ac05476293e3bb58b43bef8c6552269b2f95"
-metafile = true
 
 [[files]]
 file = "mods/[饮酒作乐] BrewinAndChewin-neoforge-4.5.0+1.21.1.pw.toml"
 hash = "981acfab8f505d034fe3b4180ee63b3a0baa1a8829bd6c8adc2c753e57059632"
-metafile = true
 
 [[files]]
 file = "mods/[应用能源：水晶科技] ae2cs-1.21.1-1.2.1.pw.toml"
 hash = "1d10dc328119923aa5bf684096cc98cbe69c147cdd7a1780cb4ce85da908a7e9"
-metafile = true
 
 [[files]]
 file = "mods/[预生成区块] Chunky-NeoForge-1.4.23.pw.toml"
 hash = "89201f9ef8e7409b8484aa422a8e369953146ce1174b2bd2b46db7f6f578be79"
-metafile = true
 
 [[files]]
 file = "mods/[越肩视角重制] ShoulderSurfing-NeoForge-1.21.1-5.3.1.pw.toml"
 hash = "65517f6767caf986c0a59b5533b92e3b0a0994e59ebacdd9260738daf8f52259"
-metafile = true
 
 [[files]]
 file = "mods/[灾变] L_Ender's Cataclysm 1.21.1-3.33.pw.toml"
 hash = "3f7676675950394352a51f73a430605fcb218499e980770faa7fc17a90de2c32"
-metafile = true
 
 [[files]]
 file = "mods/[灾厄侵扰] IllagerInvasion-v21.1.6-1.21.1-NeoForge.pw.toml"
 hash = "b42c1bf419e8b15dc27a2016710ac4788f7efc5c893e7c782b5a97c946d86b50"
-metafile = true
 
 [[files]]
 file = "mods/[展示乐事] displaydelight-1.7.0.pw.toml"
 hash = "f7d127d80174e9d74b3e9b7c32dd89dee5c4af9e37f45c353586d2060232033b"
-metafile = true
 
 [[files]]
 file = "mods/[正版离线共存] trueuuid-1.0.4-neoforge1.21.1.pw.toml"
 hash = "4eab4d3223a13211116169bc224a94a1b237a833679b5ae10e947748e1a49071"
-metafile = true
 
 [[files]]
 file = "mods/[直上九霄] flyhigher-1.21.1-1.0.2.pw.toml"
 hash = "c8de5eb1830933f13a28842b967bb4dcf57f256edee2559a4c28248add776448"
-metafile = true
 
 [[files]]
 file = "mods/[装箱乐事] cratedelight-26.07.01-1.21-neoforge.pw.toml"
 hash = "c5e03b7ccf2198d18e747ae469bf297e6b2704f9d83039216e656f7b8ad3bda5"
-metafile = true
 
 [[files]]
 file = "mods/[资源包惰性重载／抑验怠载] 0Pack2Reload-NeoForge-1.21.1-1.0.1.pw.toml"
 hash = "711df83eb7d870f5377d350899463ab8485f612f897c48a935fcbb2d92190805"
-metafile = true
 
 [[files]]
 file = "mods/[自定义游戏加载界面] drippyloadingscreen_neoforge_3.1.5_MC_1.21.1.pw.toml"
 hash = "cd28e266288aa17f9e42e119603a14c86260f8c0e4f387eeefe87dee486070b9"
-metafile = true
 
 [[files]]
 file = "mods/[自动汉化更新] I18nUpdateMod-3.7.0-all.pw.toml"
 hash = "cc140971e1aee4a6d2218b5dece83d789d0fc472437058988a8718d1e1d8d2fe"
-metafile = true
 
 [[files]]
 file = "mods/[自然罗盘／生物群系指南针] NaturesCompass-1.21.1-3.4.0-neoforge.pw.toml"
 hash = "11360bb831d5a661eedf0c2426ebcb83ba99a51a726d9ef7a510b7fe30aa968d"
-metafile = true
 
 [[files]]
 file = "mods/abnormals_delight-1.21.1-6.0.2.pw.toml"
 hash = "568f651ad12ce109f823b86acd9a708f5f2f29d3b4b154ffa545b8157649ed21"
-metafile = true
 
 [[files]]
 file = "mods/accessories-neoforge-1.1.0-beta.54+1.21.1.pw.toml"
 hash = "81709164b64626df6e5e9a537043ced1f50bc1d90db53c7882539a1b4368f755"
-metafile = true
 
 [[files]]
 file = "mods/AdvancedCoreInfo-neoforge-1.21.1-1.5.0.pw.toml"
 hash = "9f8d2a74bea8ec944ff4591f89a57ff5b31f5f44f3cf4b6b0898d78b4343ad62"
-metafile = true
 
 [[files]]
 file = "mods/AdvancementPlaques-1.21.1-neoforge-1.6.8.pw.toml"
 hash = "d784e376c1d7cc190f43d57d095c6d6eaf997d54a8829eca9998810bd11ab7d3"
-metafile = true
 
 [[files]]
 file = "mods/AlwaysEat-neoforge-1.0.0.pw.toml"
 hash = "b4937f44b8da1e937ee649246251901d8f63558fd36bb5ed3070244901e26614"
-metafile = true
 
 [[files]]
 file = "mods/amendments-1.21-2.2.7-neoforge.pw.toml"
 hash = "d4098199586d4a934daba15acb86c69d09b61b5603519622ae99e3001353efe3"
-metafile = true
 
 [[files]]
 file = "mods/appliedcreate-1.21.1-1.1.7.pw.toml"
 hash = "6f767f3fbe7204e2472e8ba08c094d4ccb06553f552329baef541632e4cfd62d"
-metafile = true
 
 [[files]]
 file = "mods/appliedenergistics2-19.2.17.pw.toml"
 hash = "1ae2a2ba5d4ce847862a7df0ac616033c80ae00dce1756e722378db30ae61563"
-metafile = true
 
 [[files]]
 file = "mods/architectury-13.0.11-neoforge.pw.toml"
 hash = "1a9360d4d833d25cbc04f208647cfce1470ad6b050243b9377cce7dbdfd06578"
-metafile = true
 
 [[files]]
 file = "mods/azimuth-1.4.10.pw.toml"
 hash = "3100262b63c2f75602cbc39b136df6067b4d9d5ac7ecf4e17a4e039ec698a4cd"
-metafile = true
 
 [[files]]
 file = "mods/badpackets-neo-0.8.2.pw.toml"
 hash = "5fd10651930c24e5473f8c7a0a4de3077a82d63f4365c3165cc5bafc8ba93584"
-metafile = true
 
 [[files]]
 file = "mods/balm-neoforge-1.21.1-21.0.65.pw.toml"
 hash = "e5a21ae27d1e0b1359042be57f1ebcca307c0b6651f6a76eef3aab4349df5f3b"
-metafile = true
 
 [[files]]
 file = "mods/better-advanced-tooltips-2101.1.0-build.5.pw.toml"
 hash = "c4d2811fa557ef67c9c3690551f57d356c7adf1a59b328b29195de89ac210f71"
-metafile = true
 
 [[files]]
 file = "mods/bettercombat-neoforge-2.0.4+1.21.1.pw.toml"
 hash = "ddc3d27e6aa5a17cc43ab090359bb293ec74b30d4c9fef38bbb1f1330214bb27"
-metafile = true
 
 [[files]]
 file = "mods/better-compatability-checker-neoforge-21.1.8.pw.toml"
 hash = "aea9da41202983a85efdf3e81eea46bc54b3c2d3bf786ac5af68386f4663f5a3"
-metafile = true
 
 [[files]]
 file = "mods/bits_n_bobs-2.3.5.pw.toml"
 hash = "aba5d74f18f41096a4a9849d97742909ea36386edc11abddb9fb9c5c8fabc046"
-metafile = true
 
 [[files]]
 file = "mods/blueprint-1.21.1-8.2.0.pw.toml"
 hash = "8a026341958c156bdefa607487a55ac6f80f3e40814647b454c9b1a9d16dc796"
-metafile = true
 
 [[files]]
 file = "mods/bookshelf-neoforge-1.21.1-21.1.81.pw.toml"
 hash = "8887d86931679b8cfc0d0f30a66fcef8501a5c746d411da1b827534ab7da6c67"
-metafile = true
 
 [[files]]
 file = "mods/bountiful-neoforge-8.0.0-beta.2.pw.toml"
 hash = "4b11a8cb4a1e8450169db088e69366d882365424a9c85e4d60a02cbba1cb60a1"
-metafile = true
 
 [[files]]
 file = "mods/caelus-neoforge-7.0.1+1.21.1.pw.toml"
 hash = "4111f9a73b8e3f0f3e3b3a5e0e0b52e07b7f4e146b69ac4d6af824ce6810d11a"
-metafile = true
 
 [[files]]
 file = "mods/cavesdelight-1.3.1-neoforge-1.21.1.pw.toml"
 hash = "d0370ac6e392968ea50318fc966a0e27aef5e35e722ef614b16d7ea9dec6ca15"
-metafile = true
 
 [[files]]
 file = "mods/CBC-Military-Supplement-1.21.1-2.1.4.pw.toml"
 hash = "37feea6e08c01a59413e69bac6bde78279ea0cc3234ce87fb932b66c23448c56"
-metafile = true
 
 [[files]]
 file = "mods/certain_questing_additions-neoforge-1.2.0.5+mc1.21.1.pw.toml"
 hash = "7a3ee7bd2481a51b407f85929d62b8ead5a449c665bb9044700989202cd78714"
-metafile = true
 
 [[files]]
 file = "mods/chefsdelight-1.0.5-neoforge-1.21.1.pw.toml"
 hash = "80535862a07185f3b02e1da83b9c30b110e021aaf3b335289463a57d99195942"
-metafile = true
 
 [[files]]
 file = "mods/cloth-config-15.0.140-neoforge.pw.toml"
 hash = "53dfac1ee7fa1d8056fa958ca0d4fb40af81f2c2774faed1c92fa712ec240cac"
-metafile = true
 
 [[files]]
 file = "mods/comforts-neoforge-9.0.5+1.21.1.pw.toml"
 hash = "ef1fa9308270e98c23438d7ec9b4b8a04aeb9a6fc75d22c8a2ace11d18f5d8b3"
-metafile = true
 
 [[files]]
 file = "mods/cookscollection-0.6.1.pw.toml"
 hash = "d05cb528376b4b3382e4818e2f0b71a2623b0f46b43dd813817d4575639ea15b"
-metafile = true
 
 [[files]]
 file = "mods/corn_delight-1.2.10-1.21.1.pw.toml"
 hash = "05143824dd4fdc5ddb11220fe9dfde47e7094e71de7e6c850cee50f9c6c1ccf7"
-metafile = true
 
 [[files]]
 file = "mods/coroutil-neoforge-1.21.0-1.3.8.pw.toml"
 hash = "26df3ba51c1b87a7307e4f3e11c92204c7012fbc50e6041ef489b93f4f7c62d8"
-metafile = true
 
 [[files]]
 file = "mods/cosmonautics-26.08.307.pw.toml"
 hash = "8897d6ed10ef55282bed8202339d2bf0ce4c8970052ab77ae6d9c0b2d29d2031"
-metafile = true
 
 [[files]]
 file = "mods/cosmowarp-1.1.0.pw.toml"
 hash = "843b69be33f628c2f3c491fd25dd10ebf52a5fd1b6f73b1c8a6d6c26fd9d4959"
-metafile = true
 
 [[files]]
 file = "mods/cpapireforged-neo-1.21.1-1.2.2.pw.toml"
 hash = "7f65d01d3456c5ebc84f7d16b412cdebdae68ab97f87b316607e8e0209aefe80"
-metafile = true
 
 [[files]]
 file = "mods/create_aeronautics_throwable_rope_connector-0.4.3.pw.toml"
 hash = "38e5ad3dc7e1fa0be02cd9d3aef6c63ec38ff1e5f9988bc02fdcf4170cdf6fc7"
-metafile = true
 
 [[files]]
 file = "mods/create_bb-1.0.8-1.21.1.pw.toml"
 hash = "881451d7c6a390f926c1840362060c0e16e604f0de70b44c8a91de75d00bbbb2"
-metafile = true
 
 [[files]]
 file = "mods/create_bitterballen+1.21.1-1.0.4.pw.toml"
 hash = "dbf3c31acd20350b9bc45113be7a9b9444ff0e6c117e6cd81299614a85911af2"
-metafile = true
 
 [[files]]
 file = "mods/create_compatible_storage-2.14.0-mc1.21.1-neoforge.pw.toml"
 hash = "ef036801623234536f4a8aff72bd38e59c5fd93c8c82cebc21ccd0d49c7063c2"
-metafile = true
 
 [[files]]
 file = "mods/create_cyber_goggles-1.21.1-8.8.1-neoforge.pw.toml"
 hash = "24ace5e02d87e327b61d3bf73574364da31ed0d13107fe2fd8a2cf48bdd43f9c"
-metafile = true
 
 [[files]]
 file = "mods/create_enhanced_schematicannon-1.0.4.pw.toml"
 hash = "f735e20ca5fd0128e13d671a10334683ac4c3284d900c376c0cfd5aa5a6d9514"
-metafile = true
 
 [[files]]
 file = "mods/create_fantasizing-1.21.1-1.1.3.pw.toml"
 hash = "a6be803dc0785248fb88568b3d879cfba2ab6db04990f78bd99f68190b1df8e2"
-metafile = true
 
 [[files]]
 file = "mods/create_flight_control-neoforge-0.8.4-beta.pw.toml"
 hash = "e1c2c928aec1b148c5b136d2d5a39f6e75dce738e97018ed634053268c8682ec"
-metafile = true
 
 [[files]]
 file = "mods/create_jetpack_curios-1.2.0-neoforge-1.21.1.pw.toml"
 hash = "6c3d0c82cb794b86925b289ec5817d5a7244406550dd7e0f55dea340946f57d3"
-metafile = true
 
 [[files]]
 file = "mods/create_mob_spawners-1.1.0.pw.toml"
 hash = "7c161c71bff45ad832978351d23e927b45a595ca8064b6bfb551bb71b16b3f03"
-metafile = true
 
 [[files]]
 file = "mods/create_pattern_schematics-2.0.10.pw.toml"
 hash = "03e79ff592b74c5a1209dbf9722f443e5c4070774d9bd36b793b4976bae32631"
-metafile = true
 
 [[files]]
 file = "mods/create_rns-1.3.1-1.21.1-6.pw.toml"
 hash = "b0cd96cc73059c40eee19fcb65103f6dd9ab8e17e5412459813aa1d0562cf85a"
-metafile = true
 
 [[files]]
 file = "mods/create_simulated_additions-0.2.3-neoforge-1.21.1.pw.toml"
 hash = "adaad93299554d5e8354be55bac76905198ae77a843ce762e10800a1df4a5440"
-metafile = true
 
 [[files]]
 file = "mods/create_submarine-3.4.5.pw.toml"
 hash = "2d35974b7db85341b324a237dba76378be27de0be93e648ffd31d5a3ad0c34f6"
-metafile = true
 
 [[files]]
 file = "mods/createaerophysicsgantry-1.1.2.pw.toml"
 hash = "90f122d33d2e5fc8020a8baa224b1e68cad3a112dc1cc5fb6639a1bf470c5110"
-metafile = true
 
 [[files]]
 file = "mods/createbetterfps-1.21.1-1.1.5.pw.toml"
 hash = "31fd9618ecd71dde93830c348fc8a43a3f935b10e8ec54d3b67931806af8a082"
-metafile = true
 
 [[files]]
 file = "mods/createcobblestone-1.5.1+neoforge-1.21.1-160.pw.toml"
 hash = "24749193f7574e2e607b0f8875e0c3039a2e2346d0217264baf01fda7076193e"
-metafile = true
 
 [[files]]
 file = "mods/createdeco-2.1.3.pw.toml"
 hash = "c84d0e746cdf13acac5a82961f0d4db442792b94a5d09a71332dcb61e097feb5"
-metafile = true
 
 [[files]]
 file = "mods/create-enchantment-industry-2.5.4.pw.toml"
 hash = "74d57c4853c9172d9afd3381f0be97f4e70ca89ed0d907fa596bac44f12fc370"
-metafile = true
 
 [[files]]
 file = "mods/createfirefightingadd-0.2.9-beta.pw.toml"
 hash = "c5d1b367cc706b3439ea6dc35ff1d897f3334b09de088cdfc95c9cbf7c9bc483"
-metafile = true
 
 [[files]]
 file = "mods/create-integrated-farming-1.2.6.pw.toml"
 hash = "0d9bd44b1a6b71bb60201c3dfa30a8cbf02010f09979408a3b538b7d86f7030d"
-metafile = true
 
 [[files]]
 file = "mods/CreateLazyTick-2.6.25-6.0.10-neoforge-1.21.1.pw.toml"
 hash = "332c9df8d055f1d8a3c26b9f83753f82378381507d4888e62dd2bebd30df390b"
-metafile = true
 
 [[files]]
 file = "mods/createsolar-1.2.7.pw.toml"
 hash = "9125b62cbd4916ddbd6b95b6d9dd060c3ceca9554ccd2f54ef65ae9ee140f69d"
-metafile = true
 
 [[files]]
 file = "mods/createstockbridge-1.21.1-0.2.0.pw.toml"
 hash = "6850a3517b4635ba5602e2fc88a1183f5123e0cb23f4354a6060fd5eeeb3c85c"
-metafile = true
 
 [[files]]
 file = "mods/Create-Structures-Arise-1.21.1-NeoForge-176.49.49.pw.toml"
 hash = "c1a98c9609d041c2c65abc674472a26957f502a5e4051d69a3983f9cf4eb6d02"
-metafile = true
 
 [[files]]
 file = "mods/createultimine-1.21.1-neoforge-1.3.2.pw.toml"
 hash = "4a674134aaeebd6f7166b90a61e22364ae1aa5dfbd6576fca4b0ab5d240f4f3e"
-metafile = true
 
 [[files]]
 file = "mods/CreativeCore_NEOFORGE_v2.13.54_mc1.21.1.pw.toml"
 hash = "ca05da047eb290cbd17c8b5d7e62a09a6ae3e35d62fb26239c900aa939e06092"
-metafile = true
 
 [[files]]
 file = "mods/cristellib-neoforge-1.21.1-3.1.7.pw.toml"
 hash = "63c068b515a7ca176fe4755868c2f3967cfe447da3e551b5ab532a2301787e23"
-metafile = true
 
 [[files]]
 file = "mods/dashpanels-2.1+neoforge1.21.1.pw.toml"
 hash = "95befc920ef1bbe9e9cdd45bf6ac5c7f559f192072c187ce89da0f872f3b6dbe"
-metafile = true
 
 [[files]]
 file = "mods/deeperdarker-neoforge-1.21.1-1.4.1.pw.toml"
 hash = "153fbc9dee2bdc89c64fe33b12a079f6176400f8325a38c9f5fc42fda617f680"
-metafile = true
 
 [[files]]
 file = "mods/delightlib-26.05.18-1.21-neoforge.pw.toml"
 hash = "4a7f492cea73ae05df5435204f4db9dacc6abfaa42eee6adf0625882eb346d61"
-metafile = true
 
 [[files]]
 file = "mods/deployer-0.1.3.pw.toml"
 hash = "34acbb20e5d7477a9d781a7561d9bca7e704d06d073f057371cbdd35b4204a8e"
-metafile = true
 
 [[files]]
 file = "mods/Design-n-Decor-1.21.1-2.2b.pw.toml"
 hash = "d3c28e7aeb4705a4c9b252f2af0c3977359eadf8655d9302ffc8a1d65f856132"
-metafile = true
 
 [[files]]
 file = "mods/dg_js-1.21.1-1.2.4.pw.toml"
 hash = "ebf2aab78aa885a8f054695b59df011228740bd06b17358cd4a1f3504c4b6b67"
-metafile = true
 
 [[files]]
 file = "mods/dragonlib-3.0.29+mc1.21.1-neoforge.pw.toml"
 hash = "d85f2496d9a9fe9e4be446bd4c0cf67fa385d92691e5b89651c27ba5dd139d62"
-metafile = true
 
 [[files]]
 file = "mods/DramaticDoors-NeoQuiFab-1.21.1-3.3.2.pw.toml"
 hash = "955e42958d407a2f00d771238d3df6b121ac8da79245cdb13e01e20887585283"
-metafile = true
 
 [[files]]
 file = "mods/drivebywire-typewriter-1.2.0.pw.toml"
 hash = "00fb4bb2e04152f06b0053a6c72de123582c07c654c2bad8583b4c6df5a0f262"
-metafile = true
 
 [[files]]
 file = "mods/dsbg-1.0-1.21.1-neoforge.pw.toml"
 hash = "0a23270c04139ff06e90ff0c8932434ba5156a3290251836ceee9eda0e71b862"
-metafile = true
 
 [[files]]
 file = "mods/DumplingsDelightRewrapped-1.21.1-1.4.1.pw.toml"
 hash = "8e55f7efec664071454de835c76b25a37f634b8a3a857b7f3d6555605735d5a8"
-metafile = true
 
 [[files]]
 file = "mods/EclipticSeasons-1.21.1-neoforge-0.15.0-rc-3-1.pw.toml"
 hash = "1bd3912eeeee698be6799a1c5c1c4219503f382a1fd845cdb9cb304f19fc12da"
-metafile = true
 
 [[files]]
 file = "mods/electroenergetics-1.21.1-1.1.4.pw.toml"
 hash = "065db9046fe00c834921580932cbaced6a5ca32427bc55fa64f3fa4599c4a658"
-metafile = true
 
 [[files]]
 file = "mods/ElysiumAPI-1.21.1-2.0.1.pw.toml"
 hash = "48c27e00e6a812fbd99f0fff45c56de1711fce306ca63ebe3c370988a520e63a"
-metafile = true
 
 [[files]]
 file = "mods/elytraslot-neoforge-9.0.2+1.21.1.pw.toml"
 hash = "ba21c19c474cd9497deff13d5e2c72b26d4f81a05090cd1463a29867c24227f8"
-metafile = true
 
 [[files]]
 file = "mods/enchdesc-neoforge-1.21.1-21.1.11.pw.toml"
 hash = "d0e381f694aa42fa0f81331b0ff4cba973b73a24c480590556d7f8d3b7eaf971"
-metafile = true
 
 [[files]]
 file = "mods/extendedae_plus-1.6.4.1.pw.toml"
 hash = "71fb37600ae8b2a90c9f22f5faf18373edf9ce1d86e2f827f5d206df3e0057d9"
-metafile = true
 
 [[files]]
 file = "mods/fancymenu_neoforge_3.10.0_MC_1.21.1.pw.toml"
 hash = "80d5102506313248707a007c73df1c6cae61015e0677f90e6287d3747b827ef0"
-metafile = true
 
 [[files]]
 file = "mods/feywild-1.21.1-5.6.4.pw.toml"
 hash = "0babcc6b277c88d4a97c64ff1b88012448d42d31b151e9858a7d5fdbc2f92367"
-metafile = true
 
 [[files]]
 file = "mods/fluidlogistics-1.3.2-mc1.21.1.pw.toml"
 hash = "c06cfdc780f54ee5e4711d890eb586bf8a493257f93229a78571763aecceca27"
-metafile = true
 
 [[files]]
 file = "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-NeoForge.pw.toml"
 hash = "9132ea0d24975050d1cc3166bab42e183fd0ffdd285e5aaf71200125473e453a"
-metafile = true
 
 [[files]]
 file = "mods/fragmentum-5.4.0+1.21.1-neoforge.pw.toml"
 hash = "75a41a23ad81729d3cbc29a5a70e29d9e5a97552e4d73f4691bc868a1dfc366a"
-metafile = true
 
 [[files]]
 file = "mods/fzzy_config-0.7.7+1.21+neoforge.pw.toml"
 hash = "877f2928d35aaf2d75c1e05db62db8f92e1c282fc3cded75a18cd4f57f01a4af"
-metafile = true
 
 [[files]]
 file = "mods/Glodium-1.21-2.2-neoforge.pw.toml"
 hash = "c64ff1b26e0e74ca53924eb2c27646717c89b538d63dfe5a6295df8b44dc85ae"
-metafile = true
 
 [[files]]
 file = "mods/gtbcs_spell_lib-2.2.0-1.21.1.pw.toml"
 hash = "5b0f51b1140ed3874e165fec57d63ce3c6b53d66631a4966ee1a96c6e916b38f"
-metafile = true
 
 [[files]]
 file = "mods/guideme-21.1.22.pw.toml"
 hash = "3ad8beb3685cd8be04f72a0c7544d6d4f0438a86809262954afc7e8f5a01d410"
-metafile = true
 
 [[files]]
 file = "mods/ImmediatelyFast-NeoForge-1.6.15+1.21.1.pw.toml"
 hash = "41c044f54e50e7f3f3190f41883749ae25f57ca77b40811b6db17f4e80b7db53"
-metafile = true
 
 [[files]]
 file = "mods/immersive_aircraft-1.5.2+1.21.1-neoforge.pw.toml"
 hash = "95e778108c251cfa4d31e5a4737ff17c43294e0b177dd09c8f49fcdcfa820c01"
-metafile = true
 
 [[files]]
 file = "mods/immersive_paintings-neoforge-1.21.1-0.7.9.pw.toml"
 hash = "f8c45e050406d106dcfc6a12f7cd0a1f3ac5ba7af1d11b69044b502ddc03a7cb"
-metafile = true
 
 [[files]]
 file = "mods/integrated_api-neoforge-1.21.1-1.9.1.pw.toml"
 hash = "90e7123bf538253793a284adb513db95877a467896b11d02e52708897e40d883"
-metafile = true
 
 [[files]]
 file = "mods/integrated_stronghold-1.1.4+1.21.1-neoforge.pw.toml"
 hash = "4a9d9be58e55fe49e41593f43809f40b5e7f6da955a8b2895c9a734d9af11e65"
-metafile = true
 
 [[files]]
 file = "mods/integrated_villages-1.3.3+1.21.1-neoforge.pw.toml"
 hash = "c4eb94fd55d59b9875e6ca75c19c5674f88b1e262c76bd33ba81144060190a1a"
-metafile = true
 
 [[files]]
 file = "mods/iris_shader_folder-1.4.3-neoforge.pw.toml"
 hash = "66be0cba9339b9ab4a6be854b08951969d320c1864a7aeb1ca48437eafa10b1f"
-metafile = true
 
 [[files]]
 file = "mods/iris-flywheel-compat-NeoForge-2.4.0.pw.toml"
 hash = "716bad1f71e847bcad975bc617ea5f58339a93a4d1881c8e95fe7297ccbaf73f"
-metafile = true
 
 [[files]]
 file = "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.pw.toml"
 hash = "b0efe8ec9839cd40aa5dab2fb7d8e27c5d05ab541e48f8c50158bebf65c3536a"
-metafile = true
 
 [[files]]
 file = "mods/irons_lib-1.21.1-2.4.0.pw.toml"
 hash = "ac1150794e4f1c5b0a8814bf26d5e3a7d9209182103ee79f96f9f5b85b3e2d46"
-metafile = true
 
 [[files]]
 file = "mods/irons_spellbooks-1.21.1-3.16.3.pw.toml"
 hash = "0f24cd6991c00fed7347a14f76ab775185fade4e0667f09e6c634b3ea61ed6b8"
-metafile = true
 
 [[files]]
 file = "mods/Ixeris-4.6.11+1.21.1-neoforge.pw.toml"
 hash = "f34337ddbb9ca51c82591d7742a2e29764ccf66a495ec0db15bc954cc15f8d78"
-metafile = true
 
 [[files]]
 file = "mods/JadeAddons-1.21.1-NeoForge-6.1.2.pw.toml"
 hash = "2c2d22b8a513fd103c7a0aca853dd6579886d496c6aeb8bf5317eeeda1444436"
-metafile = true
 
 [[files]]
 file = "mods/Jadens-Nether-Expansion-2.4.1.pw.toml"
 hash = "9338bb0aa5d88d94afa187b96955950ee0dea5f88fdd134e65c96a6e7f1a1847"
-metafile = true
 
 [[files]]
 file = "mods/jeed-1.21-2.3.6-neoforge.pw.toml"
 hash = "2e8c28c9f5db668db1989cf8c8e62b472133c5882ecf7ccc367aea5a2d261328"
-metafile = true
 
 [[files]]
 file = "mods/jupiter-2.3.7-1.21.1-neoforge.pw.toml"
 hash = "9f37b377ebba47300ca2a830c7ab3d121f3cddd74e5fb3c6d93318271d714136"
-metafile = true
 
 [[files]]
 file = "mods/justenoughbreeding-neoforge-1.21.1-3.3.1.pw.toml"
 hash = "a6e96ad69b82a66ba412d46880690e53e0c25fec417335aab787eb22105e9bfb"
-metafile = true
 
 [[files]]
 file = "mods/Kaleidoscope Texture Expansion-2.8.0-1.21.1.pw.toml"
 hash = "534d70f7e462f24d852349aaba7631612354bb080d471eaa672cdbaf68d4f55a"
-metafile = true
 
 [[files]]
 file = "mods/kaleidoscope_doll_workshop-1.0.5-neoforge+mc1.21.1.pw.toml"
 hash = "41bdaed7c55d79c8fa51d052245f994a1dd40fb66e66a676b7865c71435c31b1"
-metafile = true
 
 [[files]]
 file = "mods/kaleidoscopecookery-1.5.1-neoforge+mc1.21.1.pw.toml"
 hash = "4d2665d05381010f7dc78ee02edfea7719ba35275b36135928f745d56d02b18b"
-metafile = true
 
 [[files]]
 file = "mods/kaleidoscopedoll-1.4.1-neoforge+mc1.21.1.pw.toml"
 hash = "b42804ff9215ab7e25d84a8166e2bff7ac2c775afd98329b86f832a33c8d897c"
-metafile = true
 
 [[files]]
 file = "mods/kaleidoscopetavern-1.2.0-neoforge+mc1.21.1.pw.toml"
 hash = "f2abb3cd74d69fa14507d153355ef14514f07def91e7c7a389e15949b0035743"
-metafile = true
 
 [[files]]
 file = "mods/kambrik-neoforge-8.0.0-beta.2.pw.toml"
 hash = "c2c316ed0b638872e4796e335f4e66fd97c46454c2e0baceae810306c644d684"
-metafile = true
 
 [[files]]
 file = "mods/Kiwi-1.21.1-NeoForge-15.8.7.pw.toml"
 hash = "68db26b59fbf47a269cd51194eb94ffd9b667830ef65b2907c5cbd9a07abf1f6"
-metafile = true
 
 [[files]]
 file = "mods/konkrete_neoforge_1.9.9_MC_1.21.pw.toml"
 hash = "c94b13f4b53c503ae4bfcdd19f2e3b9a49de9357da7d070e3bf9ed2263716955"
-metafile = true
 
 [[files]]
 file = "mods/kotlinforforge-5.12.0-all.pw.toml"
 hash = "4f565b2d3924eb9d0ae056295019d16e3b1ebc5712592ca5aace4741862621fb"
-metafile = true
 
 [[files]]
 file = "mods/kubejsdelight-1.1.6.pw.toml"
 hash = "ca552d89fc3fb3006e5ad26be68466dc8319483d9ce48c4294ab153921087087"
-metafile = true
 
 [[files]]
 file = "mods/lctech-1.21-0.2.2.7.pw.toml"
 hash = "60eafe095527c42aa3a1cb659dbded9f77973a661da4259ef8f86660de9db02c"
-metafile = true
 
 [[files]]
 file = "mods/ldlib2-neoforge-1.21.1-2.2.45-all.pw.toml"
 hash = "a1151bf3b0b0f3b1038abb98f6703a95dc59c81351ed569838710b61245ad38b"
-metafile = true
 
 [[files]]
 file = "mods/libIPN-neoforge-1.21.1-6.6.3.pw.toml"
 hash = "bfcdd3ac553905b8336a3eed5dbd590f3f9efcbd62b882136205eeafc4b8aca7"
-metafile = true
 
 [[files]]
 file = "mods/libraryferret-neoforge-1.21.1-4.0.0.pw.toml"
 hash = "6709f48dfb1c8efff9a625c896f9a4898a568ec9b92a30193164f1d21d07abad"
-metafile = true
 
 [[files]]
 file = "mods/lightmanscurrency-1.21-2.3.0.5.pw.toml"
 hash = "1ed680e737ec3424b885f0599f0a86fdf661c4e110ccaa332a6ddeaf0e01e22e"
-metafile = true
 
 [[files]]
 file = "mods/lionfishapi-3.1.pw.toml"
 hash = "dbddf53b6c517dd8abe82ad28c7ecaca74b58a2fc93b50f205d14572680346cc"
-metafile = true
 
 [[files]]
 file = "mods/lodestone-1.21.1-1.8.2.pw.toml"
 hash = "4d843489c71580752f3d9b27e93a4d1d63b3a53cfdcb6b6b621e622456353eec"
-metafile = true
 
 [[files]]
 file = "mods/lootjs-neoforge-1.21.1-3.7.0.pw.toml"
 hash = "d8099d01ae3d634542e2ace90bcac0034da931295b4f9ede0cd992503fcffbde"
-metafile = true
 
 [[files]]
 file = "mods/lootr-neoforge-1.21.1-1.11.38.127.pw.toml"
 hash = "949e7ce7d6b7d6dbcb478a57df049d0d8099a1c964bff1a1da7a14399ebb51d8"
-metafile = true
 
 [[files]]
 file = "mods/luncheon-meat-s-delight-1.0.6-neoforge-1.21.1.pw.toml"
 hash = "8ac199fdb7b075ff6335069dc3888ceed1ffeaadf8ff9b2fdce22e0c173db45a"
-metafile = true
 
 [[files]]
 file = "mods/mafglib-0.4.3+mc1.21.1.pw.toml"
 hash = "f9a790674086ea04f27fdd00988ea039309b91b7e2990cd9b30e5b7e9efd4b88"
-metafile = true
 
 [[files]]
 file = "mods/man_of_many_planes-0.2.2+1.21.1-neoforge.pw.toml"
 hash = "54ef3cf42c0be832449274696d8d2dfc9c6b2f4de0ee05fb1407f49d80aa8219"
-metafile = true
 
 [[files]]
 file = "mods/mcwifipnp-1.9.0-1.21-neoforge.pw.toml"
 hash = "6f47071adafdaf73382d09e12a3606cf557a492e5cbd085f7eeb9be6c691bf8a"
-metafile = true
 
 [[files]]
 file = "mods/mechanicals-1.21.1-1.1.6.pw.toml"
 hash = "712d0dc4a42fc668730089ce1eb2b9c93e6d1b5e5332ad784adb0ef037dcf03a"
-metafile = true
 
 [[files]]
 file = "mods/meed-1.21.1-8.1.0.pw.toml"
 hash = "8ba22443c40631c32b49a144fca63ebcc17dfbd2de77a7e92e1ff65fb59b3696"
-metafile = true
 
 [[files]]
 file = "mods/melody_neoforge_1.0.10_MC_1.21.pw.toml"
 hash = "b2f5cc6e497c6a882761e27ee87effd840d9d54d090fa06310394fd46407f069"
-metafile = true
 
 [[files]]
 file = "mods/mezz_config-1.21.1-neoforge-0.6.10-standalone.pw.toml"
 hash = "5a18432b4b1b31f3c7f3eaf7cfcc2c20f7fa76cb5186399d8c490c860ee8e904"
-metafile = true
 
 [[files]]
 file = "mods/midnightlib-neoforge-1.10.0+1.21.1.pw.toml"
 hash = "416da4f5c45182a7ff5d9a2a092bb1a4d5de51894bedba648eb6148d36016070"
-metafile = true
 
 [[files]]
 file = "mods/MineMenu-neoforge-1.21.1-1.14.3.pw.toml"
 hash = "316d0332235924387b0a3d9cb2c85bd461b5f59f1be868885a0284b6c2a799cb"
-metafile = true
 
 [[files]]
 file = "mods/ModernUI-NeoForge-1.21.1-3.13.0.1-universal.pw.toml"
 hash = "484ffb6ba03b728bdd1aadb6fe8d350e7d6eb4e007b3c065f41e4ad19ed808dd"
-metafile = true
 
 [[files]]
 file = "mods/moonlight-1.21.1-3.7.2-neoforge.pw.toml"
 hash = "841bc90d6a267f037fa9cd022d9ec08ffbc93014da6c1bb68605ee3b8bea8336"
-metafile = true
 
 [[files]]
 file = "mods/morejs-neoforge-1.21.1-0.16.0.pw.toml"
 hash = "18ba901d80b466b56cca0491a06b9f5b5c347e52a258e0342ea3fcb1bd5622d8"
-metafile = true
 
 [[files]]
 file = "mods/Multiblocked2-1.21-1.21.1-21.0.6.pw.toml"
 hash = "692815b961538fdbc02f56fad68f5c3782648e227f2dba1a495f964e2441be97"
-metafile = true
 
 [[files]]
 file = "mods/mutil-1.21.1-7.0.0.pw.toml"
 hash = "a70674d71276240a776d52d7b4c8df3b9034b8603ccdefdfb9aff406d86d6cea"
-metafile = true
 
 [[files]]
 file = "mods/MyNethersDelight-1.21.1-1.10.4.1.pw.toml"
 hash = "ab77118c3b0ebef0cf4380691c600ddc084cb1b2592b51d1e3fcf48ecd872f07"
-metafile = true
 
 [[files]]
 file = "mods/mysterious_mountain_lib-1.2.15-1.21.1.pw.toml"
 hash = "79dee0df96a2e60f14e724b7b484c6e0a560d95d2db54b54a2f4b0108155dda7"
-metafile = true
 
 [[files]]
 file = "mods/neapolitan-1.21.1-6.0.1.pw.toml"
 hash = "4de28e4ec0c2051eca890afab862f32e39bde7af94aea0664d28196ef3d34361"
-metafile = true
 
 [[files]]
 file = "mods/neobeefix-1.21.1-2.0.1.pw.toml"
 hash = "991b9e1b7d7ec8379f4e023d9f1485db44f5300708e964d0b86d4c10103a043b"
-metafile = true
 
 [[files]]
 file = "mods/neoforge-dungeonsdelight-1.21.1-1.4.6.pw.toml"
 hash = "50123fc642868fa1eb32da1c6f8d44ec946dbe75cc8d9dab91e1684769137a9f"
-metafile = true
 
 [[files]]
 file = "mods/neoforge-runiclib-1.21.1-5.0.7.pw.toml"
 hash = "05711bb5a56d92932cfed425c1f8a0796c84b47e0dd4c694a55826851ced3fb2"
-metafile = true
 
 [[files]]
 file = "mods/nexuslib-neoforge-1.21.1-1.2.0.pw.toml"
 hash = "7e9bc451f55ab709f0dbf2420a5ab3089887ccda9eecdd35f9c42938755f089c"
-metafile = true
 
 [[files]]
 file = "mods/NoChatReports-NEOFORGE-1.21.1-v2.9.1.pw.toml"
 hash = "eba2cc5f1df84b208d00a41e9f8f77c13fc407a38cebd31cd0dcecd3cdd2febe"
-metafile = true
 
 [[files]]
 file = "mods/Northstar-0.6.1+1.21.1.pw.toml"
 hash = "07fdc155da101d42732beced379d3a6580219d3612d6d128a71a2bf6cebb026c"
-metafile = true
 
 [[files]]
 file = "mods/nowheel-2.1.1+1.21.1neoforge.pw.toml"
 hash = "61a206ba41b3b153212b6e11d12f99d5818bed63f6362c34083d7347143ad228"
-metafile = true
 
 [[files]]
 file = "mods/obe+1.21.1-neoforge-1.2.1-patch.1.pw.toml"
 hash = "b891562cea6cd656ba53f86cd3b1d0f1ffe02f09544322e09abb5d3cb0eff838"
-metafile = true
 
 [[files]]
 file = "mods/obscure_tooltips-neoforge-1.21.1-4.2.5.pw.toml"
 hash = "620c2f138de661b9fa470b62367f9f861c518b5e80b002e21b535af352a6b35d"
-metafile = true
 
 [[files]]
 file = "mods/OELib-neoforge-1.21.1-0.2.3.pw.toml"
 hash = "09c3cd7951b22fc05e42dd4c177f158cfe83e4c5e1489769f67add5544f88223"
-metafile = true
 
 [[files]]
 file = "mods/owo-lib-neoforge-0.12.15.6-beta.1+1.21.pw.toml"
 hash = "765d1f58c16ac7520a3e9392ab744e393d29907b31b1df66f9d0ba56aecd514b"
-metafile = true
 
 [[files]]
 file = "mods/pantographsandwires-neoforge-1.21.1-beta-0.2.3-C6.pw.toml"
 hash = "b409b61f73f1b03730f03b0dde42db9ea825d246938ba6b4efb696d9bdeb8f34"
-metafile = true
 
 [[files]]
 file = "mods/PickUpNotifier-v21.1.1-1.21.1-NeoForge.pw.toml"
 hash = "01a115413bdb5e6ad34dc6b67042e765b16eb03afbae132edc350e98ba0bc0a5"
-metafile = true
 
 [[files]]
 file = "mods/player-animation-lib-forge-2.0.4+1.21.1.pw.toml"
 hash = "1aa7b34cfe1af7f2dea80178c069e3c976a936a65b1eaf63e8e5e4447af1f4e1"
-metafile = true
 
 [[files]]
 file = "mods/ponderjs-neoforge-1.21.1-2.4.0.pw.toml"
 hash = "377857592cba295f27498f2b3373b9894a6550eed8a1fe3ecd208f38bdf55014"
-metafile = true
 
 [[files]]
 file = "mods/prickle-neoforge-1.21.1-21.1.11.pw.toml"
 hash = "ba780a242bba061deabbf57695235704260e4f0cee64a0536864c22ac90030c3"
-metafile = true
 
 [[files]]
 file = "mods/Prism-1.21.1-neoforge-1.0.11.pw.toml"
 hash = "b0292c1adbb9c74b951febdb5f5023fe3aba15d676c73b7c768c97f8c99f8c15"
-metafile = true
 
 [[files]]
 file = "mods/puzzleslib-v21.1.66-mc1.21.1+neoforge.pw.toml"
 hash = "23e3e52f7aacded85c84702e15a28d7536be8732285e05cb5a590e967bc049ba"
-metafile = true
 
 [[files]]
 file = "mods/QuarkOddities-1.21.1.pw.toml"
 hash = "d6c127c088c53c93d0902336d986999a6bfc6f4883b854d89954d7a98c1d59a7"
-metafile = true
 
 [[files]]
 file = "mods/quest_giver-1.21.1-1.5.3.pw.toml"
 hash = "32b4430bedebb875fd1f4ec5a46b0af531acc4f145b14620a66c805c0a207210"
-metafile = true
 
 [[files]]
 file = "mods/quick-pack-neoforge-1.5.1+1.21.1.pw.toml"
 hash = "29aabf60ad353225efa7cb64e4de53291de7912b4a47c3aa13e6b06da6797122"
-metafile = true
 
 [[files]]
 file = "mods/resourcefulconfig-neoforge-1.21-3.0.11.pw.toml"
 hash = "a74025a2056c5497df886d812dd2d3c08a7d365ffa90cd638aee837432d58465"
-metafile = true
 
 [[files]]
 file = "mods/resourcefullib-neoforge-1.21-3.0.12.pw.toml"
 hash = "631b9016b24c9119bb004455f46aed58ef13a10210e6b2aa11f3f27e418915e1"
-metafile = true
 
 [[files]]
 file = "mods/ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.pw.toml"
 hash = "17a7111a623fe7c73626723987f2ea624882489d0ef882c32ebfc0a0708a1d30"
-metafile = true
 
 [[files]]
 file = "mods/rocketnautics_addon-1.0.0.pw.toml"
 hash = "66b7f6067c3fe7e8001a13bd715304930f5599ef5d989163ad4369dc5f542df2"
-metafile = true
 
 [[files]]
 file = "mods/sablemassview-1.0.0.pw.toml"
 hash = "4a15a5e7089c5f0ac299529a22c351de9805fcb20835685e9bb7e853509bf477"
-metafile = true
 
 [[files]]
 file = "mods/sable-neoforge-1.21.1-2.0.6.pw.toml"
 hash = "b6f5a24b5258503f232cd54e2e35211692e760269635404b0308f73f73b3ca38"
-metafile = true
 
 [[files]]
 file = "mods/sable-photomancy-1.0.1.pw.toml"
 hash = "60bdf76c702cd8c3eca8249806aa8b90d2eabcb9a78fb3fbf41dc0bd274f1d69"
-metafile = true
 
 [[files]]
 file = "mods/Searchables-neoforge-1.21.1-1.0.2.pw.toml"
 hash = "7e7488f0257fc2927b54ca2439db11dca68450a306f972a2bc942668fd67f384"
-metafile = true
 
 [[files]]
 file = "mods/seasonals-6.0.0.pw.toml"
 hash = "144bb350fcf2fd8ffcf7cfd0fa5222db75092559c1f12fc3da21a92eb4e45a07"
-metafile = true
 
 [[files]]
 file = "mods/seasonhud-neoforge-1.21.1-2.0.12.pw.toml"
 hash = "f64dfcfba1c1acfa60ea1ef21c55dadb663d7183703d551fa256fa126ea3958c"
-metafile = true
 
 [[files]]
 file = "mods/servercore-neoforge-1.5.19+1.21.1.pw.toml"
 hash = "2331bb0eda2b465bc524e21fd5fb353be27c6d962af2076051b3c5b9c8e807a2"
-metafile = true
 
 [[files]]
 file = "mods/shadowizardlib-1.3.3.pw.toml"
 hash = "c08e4b610124004ef18d8c4f761bd815e8c1ed0bd1bc82db0c1e67fdf753816e"
-metafile = true
 
 [[files]]
 file = "mods/sliceanddice-4.3.4-neoforge.pw.toml"
 hash = "9b56581622d5404c927c34a8bc95295ef3c0c61d1928a7b8b0c35445bc78ce54"
-metafile = true
 
 [[files]]
 file = "mods/someassemblyrequired-5.2.8.pw.toml"
 hash = "9e315dab9ff7a2570268ef48b23ea924a603045c4e9586506015a6860bf3c68a"
-metafile = true
 
 [[files]]
 file = "mods/sparsestructures-neoforge-1.21.1-3.0.pw.toml"
 hash = "a8e56886e359cbfc2d60953d3ebbc1ad79c73947822bd42a9968babe4680d7a7"
-metafile = true
 
 [[files]]
 file = "mods/structurify-neoforge-2.0.43+mc1.21.1.pw.toml"
 hash = "3723e1ff526b260ebd1fb7c1cf13dba0521d0bac9f6838500cd73e42a6e5a58c"
-metafile = true
 
 [[files]]
 file = "mods/struts-1.3.1.pw.toml"
 hash = "09b0a735f17ba2dab2c1d1ac2fbf51af2cb0d2fd216999a64d04216e5ca5506b"
-metafile = true
 
 [[files]]
 file = "mods/sunken-spires-1.0.pw.toml"
 hash = "ba2428d920ac9e5dd47ab24d285ecda79925e68bde4f19d06dd93f160ad14977"
-metafile = true
 
 [[files]]
 file = "mods/supermartijn642configlib-1.1.8-neoforge-mc1.21.pw.toml"
 hash = "ef8299e8427dce00f29f13d729f646df14b7003cc36450b6970ab178a7e47853"
-metafile = true
 
 [[files]]
 file = "mods/supermartijn642corelib-1.1.26-neoforge-mc1.21.pw.toml"
 hash = "6730b38dc4ad05c48b61d774e4972bf2880006f14d94e05b0468f3d981d9f979"
-metafile = true
 
 [[files]]
 file = "mods/synaxis-1.6.3.pw.toml"
 hash = "5fa789ee4ba13bc12277041cbb13102454010d3a532bf77219521f4dfb8de6fc"
-metafile = true
 
 [[files]]
 file = "mods/t_and_t-fabric-neoforge-1.13.11.pw.toml"
 hash = "a0285e07e8442963b53365a3d59bff50620c869ae4faf2a75e9c9f80b614ee22"
-metafile = true
 
 [[files]]
 file = "mods/tcdcommons-3.12.8+neoforge-1.21.1-rev.1.pw.toml"
 hash = "32b1b9ab4886411bd7f700fba1951c9d48669160a329e8027854aee1952bd10a"
-metafile = true
 
 [[files]]
 file = "mods/tectonic-3.0.28-neoforge-21.1.pw.toml"
 hash = "c566046105f3b3127eba7210e35ff4b1c14bbacb975a4983f53aebc25b9f49e1"
-metafile = true
 
 [[files]]
 file = "mods/tenshilib-1.21.1-2.3.1-neoforge.pw.toml"
 hash = "2d2f848d349d6aafa3e55cc920228eff7e1619e5379ad9fd29c874d2ccb38f7f"
-metafile = true
 
 [[files]]
 file = "mods/Terralith_1.21.x_v2.6.2.pw.toml"
 hash = "cf9131506d6e2194c0e9a3c18ab5d73a14eec4eac4f061e17d77462891cd6ed4"
-metafile = true
 
 [[files]]
 file = "mods/tipsmod-neoforge-1.21.1-21.1.3.pw.toml"
 hash = "a7152d7998b734e878b946a42a85944c196d04246a3bb5c5882cde1379d42048"
-metafile = true
 
 [[files]]
 file = "mods/tweakerge-0.4.3+mc1.21.1.pw.toml"
 hash = "59d93526c1993dfc4ed02afa355835a0696f2be613e30155f9aa873cac62b389"
-metafile = true
 
 [[files]]
 file = "mods/VS-Sable-HoseConnectors-0.2.2-1.21.1.pw.toml"
 hash = "5668a5c597952b4ad22ed78d747e1c3b3f2b041d939ed7b4b2b9f33638670bdb"
-metafile = true
 
 [[files]]
 file = "mods/watut-neoforge-1.21.0-1.2.7.pw.toml"
 hash = "4d68cc3230e4faccebe27c530de9b5498357750847e75fc10fbc30d71261b4c3"
-metafile = true
 
 [[files]]
 file = "mods/xaeros_waystones_compatibility-NeoForge-1.21.1-2.1.0.pw.toml"
 hash = "b7b76bd4ce17d5b6dd59d83f22082ab125d56a73dcda4c1a9738b396546d5f0b"
-metafile = true
 
 [[files]]
 file = "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.pw.toml"
 hash = "94d18147d77f33b756bf0add04e4e972538c3b5a3175f78762fef2e2d44a667e"
-metafile = true
 
 [[files]]
 file = "mods/youkaishomecoming-4.2.1.pw.toml"
 hash = "7699c96aec1a85826650dd3dab932d20ac2e2787427eb954002d9984d9066f63"
-metafile = true
 
 [[files]]
 file = "mods/YungsApi-1.21.1-NeoForge-5.1.9.pw.toml"
 hash = "32dd99ed4fc6902841cc9e06d709679ac396edea73214c9530f5f4932574f227"
-metafile = true
 
 [[files]]
 file = "mods/YungsBetterMineshafts-1.21.1-NeoForge-5.1.1.pw.toml"
 hash = "c58ea1a6598fb247839b001818ffe101d8a5e98a53e4d42ae955e8703972413e"
-metafile = true
 
 [[files]]
 file = "mods/YungsBetterWitchHuts-1.21.1-NeoForge-4.1.1.pw.toml"
 hash = "70e71bea8284d196cff3ec0efa33370ecc62a3ed9c31ec6858c7fea35748e81f"
-metafile = true
 
 [[files]]
 file = "mods/YungsExtras-1.21.1-NeoForge-5.1.1.pw.toml"
 hash = "d7e61475033ceddd185865698f281ae086d59ca6b83115b7a28c8f81d21e9f81"
-metafile = true
 
 [[files]]
 file = "mods/Zeta-1.1-40.pw.toml"
 hash = "2beccfef88161f2f703c5524237d1f3b2f2b79fbe4657cf6b3c63387974974cf"
-metafile = true
 
 [[files]]
 file = "mods/zRemove_SDL_Intro_v1.2.2.pw.toml"
 hash = "54acd963a2ee3a29a4a4fa20c9aaba7f253a4200b12413d82ecf57d1030851ef"
-metafile = true
 
 [[files]]
 file = "resourcepacks/【1.20.1】§l§n§a§oCreate Functional Storage §c§lv1.0.0.zip"
@@ -26128,7 +25954,7 @@ hash = "09cac84afd8399709ee6a646b0a5054be3f3e9ff71c619424aafde7f41de936a"
 
 [[files]]
 file = "resourcepacks/Minecraft-Mod-Language-Modpack-Converted-1.21.1.zip"
-hash = "b421d8ce77c7585d3f7142114685010c38daf3124e7fe8ec1e6f7b934c6f64cb"
+hash = "6cd587096c35fd55e80b9e40894c8a9ab4ae6b9939b7097c35fa6eb490e2a047"
 
 [[files]]
 file = "resourcepacks/Quark Programmer Art.zip"
@@ -26157,6 +25983,66 @@ hash = "e9e3c99750b2ac98d1db338a9b1a137bee4504d8d2624def432ab6c2c4dcd7de"
 [[files]]
 file = "resourcepacks/旅人征途汉化资源包.zip"
 hash = "cc6f8394c0963579824fd4568bf6624fdeb25763f298a3744bff219741abf52b"
+
+[[files]]
+file = "schematics/alloy_electric_furnace.nbt"
+hash = "6e2b277fb5f1e19b51835b429cbc0e779003a55941090a821f8a49f3976dd358"
+
+[[files]]
+file = "schematics/basic_iron_farming.nbt"
+hash = "763837c9f33efd032608d119cb76c0545ed4dbf2a8f37b3c7a01c39a0b4ea935"
+
+[[files]]
+file = "schematics/big_centrifuge.nbt"
+hash = "e5f7e53dd29a5363ee9189d957be236f2a1a9c4c82a475be51aa2262f7d3aa8c"
+
+[[files]]
+file = "schematics/brass_casting.nbt"
+hash = "3f1da72a98e4417960d042ac96b48b25c6d98897ddad2b2e7205978590f0ae86"
+
+[[files]]
+file = "schematics/bread_maker.nbt"
+hash = "c919bf1c902396c3160354c308b170ca8a27663023a38f2b14cfe70058d89f3a"
+
+[[files]]
+file = "schematics/butchery_room.nbt"
+hash = "216de325f32dfee1ad8a114bf5d1687c2fbe7cdf58b5eadf8bd6a6d42c9559be"
+
+[[files]]
+file = "schematics/fan_array.nbt"
+hash = "56c0b4e621385ef910b6f60852e19f93dd723c59071a19fba5e2c31338951e12"
+
+[[files]]
+file = "schematics/fission_reactor.nbt"
+hash = "5596142cf288f3153a859ec9d601ce8b5057c20df17ec4ad69f87c423ba7f808"
+
+[[files]]
+file = "schematics/hydropower_station_middle.nbt"
+hash = "1bf7099308a0eae4abfe78ec6efbba6bf935ccc8427dfd80fa4e235cf44d0217"
+
+[[files]]
+file = "schematics/hydropower_station_side.nbt"
+hash = "aa2452d8dba7641ea993313e74b16884f16936970e34fd7ed9b00ea728e70ade"
+
+[[files]]
+file = "schematics/oil_refinery.nbt"
+hash = "e776f12eea19d224f89273e039de3cbb2afea773b399de280703ba0d6db7d0af"
+
+[[files]]
+file = "schematics/pumpjack.nbt"
+hash = "59c08d7a8ec3f511640124eb9a5c4e213c446dfb90d90229fc568c2212ef94b9"
+
+[[files]]
+file = "schematics/speed_controller.nbt"
+hash = "23306071fc95dd1db5ca5ae8c48072a1ba6787ba1bc10b29b485850159c2f9d4"
+
+[[files]]
+file = "schematics/tree_farm.nbt"
+hash = "5d3dc8264dbe7f190672104f8a9990f7a5a990468ba71b5acab2a911c6cd9c4a"
+
+[[files]]
+file = "schematics/uploaded/White_LXB/alloy_electric_furnace.nbt"
+hash = "6e2b277fb5f1e19b51835b429cbc0e779003a55941090a821f8a49f3976dd358"
 
 [[files]]
 file = "tacz/Applied Armorer-v1.1.4.1-for114+.zip"

@@ -1,7 +1,11 @@
 {
-  "replace": true,
+  "replace": false,
   "values": [
     "#northstar:mars_biomes",
-    "#northstar:mercury_biomes"
+    "#northstar:mercury_biomes",
+    "byg:prairie",
+    "byg:firecracker_shrubland",
+    "byg:autumnal_valley",
+    "byg:lush_stacks"
   ]
 }

@@ -1,8 +1,7 @@
 {
-  "replace": true,
+  "replace": false,
   "values": [
-    "northstar:martian_highlands",
     "northstar:martian_peaks",
-    "northstar:martian_dunes"
+    "northstar:martian_highlands"
   ]
 }

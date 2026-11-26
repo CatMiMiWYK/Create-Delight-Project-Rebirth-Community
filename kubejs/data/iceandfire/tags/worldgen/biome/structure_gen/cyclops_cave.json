@@ -1,6 +1,8 @@
 {
-  "replace": true,
+  "replace": false,
   "values": [
-    "#northstar:moon_biomes"
+    "#northstar:moon_biomes",
+    "byg:dacite_shore",
+    "byg:basalt_barrera"
   ]
 }

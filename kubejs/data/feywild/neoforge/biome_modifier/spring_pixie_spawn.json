@@ -1,16 +1,10 @@
 {
   "type": "neoforge:add_spawns",
-  "biomes": [
-    "minecraft:flower_forest",
-    "minecraft:meadow",
-    "minecraft:cherry_grove",
-    "minecraft:birch_forest",
-    "minecraft:old_growth_birch_forest"
-  ],
+  "biomes": "#kubejs:feywild/spring_pixie_spawns",
   "spawners": [
     {
       "type": "feywild:spring_pixie",
-      "weight": 2,
+      "weight": 1,
       "minCount": 1,
       "maxCount": 1
     }

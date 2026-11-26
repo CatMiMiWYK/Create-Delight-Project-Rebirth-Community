@@ -1,7 +1,14 @@
 {
-  "replace": true,
+  "replace": false,
   "values": [
+    "terralith:siberian_taiga",
+    "terralith:skylands_autumn",
+    "terralith:skylands_spring",
+    "terralith:skylands_summer",
+    "terralith:skylands_winter",
     "terralith:mirage_isles",
-    "terralith:siberian_taiga"
+    "byg:amaranth_fields",
+    "byg:skyris_vale",
+    "byg:rainbow_beach"
   ]
 }

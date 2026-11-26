@@ -1,6 +1,4 @@
 {
-  "replace": true,
-  "values": [
-    "terralith:rocky_mountains"
-  ]
+  "replace": false,
+  "values": []
 }

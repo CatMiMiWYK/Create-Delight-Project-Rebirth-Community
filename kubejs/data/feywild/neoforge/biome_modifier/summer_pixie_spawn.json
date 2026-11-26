@@ -1,13 +1,6 @@
 {
   "type": "neoforge:add_spawns",
-  "biomes": [
-    "minecraft:jungle",
-    "minecraft:sparse_jungle",
-    "minecraft:bamboo_jungle",
-    "minecraft:savanna",
-    "minecraft:savanna_plateau",
-    "minecraft:windswept_savanna"
-  ],
+  "biomes": "#kubejs:feywild/summer_pixie_spawns",
   "spawners": [
     {
       "type": "feywild:summer_pixie",

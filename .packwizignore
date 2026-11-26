@@ -1,9 +1,32 @@
-# 这些文件只服务于 GitHub 仓库维护，不随整合包分发
-.git/
-.gitignore
+# Extra bkmpw distribution exclusions.
+# Supplements .gitignore with files that should not be distributed.
+
+# Local bookkeeping inside otherwise allowed directories.
+**/.gitignore
+**/.DS_Store
+Thumbs.db
+
+# Additional archive exclusions not covered by .gitignore.
+*.mrpack
+*.7z
+
+# Repository maintenance files.
+docs
+pack
+scripts
+.agents
+.github
+.vscode
+.husky
+.pw
+.prettierrc
+.prettierignore
+package.json
+package-lock.json
+AGENTS.md
 .gitattributes
-.packwizignore
+devtool.bat
+devtool.sh
 README.md
-_unresolved/
-_notes/
-*.md
+LICENSE
+_unresolved

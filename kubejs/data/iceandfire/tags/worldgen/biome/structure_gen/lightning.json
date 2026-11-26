@@ -1,6 +1,11 @@
 {
-  "replace": true,
+  "replace": false,
   "values": [
-    "#northstar:venus_biomes"
+    "#northstar:venus_biomes",
+    "byg:guiana_shield",
+    "byg:temperate_rainforest",
+    "byg:tropical_rainforest",
+    "byg:jacaranda_forest",
+    "byg:sierra_badlands"
   ]
 }

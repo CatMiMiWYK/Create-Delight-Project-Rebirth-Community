@@ -1,6 +1,9 @@
 {
-  "replace": true,
+  "replace": false,
   "values": [
-    "northstar:venusian_plains"
+    "northstar:venusian_plains",
+    "byg:crag_gardens",
+    "byg:cypress_swamplands",
+    "byg:bayou"
   ]
 }

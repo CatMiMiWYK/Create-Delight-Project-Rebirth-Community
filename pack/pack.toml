@@ -1,0 +1,13 @@
+name = "Create-Delight-Project-Rebirth-Community"
+author = "CatMiMiWYK"
+version = "0.5.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "152d94d2acb38da93a4be6b3d7643ab14c0303bb1c6eba590719224b78cd5bf4"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.266"
